@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:49:35Z",
+ "generated": "2026-11-29T03:03:56Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -33,7 +33,7 @@
    "name": "Journal of Applied Behavioral Science",
    "layer": "research",
    "ok": true,
-   "found": 4,
+   "found": 3,
    "kept": 3,
    "error": null,
    "openalex_source": "https://openalex.org/S168717511",
@@ -46,7 +46,7 @@
    "name": "Journal of Organizational Behavior",
    "layer": "research",
    "ok": true,
-   "found": 7,
+   "found": 6,
    "kept": 1,
    "error": null,
    "openalex_source": "https://openalex.org/S160573970",
@@ -98,8 +98,8 @@
    "name": "Frontiers in Organizational Psychology",
    "layer": "research",
    "ok": true,
-   "found": 26,
-   "kept": 11,
+   "found": 25,
+   "kept": 8,
    "error": null,
    "openalex_source": "https://openalex.org/S4387291118",
    "journal_matched": "Frontiers in Organizational Psychology",
@@ -150,18 +150,18 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 294,
-   "kept": 96,
+   "found": 292,
+   "kept": 95,
    "error": null,
    "results_per_phrase": {
-    "readiness for change": 19,
+    "readiness for change": 18,
     "change readiness": 3,
     "organizational readiness": 25,
     "commitment to change": 0,
     "change self-efficacy": 3,
     "change efficacy": 2,
     "occupational self-efficacy": 4,
-    "openness to change": 13,
+    "openness to change": 12,
     "resistance to change": 25,
     "attitudes toward change": 4,
     "change cynicism": 0,
@@ -174,19 +174,19 @@
     "attitudes toward AI": 25,
     "AI acceptance": 25,
     "technology acceptance employees": 0,
-    "change leadership": 10,
+    "change leadership": 9,
     "transformational leadership": 25,
     "leadership development": 25,
     "remote work": 25,
     "hybrid work": 17,
-    "reskilling": 16,
+    "reskilling": 15,
     "upskilling": 25,
     "job redesign": 0,
     "nudge": 25,
     "status quo bias": 2,
     "loss aversion": 17
    },
-   "dropped_low_h_index": 123,
+   "dropped_low_h_index": 121,
    "min_h_index": 30,
    "newest_item": "2026-12-31T00:00:00Z",
    "stale": false
@@ -222,7 +222,7 @@
    "name": "PsyArXiv",
    "layer": "preprint",
    "ok": true,
-   "found": 1278,
+   "found": 1206,
    "kept": 14,
    "error": null,
    "newest_item": "2026-11-28T16:08:09Z",
@@ -328,7 +328,7 @@
    "kept": 5,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-11-28T05:46:00Z",
+   "newest_item": "2026-11-29T08:12:19Z",
    "stale": false
   },
   {
@@ -352,7 +352,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-11-28T10:52:00Z",
+   "newest_item": "2026-11-28T18:37:22Z",
    "stale": false
   },
   {
@@ -367,7 +367,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-11-28T17:09:41Z",
+   "newest_item": "2026-11-28T18:37:22Z",
    "stale": false
   },
   {
@@ -391,7 +391,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.npr.org/1006/rss.xml",
-   "newest_item": "2026-11-27T10:01:00Z",
+   "newest_item": "2026-11-29T02:03:19Z",
    "stale": false
   },
   {
@@ -442,7 +442,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-11-28T14:00:00Z",
+   "newest_item": "2026-11-29T03:00:00Z",
    "stale": false
   },
   {
@@ -457,7 +457,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-11-28T17:38:58Z",
+   "newest_item": "2026-11-29T02:36:49Z",
    "stale": false
   },
   {
@@ -469,17 +469,20 @@
    "kept": 2,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-11-29T01:14:38Z",
+   "newest_item": "2026-11-29T10:01:29Z",
    "stale": false
   },
   {
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 1,
    "kept": 0,
-   "error": "no entries found (not a valid feed?)"
+   "error": null,
+   "feed_used": "https://www.sunstar.com.ph/feed",
+   "newest_item": "2026-11-29T02:03:17Z",
+   "stale": false
   },
   {
    "id": "malay-mail",

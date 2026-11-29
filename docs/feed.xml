@@ -6,13 +6,24 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:49:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:03:56 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Group of BPO workers threatens coordinated work stoppage</title>
+      <link>https://newsinfo.inquirer.net/2348691/group-of-bpo-workers-threatens-coordinated-work-stoppage</link>
+      <guid isPermaLink="false">e92fe9c7f737ff2e</guid>
+      <pubDate>Sun, 29 Nov 2026 03:03:56 GMT</pubDate>
+      <description>News · Inquirer News · Published Nov 29, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Future of work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>jvicente</dc:creator>
+    </item>
     <item>
       <title>How Burnham’s 10-year plan can turn more happiness into higher growth</title>
       <link>https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth</link>
@@ -644,17 +655,6 @@
       <title>Private workers in Cagayan Valley to get P30-40 daily wage hike</title>
       <link>https://newsinfo.inquirer.net/2347005/private-workers-in-cagayan-valley-to-get-p30-40-daily-wage-hike</link>
       <guid isPermaLink="false">cda14cee2ea3d298</guid>
-      <pubDate>Wed, 25 Nov 2026 11:17:25 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 25, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cavendano</dc:creator>
-    </item>
-    <item>
-      <title>Ilocos earners to get up to P40 daily hike before Christmas</title>
-      <link>https://newsinfo.inquirer.net/2346982/ilocos-earners-to-get-up-to-p40-daily-hike-before-christmas</link>
-      <guid isPermaLink="false">9412d93463fb40ab</guid>
       <pubDate>Wed, 25 Nov 2026 11:17:25 GMT</pubDate>
       <description>News · Inquirer News · Published Nov 25, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
       <category>News</category>

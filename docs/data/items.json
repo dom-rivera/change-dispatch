@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T17:49:35Z",
- "count": 423,
+ "generated": "2026-11-29T03:03:56Z",
+ "count": 424,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,38 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "e92fe9c7f737ff2e",
+   "title": "Group of BPO workers threatens coordinated work stoppage",
+   "url": "https://newsinfo.inquirer.net/2348691/group-of-bpo-workers-threatens-coordinated-work-stoppage",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-11-29T05:24:00Z",
+   "first_seen": "2026-11-29T03:03:56Z",
+   "window_days": 7,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "bpo workers",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "jvicente"
+    ],
+    "container": "Inquirer News"
+   }
+  },
   {
    "id": "4dd28208a86664d9",
    "title": "2,758 job openings offered at campus mega job fair in Tagbilaran",
