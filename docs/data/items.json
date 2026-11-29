@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T10:24:48Z",
- "count": 426,
+ "generated": "2026-11-29T18:19:54Z",
+ "count": 431,
  "topics": [
   {
    "id": "change-readiness",
@@ -130,6 +130,72 @@
      "ggaviola"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "d45069a6c9c14d2c",
+   "title": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-11-29T14:00:10Z",
+   "first_seen": "2026-11-29T18:19:54Z",
+   "window_days": 7,
+   "topics": [
+    "well-being"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "work-life balance",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Anita Chaudhuri"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "a04c50c0ffd07831",
+   "title": "What’s next after ASEAN’s Regional Digital Economy and AI Governance?",
+   "url": "https://bworldonline.com/opinion/2026/11/29/797473/whats-next-after-aseans-regional-digital-economy-and-ai-governance/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-11-29T12:17:42Z",
+   "first_seen": "2026-11-29T18:19:54Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai governance",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [
+    "Opinion"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
    }
   },
   {
@@ -290,6 +356,86 @@
      "NewsPublish"
     ],
     "container": "Inquirer Business"
+   }
+  },
+  {
+   "id": "1f078e0a432f5abd",
+   "title": "Staff readiness and adherence to delivering motivational interviewing with parents in a school-based health promotion and prevention program: a longitudinal study",
+   "url": "https://link.springer.com/content/pdf/10.1186/s12889-026-30606-3.pdf",
+   "source": "BMC Public Health",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-28T00:00:00Z",
+   "first_seen": "2026-11-29T18:19:54Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "readiness",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Jhon Álvarez Ahlgren",
+     "Liselotte Schäfer Elinder",
+     "Susanne Andermo",
+     "Lydia Kwak",
+     "Henrike Häbel",
+     "Kristi Sidney Annerstedt"
+    ],
+    "container": "BMC Public Health",
+    "volume": "26",
+    "issue": "1",
+    "first_page": "3616",
+    "doi": "https://doi.org/10.1186/s12889-026-30606-3"
+   }
+  },
+  {
+   "id": "9b49122b93700c5b",
+   "title": "A structured review of traditional team effectiveness frameworks in human-AI design collaboration",
+   "url": "https://link.springer.com/content/pdf/10.1007/s44163-026-02901-w.pdf",
+   "source": "Discover Artificial Intelligence",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-28T00:00:00Z",
+   "first_seen": "2026-11-29T18:19:54Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Narambunathan Arunachalam Natraj",
+     "Abhijit P. Deshpande",
+     "R. K. Bharathi",
+     "V. R. Azhaguramyaa"
+    ],
+    "container": "Discover Artificial Intelligence",
+    "volume": "6",
+    "issue": "1",
+    "first_page": "2000",
+    "doi": "https://doi.org/10.1007/s44163-026-02901-w"
    }
   },
   {
@@ -561,7 +707,7 @@
   {
    "id": "2e7db7e4e57caf7e",
    "title": "Change Leadership of Islamic Junior High School Principals in Fostering Organizational Readiness for the Merdeka Curriculum",
-   "url": "https://doi.org/10.31538/ndhq.v11i3.501",
+   "url": "https://nidhomulhaq.uacmjk.ac.id/index.php/ndh/article/download/501/189",
    "source": "Nidhomul Haq Jurnal Manajemen Pendidikan Islam",
    "source_id": "core-search",
    "layer": "research",
@@ -686,7 +832,7 @@
   {
    "id": "556152cfbf4aa2db",
    "title": "Teacher innovative work behavior in public senior high schools: the sequential mediating roles of psychological safety and work engagement",
-   "url": "https://doi.org/10.1080/2331186x.2026.2761174",
+   "url": "https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2026.2761174?needAccess=true",
    "source": "Cogent Education",
    "source_id": "core-search",
    "layer": "research",
@@ -4660,6 +4806,42 @@
    }
   },
   {
+   "id": "a192cfdc00d79970",
+   "title": "Digital responsibility convergence and technostress among Chinese homeroom teachers: a qualitative study",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1988832/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-18T00:00:00Z",
+   "first_seen": "2026-11-19T18:41:48Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "technostress",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Xinghua Li",
+     "Chong Wang"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "1988832",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1988832"
+   }
+  },
+  {
    "id": "0ec5da32fcbcb5ed",
    "title": "From technostress to team resilience: Artificial intelligence, health information technology, and clinician burnout",
    "url": "https://doi.org/10.1016/j.ssmqr.2026.100902",
@@ -4704,6 +4886,42 @@
    }
   },
   {
+   "id": "38dc77072cabe84d",
+   "title": "Cost-effective digital microlearning and caregiver policy nudges for equitable learning in Iraqi secondary schools",
+   "url": "https://doi.org/10.1016/j.ijedro.2026.100615",
+   "source": "International Journal of Educational Research Open",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-18T00:00:00Z",
+   "first_seen": "2026-11-19T18:41:48Z",
+   "window_days": 60,
+   "topics": [
+    "behavioral-economics"
+   ],
+   "why": {
+    "behavioral-economics": {
+     "phrase": "nudges",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ayman Abdoun Nazal"
+    ],
+    "container": "International Journal of Educational Research Open",
+    "volume": "11",
+    "first_page": "100615",
+    "last_page": "100615",
+    "doi": "https://doi.org/10.1016/j.ijedro.2026.100615"
+   }
+  },
+  {
    "id": "a8db25247e9158b1",
    "title": "Does psychological safety condition the expression of big-five traits in promotive and prohibitive voice?",
    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1989296/pdf",
@@ -4738,78 +4956,6 @@
     "volume": "17",
     "first_page": "1989296",
     "doi": "https://doi.org/10.3389/fpsyg.2026.1989296"
-   }
-  },
-  {
-   "id": "a192cfdc00d79970",
-   "title": "Digital responsibility convergence and technostress among Chinese homeroom teachers: a qualitative study",
-   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1988832/pdf",
-   "source": "Frontiers in Psychology",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-18T00:00:00Z",
-   "first_seen": "2026-11-19T18:41:48Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "technostress",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Xinghua Li",
-     "Chong Wang"
-    ],
-    "container": "Frontiers in Psychology",
-    "volume": "17",
-    "first_page": "1988832",
-    "doi": "https://doi.org/10.3389/fpsyg.2026.1988832"
-   }
-  },
-  {
-   "id": "38dc77072cabe84d",
-   "title": "Cost-effective digital microlearning and caregiver policy nudges for equitable learning in Iraqi secondary schools",
-   "url": "https://doi.org/10.1016/j.ijedro.2026.100615",
-   "source": "International Journal of Educational Research Open",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-18T00:00:00Z",
-   "first_seen": "2026-11-19T18:41:48Z",
-   "window_days": 60,
-   "topics": [
-    "behavioral-economics"
-   ],
-   "why": {
-    "behavioral-economics": {
-     "phrase": "nudges",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Ayman Abdoun Nazal"
-    ],
-    "container": "International Journal of Educational Research Open",
-    "volume": "11",
-    "first_page": "100615",
-    "last_page": "100615",
-    "doi": "https://doi.org/10.1016/j.ijedro.2026.100615"
    }
   },
   {
@@ -5003,6 +5149,40 @@
    }
   },
   {
+   "id": "cbaf7d6594340837",
+   "title": "Artificial intelligence and work organisation",
+   "url": "https://doi.org/10.1787/5a208f6b-en",
+   "source": "OECD (Artificial Intelligence)",
+   "source_id": "oecd-ai",
+   "layer": "institutional",
+   "type": "Institutional",
+   "published": "2026-11-17T00:00:00Z",
+   "first_seen": "2026-11-14T16:09:20Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "report",
+    "authors": [
+     "OECD",
+     "Eurofound"
+    ],
+    "container": "OECD artificial intelligence papers",
+    "doi": "https://doi.org/10.1787/5a208f6b-en"
+   }
+  },
+  {
    "id": "8c19185ac7e3488e",
    "title": "From scenario design to participant experience: AI-based dialogue simulations and novice teachers’ perceived social-emotional learning",
    "url": "https://doi.org/10.1108/jrit-05-2026-0151",
@@ -5035,40 +5215,6 @@
     "first_page": "1",
     "last_page": "13",
     "doi": "https://doi.org/10.1108/jrit-05-2026-0151"
-   }
-  },
-  {
-   "id": "cbaf7d6594340837",
-   "title": "Artificial intelligence and work organisation",
-   "url": "https://doi.org/10.1787/5a208f6b-en",
-   "source": "OECD (Artificial Intelligence)",
-   "source_id": "oecd-ai",
-   "layer": "institutional",
-   "type": "Institutional",
-   "published": "2026-11-17T00:00:00Z",
-   "first_seen": "2026-11-14T16:09:20Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "artificial intelligence",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "report",
-    "authors": [
-     "OECD",
-     "Eurofound"
-    ],
-    "container": "OECD artificial intelligence papers",
-    "doi": "https://doi.org/10.1787/5a208f6b-en"
    }
   },
   {
@@ -7082,6 +7228,42 @@
      "NewsPublish"
     ],
     "container": "Inquirer Business"
+   }
+  },
+  {
+   "id": "d77dcfd9a8ffd361",
+   "title": "The influence of socio-psychological factors on employees’ personal attitude toward organizational change",
+   "url": "https://vestnik.guu.ru/jour/article/download/7100/3731",
+   "source": "Vestnik Universiteta",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-12T00:00:00Z",
+   "first_seen": "2026-11-29T18:19:54Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "organizational change",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ol'ga Igorevna Alferova"
+    ],
+    "container": "Vestnik Universiteta",
+    "issue": "6",
+    "first_page": "274",
+    "last_page": "282",
+    "doi": "https://doi.org/10.26425/1816-4277-2026-6-274-282"
    }
   },
   {
@@ -9680,45 +9862,6 @@
    }
   },
   {
-   "id": "a7e63b0f04220832",
-   "title": "Change management strategies for improved animal welfare: Implementing refined handling for mice and rats in a global contract research organisation",
-   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E954F9CD4238A70D48140F0F233F5075/S0962728626101298a.pdf/div-class-title-change-management-strategies-for-improved-animal-welfare-implementing-refined-handling-for-mice-and-rats-in-a-global-contract-research-organisation-div.pdf",
-   "source": "Animal Welfare",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-03T00:00:00Z",
-   "first_seen": "2026-11-15T16:38:05Z",
-   "window_days": 60,
-   "topics": [
-    "change-management"
-   ],
-   "why": {
-    "change-management": {
-     "phrase": "change management",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Carly I. O’Malley",
-     "Sarah E Thurston",
-     "Judy Murray",
-     "Patricia V. Turner",
-     "Elizabeth A. Nunamaker"
-    ],
-    "container": "Animal Welfare",
-    "volume": "35",
-    "first_page": "e76",
-    "doi": "https://doi.org/10.1017/awf.2026.10129"
-   }
-  },
-  {
    "id": "c1a27067fdeb4293",
    "title": "AI Adoption, Adaptation, and Workforce Sustainability in Medical Imaging: Systematic Review and Conceptual Framework",
    "url": "https://doi.org/10.2196/101944",
@@ -9771,6 +9914,45 @@
     "first_page": "e101944",
     "last_page": "e101944",
     "doi": "https://doi.org/10.2196/101944"
+   }
+  },
+  {
+   "id": "a7e63b0f04220832",
+   "title": "Change management strategies for improved animal welfare: Implementing refined handling for mice and rats in a global contract research organisation",
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E954F9CD4238A70D48140F0F233F5075/S0962728626101298a.pdf/div-class-title-change-management-strategies-for-improved-animal-welfare-implementing-refined-handling-for-mice-and-rats-in-a-global-contract-research-organisation-div.pdf",
+   "source": "Animal Welfare",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-03T00:00:00Z",
+   "first_seen": "2026-11-15T16:38:05Z",
+   "window_days": 60,
+   "topics": [
+    "change-management"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "change management",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Carly I. O’Malley",
+     "Sarah E Thurston",
+     "Judy Murray",
+     "Patricia V. Turner",
+     "Elizabeth A. Nunamaker"
+    ],
+    "container": "Animal Welfare",
+    "volume": "35",
+    "first_page": "e76",
+    "doi": "https://doi.org/10.1017/awf.2026.10129"
    }
   },
   {
@@ -9910,7 +10092,7 @@
   {
    "id": "a44ecd3c88c90e4a",
    "title": "ORGANISATIONAL CHANGE MANAGEMENT AND IMPACT OF LEADERSHIP ON EMPLOYEE PERCEPTIONS",
-   "url": "http://baltijapublishing.lv/index.php/issue/article/download/4929/4812",
+   "url": "https://baltijapublishing.lv/index.php/issue/article/download/4929/4812",
    "source": "Baltic Journal of Economic Studies",
    "source_id": "core-search",
    "layer": "research",

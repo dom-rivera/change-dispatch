@@ -6,13 +6,64 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:24:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:19:54 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid</title>
+      <link>https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid</link>
+      <guid isPermaLink="false">d45069a6c9c14d2c</guid>
+      <pubDate>Sun, 29 Nov 2026 18:19:54 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Nov 29, 2026 · Free to read. Topics: Employee well-being.</description>
+      <category>News</category>
+      <category>Employee well-being</category>
+      <dc:creator>Anita Chaudhuri</dc:creator>
+    </item>
+    <item>
+      <title>What’s next after ASEAN’s Regional Digital Economy and AI Governance?</title>
+      <link>https://bworldonline.com/opinion/2026/11/29/797473/whats-next-after-aseans-regional-digital-economy-and-ai-governance/</link>
+      <guid isPermaLink="false">a04c50c0ffd07831</guid>
+      <pubDate>Sun, 29 Nov 2026 18:19:54 GMT</pubDate>
+      <description>News · BusinessWorld · Published Nov 29, 2026 · Free to read · Opinion. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>Staff readiness and adherence to delivering motivational interviewing with parents in a school-based health promotion and prevention program: a longitudinal study</title>
+      <link>https://link.springer.com/content/pdf/10.1186/s12889-026-30606-3.pdf</link>
+      <guid isPermaLink="false">1f078e0a432f5abd</guid>
+      <pubDate>Sun, 29 Nov 2026 18:19:54 GMT</pubDate>
+      <description>Peer-reviewed · BMC Public Health · Published Nov 28, 2026 · Free to read. Topics: Change readiness.</description>
+      <category>Peer-reviewed</category>
+      <category>Change readiness</category>
+      <dc:creator>Jhon Álvarez Ahlgren, Liselotte Schäfer Elinder, Susanne Andermo, Lydia Kwak, Henrike Häbel, Kristi Sidney Annerstedt</dc:creator>
+    </item>
+    <item>
+      <title>A structured review of traditional team effectiveness frameworks in human-AI design collaboration</title>
+      <link>https://link.springer.com/content/pdf/10.1007/s44163-026-02901-w.pdf</link>
+      <guid isPermaLink="false">9b49122b93700c5b</guid>
+      <pubDate>Sun, 29 Nov 2026 18:19:54 GMT</pubDate>
+      <description>Peer-reviewed · Discover Artificial Intelligence · Published Nov 28, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <dc:creator>Narambunathan Arunachalam Natraj, Abhijit P. Deshpande, R. K. Bharathi, V. R. Azhaguramyaa</dc:creator>
+    </item>
+    <item>
+      <title>The influence of socio-psychological factors on employees’ personal attitude toward organizational change</title>
+      <link>https://vestnik.guu.ru/jour/article/download/7100/3731</link>
+      <guid isPermaLink="false">d77dcfd9a8ffd361</guid>
+      <pubDate>Sun, 29 Nov 2026 18:19:54 GMT</pubDate>
+      <description>Peer-reviewed · Vestnik Universiteta · Published Nov 12, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>Peer-reviewed</category>
+      <category>Organizational change</category>
+      <dc:creator>Ol'ga Igorevna Alferova</dc:creator>
+    </item>
     <item>
       <title>Balancing innovation, protection cited in making AI work for people</title>
       <link>https://newsinfo.inquirer.net/2348638/balancing-innovation-protection-cited-in-making-ai-work-for-people</link>
@@ -58,7 +109,7 @@
     </item>
     <item>
       <title>Change Leadership of Islamic Junior High School Principals in Fostering Organizational Readiness for the Merdeka Curriculum</title>
-      <link>https://doi.org/10.31538/ndhq.v11i3.501</link>
+      <link>https://nidhomulhaq.uacmjk.ac.id/index.php/ndh/article/download/501/189</link>
       <guid isPermaLink="false">2e7db7e4e57caf7e</guid>
       <pubDate>Sat, 28 Nov 2026 17:49:35 GMT</pubDate>
       <description>Peer-reviewed · Nidhomul Haq Jurnal Manajemen Pendidikan Islam · Published Nov 27, 2026 · Free to read. Topics: Change readiness, Change management, Leadership and change communication, Philippines &amp; Southeast Asia.</description>
@@ -91,7 +142,7 @@
     </item>
     <item>
       <title>Teacher innovative work behavior in public senior high schools: the sequential mediating roles of psychological safety and work engagement</title>
-      <link>https://doi.org/10.1080/2331186x.2026.2761174</link>
+      <link>https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2026.2761174?needAccess=true</link>
       <guid isPermaLink="false">556152cfbf4aa2db</guid>
       <pubDate>Sat, 28 Nov 2026 17:49:35 GMT</pubDate>
       <description>Peer-reviewed · Cogent Education · Published Nov 27, 2026 · Free to read. Topics: Employee well-being, Psychological safety and culture, Philippines &amp; Southeast Asia.</description>
@@ -607,60 +658,6 @@
       <category>Future of work</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>陈效, Yet Mee Lim, Lee Yen Chaw, Choi‐Meng Leong, Chorng Yuan Fung</dc:creator>
-    </item>
-    <item>
-      <title>Attentional dysfunction and job performance: the sequential mediating roles of job boredom and work engagement and the moderating role of increasing challenging job demands</title>
-      <link>https://www.frontiersin.org/journals/organizational-psychology/articles/10.3389/forgp.2026.1903844/pdf</link>
-      <guid isPermaLink="false">60248fd60b23fd6b</guid>
-      <pubDate>Wed, 25 Nov 2026 19:37:29 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Organizational Psychology · Published Nov 24, 2026 · Free to read. Topics: Employee well-being.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <dc:creator>Ernesto Rosario Hernández, Lillian V. Rovira-Millán, Ángela Velázquez Lugo, Nidia Rodríguez, Antonio Cedeño, Emma Cintrón</dc:creator>
-    </item>
-    <item>
-      <title>Supervision Consultation as an Organizational Resource to Buffer Occupational Burnout: Proposal of a Longitudinal Randomized Controlled Trial</title>
-      <link>https://doi.org/10.2196/93163</link>
-      <guid isPermaLink="false">c6d29061024e7b1c</guid>
-      <pubDate>Wed, 25 Nov 2026 19:37:29 GMT</pubDate>
-      <description>Peer-reviewed · JMIR Research Protocols · Published Nov 24, 2026 · Free to read. Topics: Employee well-being.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <dc:creator>Beata Mańkowska</dc:creator>
-    </item>
-    <item>
-      <title>Linking employee engagement and innovative work behaviour through psychological safety among lecturers in Chinese public universities</title>
-      <link>https://link.springer.com/content/pdf/10.1007/s44217-026-02434-5.pdf</link>
-      <guid isPermaLink="false">79c5fb86c8877c8b</guid>
-      <pubDate>Wed, 25 Nov 2026 19:37:29 GMT</pubDate>
-      <description>Peer-reviewed · Discover Education · Published Nov 24, 2026 · Free to read. Topics: Employee well-being, Psychological safety and culture, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <category>Psychological safety and culture</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Yanan Wu, Jun Zhou Thong, Qian Long Kweh, Irene Wei Kiong Ting</dc:creator>
-    </item>
-    <item>
-      <title>Speaking up at work: When support meets safety</title>
-      <link>https://f1000research.com/articles/15-1961/pdf</link>
-      <guid isPermaLink="false">8ccec969fed2115a</guid>
-      <pubDate>Wed, 25 Nov 2026 19:37:29 GMT</pubDate>
-      <description>Peer-reviewed · F1000Research · Published Nov 24, 2026 · Free to read. Topics: Psychological safety and culture, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Psychological safety and culture</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Aji Suprayogo, Praptini Yulianti, Ahmad Rizki Sridadi, Sri Yayu Ninglasari, Andika Setia Pratama</dc:creator>
-    </item>
-    <item>
-      <title>Factors associated with teachers' adoption of Artificial Intelligence in Vietnamese high schools</title>
-      <link>https://doi.org/10.1016/j.ssaho.2026.104008</link>
-      <guid isPermaLink="false">b48f0239f09c9d71</guid>
-      <pubDate>Wed, 25 Nov 2026 19:37:29 GMT</pubDate>
-      <description>Peer-reviewed · Social Sciences &amp; Humanities Open · Published Nov 24, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Nguyen Thi Bich, Nguyễn Mậu Đức, Nguyễn Thị Phương Thanh</dc:creator>
     </item>
   </channel>
 </rss>
