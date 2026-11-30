@@ -6,13 +6,66 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:35:48 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Labor group seeks wealth tax, more renewable energy investments</title>
+      <link>https://newsinfo.inquirer.net/2349463/labor-group-seeks-wealth-tax-more-renewable-energy-investments</link>
+      <guid isPermaLink="false">793614c065c9d7c3</guid>
+      <pubDate>Mon, 30 Nov 2026 11:35:48 GMT</pubDate>
+      <description>News · Inquirer News · Published Nov 30, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>ggaviola</dc:creator>
+    </item>
+    <item>
+      <title>Who Benefits from Remote Work?</title>
+      <link>https://www.nber.org/papers/w36067</link>
+      <guid isPermaLink="false">b87d2e6280677040</guid>
+      <pubDate>Mon, 30 Nov 2026 11:35:48 GMT</pubDate>
+      <description>Preprint · NBER Working Papers · Added Nov 30, 2026 · Free to read · Not yet peer-reviewed. Topics: Future of work.</description>
+      <category>Preprint</category>
+      <category>Future of work</category>
+      <dc:creator>Abhinav Gupta, Arpit Gupta, Elena Simintzi</dc:creator>
+    </item>
+    <item>
+      <title>Gender Disparities in the Welfare Effect of the Minimum Wage</title>
+      <link>https://www.nber.org/papers/w36076</link>
+      <guid isPermaLink="false">70a06ba1dd009f04</guid>
+      <pubDate>Mon, 30 Nov 2026 11:35:48 GMT</pubDate>
+      <description>Preprint · NBER Working Papers · Added Nov 30, 2026 · Free to read · Not yet peer-reviewed. Topics: Labor economics.</description>
+      <category>Preprint</category>
+      <category>Labor economics</category>
+      <dc:creator>Decio Coviello, Erika Deserranno, Nicola Persico</dc:creator>
+    </item>
+    <item>
+      <title>Bangladesh garment workers return to factories as protests ease</title>
+      <link>https://bworldonline.com/world/2026/11/30/797618/bangladesh-garment-workers-return-to-factories-as-protests-ease/</link>
+      <guid isPermaLink="false">e9812ccda9c26ea4</guid>
+      <pubDate>Mon, 30 Nov 2026 11:35:48 GMT</pubDate>
+      <description>News · BusinessWorld · Published Nov 30, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>Visa: Philippine banks ramping up cybersecurity as AI adoption grows</title>
+      <link>https://bworldonline.com/banking-finance/2026/11/30/797598/visa-philippine-banks-ramping-up-cybersecurity-as-ai-adoption-grows/</link>
+      <guid isPermaLink="false">d8de434b5f9ac955</guid>
+      <pubDate>Mon, 30 Nov 2026 11:35:48 GMT</pubDate>
+      <description>News · BusinessWorld · Published Nov 30, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
     <item>
       <title>Bonifacio Day protesters call for end to political dynasties, higher wages</title>
       <link>https://newsinfo.inquirer.net/2349318/bonifacio-day-protesters-call-for-end-to-political-dynasties-higher-wages</link>
@@ -602,61 +655,6 @@
       <category>News</category>
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Who is Markus Lacanilao, the new MARINA administrator?</title>
-      <link>https://www.rappler.com/people/newsmakers/who-markus-lacanilao-new-marina-administrator/</link>
-      <guid isPermaLink="false">77f7cc6c65f5475a</guid>
-      <pubDate>Thu, 26 Nov 2026 10:55:02 GMT</pubDate>
-      <description>News · Rappler · Published Nov 26, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Leadership and change communication</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Zara Pineda</dc:creator>
-    </item>
-    <item>
-      <title>CEO environmentally responsible leadership and ambidextrous green innovation: the roles of organizational climate for psychological safety and environmental dynamism</title>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1986911/pdf</link>
-      <guid isPermaLink="false">a6f3a8d095fe5cc3</guid>
-      <pubDate>Thu, 26 Nov 2026 10:55:02 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychology · Published Nov 25, 2026 · Free to read. Topics: Psychological safety and culture.</description>
-      <category>Peer-reviewed</category>
-      <category>Psychological safety and culture</category>
-      <dc:creator>Shabahat Ali, Xiaoying Wang, Sadaqat Ali, Hazrat Hassan</dc:creator>
-    </item>
-    <item>
-      <title>Can the Philippines become Southeast Asia’s next fintech talent hub?</title>
-      <link>https://www.rappler.com/brandrap/gcash-southeast-asia-fintech-talent-hub/</link>
-      <guid isPermaLink="false">d0e96c96ecce13af</guid>
-      <pubDate>Thu, 26 Nov 2026 05:28:32 GMT</pubDate>
-      <description>News · Rappler · Published Nov 26, 2026 · Free to read. Topics: Organizational change, Future of work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-      <category>Future of work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Anica Borromeo</dc:creator>
-    </item>
-    <item>
-      <title>Ilocos, Cagayan Valley workers get wage increases before Christmas</title>
-      <link>https://newsinfo.inquirer.net/2347244/ilocos-cagayan-valley-workers-get-wage-increases-before-christmas</link>
-      <guid isPermaLink="false">dec3ea920187d413</guid>
-      <pubDate>Thu, 26 Nov 2026 04:10:46 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cbuban</dc:creator>
-    </item>
-    <item>
-      <title>Sarangani earthquake victims to help build shelters</title>
-      <link>https://newsinfo.inquirer.net/2347147/sarangani-earthquake-victims-to-help-build-shelters</link>
-      <guid isPermaLink="false">5b01d4f93fc04295</guid>
-      <pubDate>Thu, 26 Nov 2026 04:10:46 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cbuban</dc:creator>
     </item>
   </channel>
 </rss>

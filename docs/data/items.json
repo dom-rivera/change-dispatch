@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T04:32:04Z",
- "count": 433,
+ "generated": "2026-11-30T11:35:48Z",
+ "count": 438,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,38 @@
  },
  "items": [
   {
+   "id": "793614c065c9d7c3",
+   "title": "Labor group seeks wealth tax, more renewable energy investments",
+   "url": "https://newsinfo.inquirer.net/2349463/labor-group-seeks-wealth-tax-more-renewable-energy-investments",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-11-30T15:10:00Z",
+   "first_seen": "2026-11-30T11:35:48Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "labor group",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "ggaviola"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
    "id": "404edf6e417a6b95",
    "title": "Bonifacio Day protesters call for end to political dynasties, higher wages",
    "url": "https://newsinfo.inquirer.net/2349318/bonifacio-day-protesters-call-for-end-to-political-dynasties-higher-wages",
@@ -98,6 +130,146 @@
      "Dona Policar"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "b87d2e6280677040",
+   "title": "Who Benefits from Remote Work?",
+   "url": "https://www.nber.org/papers/w36067",
+   "source": "NBER Working Papers",
+   "source_id": "nber",
+   "layer": "preprint",
+   "type": "Preprint",
+   "published": "2026-11-30T11:35:48Z",
+   "first_seen": "2026-11-30T11:35:48Z",
+   "window_days": 30,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "remote work",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [
+    "Not yet peer-reviewed"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "working_paper",
+    "authors": [
+     "Abhinav Gupta",
+     "Arpit Gupta",
+     "Elena Simintzi"
+    ],
+    "container": "NBER Working Papers",
+    "publisher": "National Bureau of Economic Research"
+   },
+   "date_estimated": true
+  },
+  {
+   "id": "70a06ba1dd009f04",
+   "title": "Gender Disparities in the Welfare Effect of the Minimum Wage",
+   "url": "https://www.nber.org/papers/w36076",
+   "source": "NBER Working Papers",
+   "source_id": "nber",
+   "layer": "preprint",
+   "type": "Preprint",
+   "published": "2026-11-30T11:35:48Z",
+   "first_seen": "2026-11-30T11:35:48Z",
+   "window_days": 30,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "minimum wage",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [
+    "Not yet peer-reviewed"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "working_paper",
+    "authors": [
+     "Decio Coviello",
+     "Erika Deserranno",
+     "Nicola Persico"
+    ],
+    "container": "NBER Working Papers",
+    "publisher": "National Bureau of Economic Research"
+   },
+   "date_estimated": true
+  },
+  {
+   "id": "e9812ccda9c26ea4",
+   "title": "Bangladesh garment workers return to factories as protests ease",
+   "url": "https://bworldonline.com/world/2026/11/30/797618/bangladesh-garment-workers-return-to-factories-as-protests-ease/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-11-30T10:47:52Z",
+   "first_seen": "2026-11-30T11:35:48Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "wages",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "d8de434b5f9ac955",
+   "title": "Visa: Philippine banks ramping up cybersecurity as AI adoption grows",
+   "url": "https://bworldonline.com/banking-finance/2026/11/30/797598/visa-philippine-banks-ramping-up-cybersecurity-as-ai-adoption-grows/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-11-30T10:43:32Z",
+   "first_seen": "2026-11-30T11:35:48Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai adoption",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
    }
   },
   {
