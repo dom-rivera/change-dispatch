@@ -6,13 +6,24 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:28:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:32:04 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Bonifacio Day protesters call for end to political dynasties, higher wages</title>
+      <link>https://newsinfo.inquirer.net/2349318/bonifacio-day-protesters-call-for-end-to-political-dynasties-higher-wages</link>
+      <guid isPermaLink="false">404edf6e417a6b95</guid>
+      <pubDate>Mon, 30 Nov 2026 04:32:04 GMT</pubDate>
+      <description>News · Inquirer News · Published Nov 30, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Dona Policar</dc:creator>
+    </item>
     <item>
       <title>Dole issues pay rules for employees working on Bonifacio Day</title>
       <link>https://newsinfo.inquirer.net/2349257/dole-issues-pay-rules-for-employees-working-on-bonifacio-day</link>
@@ -646,17 +657,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>cbuban</dc:creator>
-    </item>
-    <item>
-      <title>Ilocos, Cagayan Valley minimum wage workers get higher pay</title>
-      <link>https://bworldonline.com/the-nation/2026/11/25/796808/ilocos-cagayan-valley-minimum-wage-workers-get-higher-pay/</link>
-      <guid isPermaLink="false">312c15d9c38c061f</guid>
-      <pubDate>Wed, 25 Nov 2026 19:37:29 GMT</pubDate>
-      <description>News · BusinessWorld · Published Nov 25, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
     </item>
   </channel>
 </rss>

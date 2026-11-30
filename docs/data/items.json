@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T03:28:42Z",
- "count": 432,
+ "generated": "2026-11-30T04:32:04Z",
+ "count": 433,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,38 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "404edf6e417a6b95",
+   "title": "Bonifacio Day protesters call for end to political dynasties, higher wages",
+   "url": "https://newsinfo.inquirer.net/2349318/bonifacio-day-protesters-call-for-end-to-political-dynasties-higher-wages",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-11-30T11:48:02Z",
+   "first_seen": "2026-11-30T04:32:04Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "wages",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Dona Policar"
+    ],
+    "container": "Inquirer News"
+   }
+  },
   {
    "id": "cbc377068e66947d",
    "title": "Dole issues pay rules for employees working on Bonifacio Day",
