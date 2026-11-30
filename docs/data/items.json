@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T18:19:54Z",
- "count": 431,
+ "generated": "2026-11-30T03:28:42Z",
+ "count": 432,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,38 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "cbc377068e66947d",
+   "title": "Dole issues pay rules for employees working on Bonifacio Day",
+   "url": "https://newsinfo.inquirer.net/2349257/dole-issues-pay-rules-for-employees-working-on-bonifacio-day",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-11-30T08:51:55Z",
+   "first_seen": "2026-11-30T03:28:42Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "postie"
+    ],
+    "container": "Inquirer News"
+   }
+  },
   {
    "id": "07eac95f479a4fe2",
    "title": "Balancing innovation, protection cited in making AI work for people",

@@ -6,13 +6,24 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:19:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:28:42 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Dole issues pay rules for employees working on Bonifacio Day</title>
+      <link>https://newsinfo.inquirer.net/2349257/dole-issues-pay-rules-for-employees-working-on-bonifacio-day</link>
+      <guid isPermaLink="false">cbc377068e66947d</guid>
+      <pubDate>Mon, 30 Nov 2026 03:28:42 GMT</pubDate>
+      <description>News · Inquirer News · Published Nov 30, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>postie</dc:creator>
+    </item>
     <item>
       <title>‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid</title>
       <link>https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid</link>
@@ -646,18 +657,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Digital drains: the role of IT-related mental fatigue in the relationship between remote work stressors and psychological detachment</title>
-      <link>https://www.emerald.com/rausp/article-pdf/doi/10.1108/RAUSP-12-2025-0285/12003869/rausp-12-2025-0285en.pdf</link>
-      <guid isPermaLink="false">d964b6f2697ef613</guid>
-      <pubDate>Wed, 25 Nov 2026 19:37:29 GMT</pubDate>
-      <description>Peer-reviewed · RAUSP Management Journal · Published Nov 25, 2026 · Free to read. Topics: Employee well-being, Future of work, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <category>Future of work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>陈效, Yet Mee Lim, Lee Yen Chaw, Choi‐Meng Leong, Chorng Yuan Fung</dc:creator>
     </item>
   </channel>
 </rss>

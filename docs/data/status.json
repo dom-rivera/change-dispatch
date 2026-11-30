@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:19:54Z",
+ "generated": "2026-11-30T03:28:42Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -60,7 +60,7 @@
    "layer": "research",
    "ok": true,
    "found": 15,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "openalex_source": "https://openalex.org/S166002381",
    "journal_matched": "Journal of Applied Psychology",
@@ -86,19 +86,19 @@
    "layer": "research",
    "ok": true,
    "found": 3,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "openalex_source": "https://openalex.org/S206927904",
    "journal_matched": "Asia Pacific Journal of Human Resources",
    "newest_item": "2026-10-01T00:00:00Z",
-   "stale": false
+   "stale": true
   },
   {
    "id": "frontiers-org-psych",
    "name": "Frontiers in Organizational Psychology",
    "layer": "research",
    "ok": true,
-   "found": 25,
+   "found": 22,
    "kept": 8,
    "error": null,
    "openalex_source": "https://openalex.org/S4387291118",
@@ -150,11 +150,11 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 290,
-   "kept": 92,
+   "found": 289,
+   "kept": 91,
    "error": null,
    "results_per_phrase": {
-    "readiness for change": 18,
+    "readiness for change": 16,
     "change readiness": 3,
     "organizational readiness": 25,
     "commitment to change": 0,
@@ -163,7 +163,7 @@
     "occupational self-efficacy": 4,
     "openness to change": 12,
     "resistance to change": 25,
-    "attitudes toward change": 4,
+    "attitudes toward change": 3,
     "change cynicism": 0,
     "organizational change": 25,
     "change management": 25,
@@ -178,7 +178,7 @@
     "transformational leadership": 25,
     "leadership development": 25,
     "remote work": 25,
-    "hybrid work": 17,
+    "hybrid work": 14,
     "reskilling": 14,
     "upskilling": 25,
     "job redesign": 0,
@@ -186,7 +186,7 @@
     "status quo bias": 2,
     "loss aversion": 16
    },
-   "dropped_low_h_index": 117,
+   "dropped_low_h_index": 112,
    "min_h_index": 30,
    "newest_item": "2026-12-31T00:00:00Z",
    "stale": false
@@ -222,10 +222,10 @@
    "name": "PsyArXiv",
    "layer": "preprint",
    "ok": true,
-   "found": 1247,
+   "found": 1198,
    "kept": 13,
    "error": null,
-   "newest_item": "2026-11-29T17:02:39Z",
+   "newest_item": "2026-11-30T00:52:36Z",
    "stale": false
   },
   {
@@ -273,7 +273,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.feedburner.com/adb_news",
-   "newest_item": "2026-11-27T00:00:00Z",
+   "newest_item": "2026-11-30T00:00:00Z",
    "stale": false
   },
   {
@@ -282,7 +282,7 @@
    "layer": "analysis",
    "ok": true,
    "found": 166,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "feed_used": [
     "https://theconversation.com/global/articles.atom",
@@ -292,7 +292,7 @@
     "https://theconversation.com/topics/automation-4443/articles.atom",
     "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"
    ],
-   "newest_item": "2026-11-27T01:19:26Z",
+   "newest_item": "2026-11-30T02:42:17Z",
    "stale": false
   },
   {
@@ -316,7 +316,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-11-29T12:56:39Z",
+   "newest_item": "2026-11-30T03:09:23Z",
    "stale": false
   },
   {
@@ -375,11 +375,11 @@
    "name": "BBC News (Business)",
    "layer": "news",
    "ok": true,
-   "found": 53,
+   "found": 44,
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-11-29T14:37:52Z",
+   "newest_item": "2026-11-30T00:02:13Z",
    "stale": false
   },
   {
@@ -399,11 +399,11 @@
    "name": "CNA (Business)",
    "layer": "news",
    "ok": true,
-   "found": 7,
+   "found": 10,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-11-28T16:36:32Z",
+   "newest_item": "2026-11-30T02:22:33Z",
    "stale": false
   },
   {
@@ -442,7 +442,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-11-29T15:53:50Z",
+   "newest_item": "2026-11-30T03:30:12Z",
    "stale": false
   },
   {
@@ -457,7 +457,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-11-29T17:30:51Z",
+   "newest_item": "2026-11-30T01:39:03Z",
    "stale": false
   },
   {
@@ -466,10 +466,10 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 2,
+   "kept": 1,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-11-30T00:49:04Z",
+   "newest_item": "2026-11-30T11:16:02Z",
    "stale": false
   },
   {
@@ -477,11 +477,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 29,
+   "found": 7,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-11-29T17:43:24Z",
+   "newest_item": "2026-11-30T03:28:07Z",
    "stale": false
   },
   {
