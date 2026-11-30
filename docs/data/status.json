@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:35:48Z",
+ "generated": "2026-11-30T22:56:23Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -20,12 +20,12 @@
    "name": "Journal of Organizational Change Management",
    "layer": "research",
    "ok": true,
-   "found": 2,
-   "kept": 2,
+   "found": 3,
+   "kept": 3,
    "error": null,
    "openalex_source": "https://openalex.org/S197145128",
    "journal_matched": "Journal of Organizational Change Management",
-   "newest_item": "2026-10-16T00:00:00Z",
+   "newest_item": "2026-11-26T00:00:00Z",
    "stale": false
   },
   {
@@ -46,12 +46,12 @@
    "name": "Journal of Organizational Behavior",
    "layer": "research",
    "ok": true,
-   "found": 6,
+   "found": 7,
    "kept": 1,
    "error": null,
    "openalex_source": "https://openalex.org/S160573970",
    "journal_matched": "Journal of Organizational Behavior",
-   "newest_item": "2026-11-27T00:00:00Z",
+   "newest_item": "2026-11-28T00:00:00Z",
    "stale": false
   },
   {
@@ -150,7 +150,7 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 289,
+   "found": 288,
    "kept": 91,
    "error": null,
    "results_per_phrase": {
@@ -186,7 +186,7 @@
     "status quo bias": 2,
     "loss aversion": 16
    },
-   "dropped_low_h_index": 112,
+   "dropped_low_h_index": 115,
    "min_h_index": 30,
    "newest_item": "2026-12-31T00:00:00Z",
    "stale": false
@@ -196,7 +196,7 @@
    "name": "Philippine research search",
    "layer": "research",
    "ok": true,
-   "found": 67,
+   "found": 70,
    "kept": 8,
    "error": null,
    "results_per_phrase": {
@@ -212,7 +212,7 @@
     "self-efficacy": 14,
     "change": 25
    },
-   "dropped_low_h_index": 63,
+   "dropped_low_h_index": 60,
    "min_h_index": 30,
    "newest_item": "2026-11-29T00:00:00Z",
    "stale": false
@@ -222,10 +222,10 @@
    "name": "PsyArXiv",
    "layer": "preprint",
    "ok": true,
-   "found": 1202,
-   "kept": 13,
+   "found": 1244,
+   "kept": 14,
    "error": null,
-   "newest_item": "2026-11-30T09:00:42Z",
+   "newest_item": "2026-11-30T19:02:50Z",
    "stale": false
   },
   {
@@ -281,7 +281,7 @@
    "name": "The Conversation",
    "layer": "analysis",
    "ok": true,
-   "found": 166,
+   "found": 168,
    "kept": 0,
    "error": null,
    "feed_used": [
@@ -292,7 +292,7 @@
     "https://theconversation.com/topics/automation-4443/articles.atom",
     "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"
    ],
-   "newest_item": "2026-11-30T02:42:17Z",
+   "newest_item": "2026-11-30T19:09:09Z",
    "stale": false
   },
   {
@@ -304,20 +304,17 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-11-30T07:21:00Z",
+   "newest_item": "2026-11-30T16:00:00Z",
    "stale": false
   },
   {
    "id": "businessworld",
    "name": "BusinessWorld",
    "layer": "news",
-   "ok": true,
-   "found": 30,
-   "kept": 2,
-   "error": null,
-   "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-11-30T11:36:48Z",
-   "stale": false
+   "ok": false,
+   "found": 0,
+   "kept": 0,
+   "error": "https://www.bworldonline.com/feed/: HTTP 500"
   },
   {
    "id": "inquirer-business",
@@ -325,10 +322,10 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 4,
+   "kept": 2,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-11-30T15:17:47Z",
+   "newest_item": "2026-12-01T02:11:00Z",
    "stale": false
   },
   {
@@ -340,7 +337,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.theguardian.com/business/rss",
-   "newest_item": "2026-11-29T11:00:07Z",
+   "newest_item": "2026-11-30T16:00:01Z",
    "stale": false
   },
   {
@@ -349,10 +346,10 @@
    "layer": "news",
    "ok": true,
    "found": 36,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-11-30T08:00:33Z",
+   "newest_item": "2026-11-30T22:40:51Z",
    "stale": false
   },
   {
@@ -361,13 +358,13 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 4,
+   "kept": 5,
    "error": null,
    "feed_used": [
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-11-30T08:00:33Z",
+   "newest_item": "2026-11-30T20:42:21Z",
    "stale": false
   },
   {
@@ -375,11 +372,11 @@
    "name": "BBC News (Business)",
    "layer": "news",
    "ok": true,
-   "found": 48,
+   "found": 50,
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-11-30T11:18:12Z",
+   "newest_item": "2026-11-30T18:40:42Z",
    "stale": false
   },
   {
@@ -399,11 +396,11 @@
    "name": "CNA (Business)",
    "layer": "news",
    "ok": true,
-   "found": 19,
+   "found": 20,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-11-30T11:08:16Z",
+   "newest_item": "2026-11-30T22:31:42Z",
    "stale": false
   },
   {
@@ -424,10 +421,10 @@
    "layer": "news",
    "ok": true,
    "found": 7,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.hrdive.com/feeds/news/",
-   "newest_item": "2026-11-25T18:06:00Z",
+   "newest_item": "2026-11-30T20:52:00Z",
    "stale": false
   },
   {
@@ -435,14 +432,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 18,
+   "found": 20,
    "kept": 0,
    "error": null,
    "feed_used": [
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-11-30T10:54:49Z",
+   "newest_item": "2026-11-30T19:18:50Z",
    "stale": false
   },
   {
@@ -457,7 +454,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-11-30T11:32:49Z",
+   "newest_item": "2026-11-30T22:54:55Z",
    "stale": false
   },
   {
@@ -466,23 +463,20 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 2,
+   "kept": 1,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-11-30T19:34:48Z",
+   "newest_item": "2026-12-01T05:40:00Z",
    "stale": false
   },
   {
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": true,
-   "found": 5,
+   "ok": false,
+   "found": 0,
    "kept": 0,
-   "error": null,
-   "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-11-30T10:14:49Z",
-   "stale": false
+   "error": "no entries found (not a valid feed?)"
   },
   {
    "id": "malay-mail",
@@ -490,10 +484,10 @@
    "layer": "news",
    "ok": true,
    "found": 50,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-11-30T10:31:00Z",
+   "newest_item": "2026-11-30T23:00:00Z",
    "stale": false
   }
  ]

@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T11:35:48Z",
- "count": 438,
+ "generated": "2026-11-30T22:56:23Z",
+ "count": 444,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,113 @@
  },
  "items": [
   {
+   "id": "532f746d33627020",
+   "title": "Bonifacio Day protesters demand higher pay, ban on dynasties",
+   "url": "https://newsinfo.inquirer.net/2349758/bonifacio-day-protesters-demand-higher-pay-ban-on-dynasties",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-01T05:25:00Z",
+   "first_seen": "2026-11-30T22:56:23Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "wages",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "cbuban"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "b0bece535114a035",
+   "title": "More employers say AI is driving, not reducing, job growth",
+   "url": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/",
+   "source": "HR Dive",
+   "source_id": "hr-dive",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-11-30T20:52:00Z",
+   "first_seen": "2026-11-30T22:56:23Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work",
+    "labor-economics"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    },
+    "labor-economics": {
+     "phrase": "job growth",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Lara Ewen"
+    ],
+    "container": "HR Dive"
+   }
+  },
+  {
+   "id": "7cf5ea2fccef7079",
+   "title": "A Mosaic of Mental Health Literacies: Faith Leaders’ Constructions of Mental Health in Diverse UK Faith Communities",
+   "url": "https://osf.io/preprints/psyarxiv/vgctx_v1/",
+   "source": "PsyArXiv",
+   "source_id": "psyarxiv",
+   "layer": "preprint",
+   "type": "Preprint",
+   "published": "2026-11-30T15:43:50Z",
+   "first_seen": "2026-11-30T22:56:23Z",
+   "window_days": 30,
+   "topics": [
+    "well-being"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "mental health",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [
+    "Not yet peer-reviewed"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "preprint",
+    "container": "PsyArXiv",
+    "doi": "https://doi.org/10.31234/osf.io/vgctx_v1",
+    "authors": [
+     "Blessing Marandure",
+     "Celina Czarnecka",
+     "Raghu Raghavan"
+    ]
+   }
+  },
+  {
    "id": "793614c065c9d7c3",
    "title": "Labor group seeks wealth tax, more renewable energy investments",
    "url": "https://newsinfo.inquirer.net/2349463/labor-group-seeks-wealth-tax-more-renewable-energy-investments",
@@ -98,6 +205,38 @@
      "ggaviola"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "6f8ff4dbd5c235ce",
+   "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+   "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-11-30T12:00:52Z",
+   "first_seen": "2026-11-30T22:56:23Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Jessica Elgot"
+    ],
+    "container": "The Guardian"
    }
   },
   {
@@ -464,6 +603,41 @@
      "jvicente"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "ceb5f56e72a37010",
+   "title": "Dark leadership personality dimensions and job stress are associated through role conflict among Iranian Ministry of Education administrative staff",
+   "url": "https://www.nature.com/articles/s41598-026-83171-5_reference.pdf",
+   "source": "Scientific Reports",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-29T00:00:00Z",
+   "first_seen": "2026-11-30T22:56:23Z",
+   "window_days": 60,
+   "topics": [
+    "well-being"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "job stress",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Bahar Hashempour",
+     "Mohammad Feizi Zengir",
+     "Farnaz Asadiof"
+    ],
+    "container": "Scientific Reports",
+    "doi": "https://doi.org/10.1038/s41598-026-83171-5"
    }
   },
   {
@@ -1056,7 +1230,7 @@
     "kind": "journal",
     "authors": [
      "Faez Nasser Mugahed",
-     "Mansour Al-Abdi"
+     "Mansour Saleh Al-Abdi"
     ],
     "container": "Management & Marketing",
     "volume": "21",
@@ -1934,6 +2108,55 @@
      "cbuban"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "d0c5bfd984dec794",
+   "title": "The role of artificial intelligence in change management: ethical and organizational culture implications",
+   "url": "https://researchonline.gcu.ac.uk/ws/files/118212027/116644144.pdf",
+   "source": "Journal of Organizational Change Management",
+   "source_id": "jocm",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-26T00:00:00Z",
+   "first_seen": "2026-11-30T22:56:23Z",
+   "window_days": 60,
+   "topics": [
+    "change-management",
+    "psych-safety",
+    "ai-at-work"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "change management",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "organizational culture",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "David Edgar",
+     "Roberto Biloslavo",
+     "Matteo Rizzo"
+    ],
+    "container": "Journal of Organizational Change Management",
+    "first_page": "1",
+    "last_page": "35",
+    "doi": "https://doi.org/10.1108/jocm-12-2024-0806"
    }
   },
   {
@@ -2860,7 +3083,7 @@
    "cite": {
     "kind": "journal",
     "authors": [
-     "Ernesto Rosario Hernández",
+     "Ernesto Rosario-Hernández",
      "Lillian V. Rovira-Millán",
      "Ángela Velázquez Lugo",
      "Nidia Rodríguez",
@@ -4268,7 +4491,7 @@
      "José L. Sosa–León",
      "Marina Fernández Miranda",
      "Fabiola J. Pinto Granda",
-     "Elberth E. García Panta",
+     "Elberth Enrique García Panta",
      "Adolfo Antenor Jurado Rosas"
     ],
     "container": "Logistics",
@@ -4314,6 +4537,8 @@
     "container": "EDUKASIA Jurnal Pendidikan dan Pembelajaran",
     "volume": "7",
     "issue": "2",
+    "first_page": "1055",
+    "last_page": "1066",
     "doi": "https://doi.org/10.62775/edukasia.v7i2.2224"
    }
   },
@@ -7503,54 +7728,6 @@
    }
   },
   {
-   "id": "f35491635ea1c4f7",
-   "title": "Awareness, attitudes, willingness, and organizational readiness regarding decentralized clinical trials among Saudi healthcare professionals: a cross-sectional study",
-   "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1975942/pdf",
-   "source": "Frontiers in Medicine",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-12T00:00:00Z",
-   "first_seen": "2026-11-13T17:24:30Z",
-   "window_days": 60,
-   "topics": [
-    "change-readiness"
-   ],
-   "why": {
-    "change-readiness": {
-     "phrase": "organizational readiness",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Nada Alsuhebany",
-     "Ibrahim M. Asiri",
-     "Salwa Y. Hafez",
-     "Faten Alhomoud",
-     "Haya Alayadi",
-     "Fawaz M. Alotaibi",
-     "Khalid A. Al Sulaiman",
-     "Eman S. Alsulmi",
-     "Abdulrahman I. Alshaya",
-     "Mohammed J. Alfardan",
-     "Balqees A. Alsaleh",
-     "Munthir Abdulmajeed Aldukhi",
-     "Khalid A. Alamer"
-    ],
-    "container": "Frontiers in Medicine",
-    "volume": "13",
-    "first_page": "1975942",
-    "last_page": "1975942",
-    "doi": "https://doi.org/10.3389/fmed.2026.1975942"
-   }
-  },
-  {
    "id": "72949e2e7b340066",
    "title": "Job performance, job satisfaction, and workload as correlates of occupational self-efficacy in educators from rural areas of Peru",
    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1951678/pdf",
@@ -7664,6 +7841,54 @@
     "first_page": "102284",
     "last_page": "102284",
     "doi": "https://doi.org/10.1016/j.sftr.2026.102284"
+   }
+  },
+  {
+   "id": "f35491635ea1c4f7",
+   "title": "Awareness, attitudes, willingness, and organizational readiness regarding decentralized clinical trials among Saudi healthcare professionals: a cross-sectional study",
+   "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1975942/pdf",
+   "source": "Frontiers in Medicine",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-12T00:00:00Z",
+   "first_seen": "2026-11-13T17:24:30Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "organizational readiness",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Nada Alsuhebany",
+     "Ibrahim M. Asiri",
+     "Salwa Y. Hafez",
+     "Faten Alhomoud",
+     "Haya Alayadi",
+     "Fawaz M. Alotaibi",
+     "Khalid A. Al Sulaiman",
+     "Eman S. Alsulmi",
+     "Abdulrahman I. Alshaya",
+     "Mohammed J. Alfardan",
+     "Balqees A. Alsaleh",
+     "Munthir Abdulmajeed Aldukhi",
+     "Khalid A. Alamer"
+    ],
+    "container": "Frontiers in Medicine",
+    "volume": "13",
+    "first_page": "1975942",
+    "last_page": "1975942",
+    "doi": "https://doi.org/10.3389/fmed.2026.1975942"
    }
   },
   {

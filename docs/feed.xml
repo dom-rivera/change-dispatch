@@ -6,13 +6,77 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:35:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:56:23 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Bonifacio Day protesters demand higher pay, ban on dynasties</title>
+      <link>https://newsinfo.inquirer.net/2349758/bonifacio-day-protesters-demand-higher-pay-ban-on-dynasties</link>
+      <guid isPermaLink="false">532f746d33627020</guid>
+      <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 1, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>cbuban</dc:creator>
+    </item>
+    <item>
+      <title>More employers say AI is driving, not reducing, job growth</title>
+      <link>https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/</link>
+      <guid isPermaLink="false">b0bece535114a035</guid>
+      <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
+      <description>News · HR Dive · Published Nov 30, 2026 · Free to read. Topics: AI at work, Labor economics.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Labor economics</category>
+      <dc:creator>Lara Ewen</dc:creator>
+    </item>
+    <item>
+      <title>A Mosaic of Mental Health Literacies: Faith Leaders’ Constructions of Mental Health in Diverse UK Faith Communities</title>
+      <link>https://osf.io/preprints/psyarxiv/vgctx_v1/</link>
+      <guid isPermaLink="false">7cf5ea2fccef7079</guid>
+      <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
+      <description>Preprint · PsyArXiv · Published Nov 30, 2026 · Free to read · Not yet peer-reviewed. Topics: Employee well-being.</description>
+      <category>Preprint</category>
+      <category>Employee well-being</category>
+      <dc:creator>Blessing Marandure, Celina Czarnecka, Raghu Raghavan</dc:creator>
+    </item>
+    <item>
+      <title>Burnham must change AI strategy to protect British people and jobs, says Kendall</title>
+      <link>https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall</link>
+      <guid isPermaLink="false">6f8ff4dbd5c235ce</guid>
+      <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Nov 30, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Jessica Elgot</dc:creator>
+    </item>
+    <item>
+      <title>Dark leadership personality dimensions and job stress are associated through role conflict among Iranian Ministry of Education administrative staff</title>
+      <link>https://www.nature.com/articles/s41598-026-83171-5_reference.pdf</link>
+      <guid isPermaLink="false">ceb5f56e72a37010</guid>
+      <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
+      <description>Peer-reviewed · Scientific Reports · Published Nov 29, 2026 · Free to read. Topics: Employee well-being.</description>
+      <category>Peer-reviewed</category>
+      <category>Employee well-being</category>
+      <dc:creator>Bahar Hashempour, Mohammad Feizi Zengir, Farnaz Asadiof</dc:creator>
+    </item>
+    <item>
+      <title>The role of artificial intelligence in change management: ethical and organizational culture implications</title>
+      <link>https://researchonline.gcu.ac.uk/ws/files/118212027/116644144.pdf</link>
+      <guid isPermaLink="false">d0c5bfd984dec794</guid>
+      <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
+      <description>Peer-reviewed · Journal of Organizational Change Management · Published Nov 26, 2026 · Free to read. Topics: Change management, Psychological safety and culture, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Change management</category>
+      <category>Psychological safety and culture</category>
+      <category>AI at work</category>
+      <dc:creator>David Edgar, Roberto Biloslavo, Matteo Rizzo</dc:creator>
+    </item>
     <item>
       <title>Labor group seeks wealth tax, more renewable energy investments</title>
       <link>https://newsinfo.inquirer.net/2349463/labor-group-seeks-wealth-tax-more-renewable-energy-investments</link>
@@ -213,7 +277,7 @@
       <description>Peer-reviewed · Management &amp; Marketing · Published Nov 27, 2026 · Free to read. Topics: Psychological safety and culture.</description>
       <category>Peer-reviewed</category>
       <category>Psychological safety and culture</category>
-      <dc:creator>Faez Nasser Mugahed, Mansour Al-Abdi</dc:creator>
+      <dc:creator>Faez Nasser Mugahed, Mansour Saleh Al-Abdi</dc:creator>
     </item>
     <item>
       <title>Teacher innovative work behavior in public senior high schools: the sequential mediating roles of psychological safety and work engagement</title>
@@ -590,71 +654,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>ctulipat</dc:creator>
-    </item>
-    <item>
-      <title>DOLE eyes conclusion of C. Luzon wage hike talks before Christmas</title>
-      <link>https://newsinfo.inquirer.net/2347608/dole-eyes-conclusion-of-c-luzon-wage-hike-talks-before-christmas</link>
-      <guid isPermaLink="false">ce03afa79ef96dcc</guid>
-      <pubDate>Thu, 26 Nov 2026 10:55:02 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>ggaviola</dc:creator>
-    </item>
-    <item>
-      <title>Rising fuel costs, currency woes force AirAsia layoffs</title>
-      <link>https://business.inquirer.net/622951/rising-fuel-costs-currency-woes-force-airasia-layoffs</link>
-      <guid isPermaLink="false">66ff339f142d1fd9</guid>
-      <pubDate>Thu, 26 Nov 2026 10:55:02 GMT</pubDate>
-      <description>News · Inquirer Business · Published Nov 26, 2026 · Free to read. Topics: Organizational change, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>jcristobal</dc:creator>
-    </item>
-    <item>
-      <title>PhilHealth urged to reconsider 20% TAPAT benefit scheme</title>
-      <link>https://newsinfo.inquirer.net/2347544/philhealth-urged-to-reconsider-20-tapat-benefit-scheme</link>
-      <guid isPermaLink="false">cfb739e779e525ea</guid>
-      <pubDate>Thu, 26 Nov 2026 10:55:02 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>postie</dc:creator>
-    </item>
-    <item>
-      <title>Quality jobs to sustain gains vs poverty — ILO</title>
-      <link>https://bworldonline.com/labor-and-management/2026/11/26/797053/quality-jobs-to-sustain-gains-vs-poverty-ilo/</link>
-      <guid isPermaLink="false">36c5f55633fff7f7</guid>
-      <pubDate>Thu, 26 Nov 2026 10:55:02 GMT</pubDate>
-      <description>News · BusinessWorld · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Gabay Guro offers mental health, wellness support to teachers</title>
-      <link>https://bworldonline.com/corporate/2026/11/26/796982/gabay-guro-offers-mental-health-wellness-support-to-teachers/</link>
-      <guid isPermaLink="false">562ce59b389e7dda</guid>
-      <pubDate>Thu, 26 Nov 2026 10:55:02 GMT</pubDate>
-      <description>News · BusinessWorld · Published Nov 26, 2026 · Free to read. Topics: Employee well-being, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Employee well-being</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Labor group decries AirAsia's layoff of 90 pilots amid union drive</title>
-      <link>https://www.philstar.com/headlines/2026/11/26/2572809/labor-group-decries-airasias-layoff-90-pilots-amid-union-drive</link>
-      <guid isPermaLink="false">49cf1b083149a03d</guid>
-      <pubDate>Thu, 26 Nov 2026 10:55:02 GMT</pubDate>
-      <description>News · Philstar Business · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
     </item>
   </channel>
 </rss>
