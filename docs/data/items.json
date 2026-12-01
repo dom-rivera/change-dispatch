@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T10:58:03Z",
- "count": 446,
+ "generated": "2026-12-01T12:13:46Z",
+ "count": 455,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,38 @@
  },
  "items": [
   {
+   "id": "5dcd64f793c0a6ea",
+   "title": "Filipinos urged to join Dec. 9 nationwide anti-corruption rally",
+   "url": "https://newsinfo.inquirer.net/2350335/filipinos-urged-to-join-dec-9-nationwide-anti-corruption-rally",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-01T19:24:00Z",
+   "first_seen": "2026-12-01T12:13:46Z",
+   "window_days": 7,
+   "topics": [
+    "psych-safety"
+   ],
+   "why": {
+    "psych-safety": {
+     "phrase": "remain silent",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "ggaviola"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
    "id": "5ae51802557343f2",
    "title": "Mindoro farmers may get cash aid, crop insurance amid El Niño",
    "url": "https://newsinfo.inquirer.net/2350046/mindoro-farmers-may-get-cash-aid-crop-insurance-amid-el-nino",
@@ -98,6 +130,104 @@
      "cavendano"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "867a3d18a6ff5b72",
+   "title": "Dole orders monitoring of fireworks businesses",
+   "url": "https://www.sunstar.com.ph/cebu/dole-orders-monitoring-of-fireworks-businesses",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-01T11:56:20Z",
+   "first_seen": "2026-12-01T12:13:46Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Denise Mae P. Codis"
+    ],
+    "container": "SunStar"
+   }
+  },
+  {
+   "id": "8ef03680dd1e8fef",
+   "title": "Going into ube farming: The OFWs",
+   "url": "https://bworldonline.com/opinion/2026/12/01/797934/going-into-ube-farming-the-ofws/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-01T11:41:36Z",
+   "first_seen": "2026-12-01T12:13:46Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "ofws",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [
+    "Opinion"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "5037e1622cc7c331",
+   "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+   "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+   "source": "NPR (Business)",
+   "source_id": "npr-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-01T11:30:00Z",
+   "first_seen": "2026-12-01T12:13:46Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Greg Rosalsky"
+    ],
+    "container": "NPR"
    }
   },
   {
@@ -503,6 +633,206 @@
      "postie"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "308717518b761471",
+   "title": "Assessing organizational readiness for AI-enabled recruitment in the banking sector: a TOE-based integrated MCDM framework",
+   "url": "https://link.springer.com/content/pdf/10.1186/s43093-026-01046-7.pdf",
+   "source": "Future Business Journal",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-01T12:13:46Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness",
+    "ai-at-work"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "organizational readiness",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Kiarash Naseri",
+     "Saeid Aibaghi Esfahani",
+     "Reza Sheikh"
+    ],
+    "container": "Future Business Journal",
+    "volume": "12",
+    "issue": "1",
+    "first_page": "345",
+    "doi": "https://doi.org/10.1186/s43093-026-01046-7"
+   }
+  },
+  {
+   "id": "03c569385088f0e2",
+   "title": "Organisational readiness, facilitators and barriers to the uptake of intravenous iron for the treatment of maternal anaemia in Nigeria: A mixed-methods pre-implementation assessment",
+   "url": "https://doi.org/10.1371/journal.pone.0355760",
+   "source": "PLoS ONE",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-01T12:13:46Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "organisational readiness",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Mobolanle Rasheedat Balogun",
+     "Chisom Obi‐Jeff",
+     "Yusuf Adetomiwa Adelabu",
+     "Bosede Bukola Afolabi",
+     "Charles Ameh"
+    ],
+    "container": "PLoS ONE",
+    "volume": "21",
+    "issue": "11",
+    "first_page": "e0355760",
+    "last_page": "e0355760",
+    "doi": "https://doi.org/10.1371/journal.pone.0355760"
+   }
+  },
+  {
+   "id": "799993ada00f281c",
+   "title": "Workforce Training Needs for the Use of AI in Public Health in the United States: Cross-Sectional Job Analysis",
+   "url": "https://doi.org/10.2196/95568",
+   "source": "JMIR Formative Research",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-01T12:13:46Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work",
+    "ai-at-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "workforce training",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ashish Joshi",
+     "Nidhi Mittal",
+     "Niharika Jha",
+     "Shongkour Roy",
+     "Zebunnesa Zeba",
+     "Michael Arthur Ofori",
+     "Brian McGoldrick",
+     "Stella Dockery",
+     "John Auerbach",
+     "Jean A. Cadet",
+     "Jessica Sloan Kruger",
+     "Robert Leeman",
+     "Kerry Mitchell",
+     "Guillaume Molter",
+     "Andrew M. Naidech",
+     "Elahe Nezami",
+     "Sylvester Olubolu Orimaye",
+     "Courtney M. Queen",
+     "Umair Shah",
+     "Daniel Smith",
+     "Abdul Shaikh",
+     "Melissa Tracy",
+     "Edward J. Trapido",
+     "Jorg Westermann",
+     "Andrew Wiss",
+     "Jonathan Zaccarini",
+     "Eduardo Ruiz",
+     "Jamie M. Atchison",
+     "Laura Magana"
+    ],
+    "container": "JMIR Formative Research",
+    "volume": "10",
+    "first_page": "e95568",
+    "last_page": "e95568",
+    "doi": "https://doi.org/10.2196/95568"
+   }
+  },
+  {
+   "id": "0fa989858997f42f",
+   "title": "Health emergency workforce training needs in the WHO European Region: analysis of self-assessment annual report narrative comments, 2023–2024",
+   "url": "https://doi.org/10.3389/fpubh.2026.1963486",
+   "source": "Frontiers in Public Health",
+   "source_id": "ph-research",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-01T12:13:46Z",
+   "window_days": 90,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "workforce training",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Mercedes Rumi",
+     "Katrina Litam",
+     "Sonam Wangdi",
+     "Janusz Janiec",
+     "Cynthia Bell",
+     "S Lindmark",
+     "Frederik Anton Copper",
+     "Shanlong Ding",
+     "Tanja Schmidt",
+     "Sevil Huseynova",
+     "Yolanda Bayugo"
+    ],
+    "container": "Frontiers in Public Health",
+    "volume": "14",
+    "first_page": "1963486",
+    "doi": "https://doi.org/10.3389/fpubh.2026.1963486"
    }
   },
   {
@@ -2693,6 +3023,45 @@
      "Peter Szecsi",
      "Barnabas Szaszi"
     ]
+   }
+  },
+  {
+   "id": "eb1e7bafe011b874",
+   "title": "MENGELOLA EFISIENSI DAN AUTENTISITAS DALAM PEMASARAN KONTEN BERBASIS GENERATIVE AI PADA UMKM: INTEGRASI TECHNOLOGY–ORGANIZATION–ENVIRONMENT, RESOURCE-BASED VIEW, DAN SOCIO-TECHNICAL SYSTEMS THEORY",
+   "url": "https://journal.unpas.ac.id/index.php/pendas/article/download/76110/44602",
+   "source": "Pendas Jurnal Ilmiah Pendidikan Dasar",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-25T00:00:00Z",
+   "first_seen": "2026-12-01T12:13:46Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "generative ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ageng Jihan Faradilla",
+     "Karin Rimina Bangun",
+     "Nesah Sartika Harahap",
+     "Cindy Lastiur Silaen",
+     "Dea Divella Br Tarigan"
+    ],
+    "container": "Pendas Jurnal Ilmiah Pendidikan Dasar",
+    "volume": "11",
+    "issue": "4",
+    "doi": "https://doi.org/10.23969/jp.v11i04.76110"
    }
   },
   {
@@ -12203,43 +12572,6 @@
    }
   },
   {
-   "id": "d4f9d638f8e0e75e",
-   "title": "Mapping interdependencies among challenges to artificial intelligence adoption in drug discovery",
-   "url": "https://www.nature.com/articles/s41599-026-08833-1_reference.pdf",
-   "source": "Humanities and Social Sciences Communications",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-10-26T00:00:00Z",
-   "first_seen": "2026-11-10T05:10:30Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "artificial intelligence adoption",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Lara Alhajj",
-     "Labaran Isiaku",
-     "Abubakar Sadiq Muhammad",
-     "Jana Alhajj",
-     "Abdillahi Mohamoud Sheikh Muse"
-    ],
-    "container": "Humanities and Social Sciences Communications",
-    "doi": "https://doi.org/10.1057/s41599-026-08833-1"
-   }
-  },
-  {
    "id": "96dea557525af812",
    "title": "Network analysis of the relationship between change fatigue and work withdrawal behavior among Chinese nurses",
    "url": "https://doi.org/10.1186/s12912-026-05535-6",
@@ -12325,6 +12657,43 @@
     "first_page": "1999813",
     "last_page": "1999813",
     "doi": "https://doi.org/10.3389/fpsyg.2026.1999813"
+   }
+  },
+  {
+   "id": "d4f9d638f8e0e75e",
+   "title": "Mapping interdependencies among challenges to artificial intelligence adoption in drug discovery",
+   "url": "https://www.nature.com/articles/s41599-026-08833-1_reference.pdf",
+   "source": "Humanities and Social Sciences Communications",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-10-26T00:00:00Z",
+   "first_seen": "2026-11-10T05:10:30Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "artificial intelligence adoption",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Lara Alhajj",
+     "Labaran Isiaku",
+     "Abubakar Sadiq Muhammad",
+     "Jana Alhajj",
+     "Abdillahi Mohamoud Sheikh Muse"
+    ],
+    "container": "Humanities and Social Sciences Communications",
+    "doi": "https://doi.org/10.1057/s41599-026-08833-1"
    }
   },
   {

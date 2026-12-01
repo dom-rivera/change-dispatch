@@ -6,13 +6,110 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:58:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:13:46 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Filipinos urged to join Dec. 9 nationwide anti-corruption rally</title>
+      <link>https://newsinfo.inquirer.net/2350335/filipinos-urged-to-join-dec-9-nationwide-anti-corruption-rally</link>
+      <guid isPermaLink="false">5dcd64f793c0a6ea</guid>
+      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 1, 2026 · Free to read. Topics: Psychological safety and culture, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Psychological safety and culture</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>ggaviola</dc:creator>
+    </item>
+    <item>
+      <title>Dole orders monitoring of fireworks businesses</title>
+      <link>https://www.sunstar.com.ph/cebu/dole-orders-monitoring-of-fireworks-businesses</link>
+      <guid isPermaLink="false">867a3d18a6ff5b72</guid>
+      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
+      <description>News · SunStar · Published Dec 1, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Denise Mae P. Codis</dc:creator>
+    </item>
+    <item>
+      <title>Going into ube farming: The OFWs</title>
+      <link>https://bworldonline.com/opinion/2026/12/01/797934/going-into-ube-farming-the-ofws/</link>
+      <guid isPermaLink="false">8ef03680dd1e8fef</guid>
+      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 1, 2026 · Free to read · Opinion. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>AI is coming for Santa's job. How much is a human ho-ho-ho really worth?</title>
+      <link>https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth</link>
+      <guid isPermaLink="false">5037e1622cc7c331</guid>
+      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
+      <description>News · NPR (Business) · Published Dec 1, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Greg Rosalsky</dc:creator>
+    </item>
+    <item>
+      <title>Assessing organizational readiness for AI-enabled recruitment in the banking sector: a TOE-based integrated MCDM framework</title>
+      <link>https://link.springer.com/content/pdf/10.1186/s43093-026-01046-7.pdf</link>
+      <guid isPermaLink="false">308717518b761471</guid>
+      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
+      <description>Peer-reviewed · Future Business Journal · Published Nov 30, 2026 · Free to read. Topics: Change readiness, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Change readiness</category>
+      <category>AI at work</category>
+      <dc:creator>Kiarash Naseri, Saeid Aibaghi Esfahani, Reza Sheikh</dc:creator>
+    </item>
+    <item>
+      <title>Organisational readiness, facilitators and barriers to the uptake of intravenous iron for the treatment of maternal anaemia in Nigeria: A mixed-methods pre-implementation assessment</title>
+      <link>https://doi.org/10.1371/journal.pone.0355760</link>
+      <guid isPermaLink="false">03c569385088f0e2</guid>
+      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
+      <description>Peer-reviewed · PLoS ONE · Published Nov 30, 2026 · Free to read. Topics: Change readiness.</description>
+      <category>Peer-reviewed</category>
+      <category>Change readiness</category>
+      <dc:creator>Mobolanle Rasheedat Balogun, Chisom Obi‐Jeff, Yusuf Adetomiwa Adelabu, Bosede Bukola Afolabi, Charles Ameh</dc:creator>
+    </item>
+    <item>
+      <title>Workforce Training Needs for the Use of AI in Public Health in the United States: Cross-Sectional Job Analysis</title>
+      <link>https://doi.org/10.2196/95568</link>
+      <guid isPermaLink="false">799993ada00f281c</guid>
+      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
+      <description>Peer-reviewed · JMIR Formative Research · Published Nov 30, 2026 · Free to read. Topics: Future of work, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Future of work</category>
+      <category>AI at work</category>
+      <dc:creator>Ashish Joshi, Nidhi Mittal, Niharika Jha, Shongkour Roy, Zebunnesa Zeba, Michael Arthur Ofori</dc:creator>
+    </item>
+    <item>
+      <title>Health emergency workforce training needs in the WHO European Region: analysis of self-assessment annual report narrative comments, 2023–2024</title>
+      <link>https://doi.org/10.3389/fpubh.2026.1963486</link>
+      <guid isPermaLink="false">0fa989858997f42f</guid>
+      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Public Health · Published Nov 30, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Future of work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Mercedes Rumi, Katrina Litam, Sonam Wangdi, Janusz Janiec, Cynthia Bell, S Lindmark</dc:creator>
+    </item>
+    <item>
+      <title>MENGELOLA EFISIENSI DAN AUTENTISITAS DALAM PEMASARAN KONTEN BERBASIS GENERATIVE AI PADA UMKM: INTEGRASI TECHNOLOGY–ORGANIZATION–ENVIRONMENT, RESOURCE-BASED VIEW, DAN SOCIO-TECHNICAL SYSTEMS THEORY</title>
+      <link>https://journal.unpas.ac.id/index.php/pendas/article/download/76110/44602</link>
+      <guid isPermaLink="false">eb1e7bafe011b874</guid>
+      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
+      <description>Peer-reviewed · Pendas Jurnal Ilmiah Pendidikan Dasar · Published Nov 25, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Ageng Jihan Faradilla, Karin Rimina Bangun, Nesah Sartika Harahap, Cindy Lastiur Silaen, Dea Divella Br Tarigan</dc:creator>
+    </item>
     <item>
       <title>Mindoro farmers may get cash aid, crop insurance amid El Niño</title>
       <link>https://newsinfo.inquirer.net/2350046/mindoro-farmers-may-get-cash-aid-crop-insurance-amid-el-nino</link>
@@ -558,101 +655,6 @@
       <category>News</category>
       <category>Organizational change</category>
       <category>AI at work</category>
-    </item>
-    <item>
-      <title>PAO proposes aligning compensation for unjustly detained with minimum wage</title>
-      <link>https://www.gmanetwork.com/news/topstories/nation/1010902/pao-proposes-aligning-compensation-for-unjustly-detained-with-minimum-wage/story/</link>
-      <guid isPermaLink="false">2999d20fa44f2632</guid>
-      <pubDate>Thu, 26 Nov 2026 19:18:18 GMT</pubDate>
-      <description>News · GMA News · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>I’m an AI leader at a tech giant. Our industry has stopped taking safety seriously | Anonymous</title>
-      <link>https://www.theguardian.com/commentisfree/2026/nov/26/ai-leader-tech-giant-trust-safeguarding-privacy-profit</link>
-      <guid isPermaLink="false">ce7382d8a686ec9c</guid>
-      <pubDate>Thu, 26 Nov 2026 19:18:18 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Nov 26, 2026 · Free to read · Opinion. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Anonymous</dc:creator>
-    </item>
-    <item>
-      <title>DoLE urged to monitor agri wages</title>
-      <link>https://bworldonline.com/the-nation/2026/11/26/797164/dole-urged-to-monitor-agri-wages/</link>
-      <guid isPermaLink="false">34246933e5ce3218</guid>
-      <pubDate>Thu, 26 Nov 2026 19:18:18 GMT</pubDate>
-      <description>News · BusinessWorld · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Less restrictive AI policy needed for PHL to catch up, lawmaker says</title>
-      <link>https://bworldonline.com/the-nation/2026/11/26/797161/less-restrictive-ai-policy-needed-for-phl-to-catch-up-lawmaker-says/</link>
-      <guid isPermaLink="false">c05a559cb1af2478</guid>
-      <pubDate>Thu, 26 Nov 2026 19:18:18 GMT</pubDate>
-      <description>News · BusinessWorld · Published Nov 26, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>AirAsia Philippines cuts workforce as fuel, forex pressures drive up costs</title>
-      <link>https://bworldonline.com/corporate/2026/11/26/797134/airasia-philippines-cuts-workforce-as-fuel-forex-pressures-drive-up-costs/</link>
-      <guid isPermaLink="false">7aa9b490b40b028f</guid>
-      <pubDate>Thu, 26 Nov 2026 19:18:18 GMT</pubDate>
-      <description>News · BusinessWorld · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Employers: do you have concerns about the rollout of Muse and other AI agents?</title>
-      <link>https://www.theguardian.com/technology/2026/nov/26/employers-do-you-have-concerns-about-the-rollout-of-muse-and-other-ai-agents</link>
-      <guid isPermaLink="false">14b311d8c98d5d2c</guid>
-      <pubDate>Thu, 26 Nov 2026 19:18:18 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Nov 26, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Guardian community team</dc:creator>
-    </item>
-    <item>
-      <title>Generative AI and Perceived Team Innovation Performance in Tourism Enterprises: Dual Pathways and the Moderating Role of Team Psychological Safety</title>
-      <link>https://doi.org/10.3390/systems14121528</link>
-      <guid isPermaLink="false">66cf4ee98073a03b</guid>
-      <pubDate>Thu, 26 Nov 2026 19:18:18 GMT</pubDate>
-      <description>Peer-reviewed · Systems · Published Nov 25, 2026 · Free to read. Topics: Psychological safety and culture, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Psychological safety and culture</category>
-      <category>AI at work</category>
-      <dc:creator>Wenjuan Tu, Jialu Chen, Yongyue Zhu</dc:creator>
-    </item>
-    <item>
-      <title>Factors associated with attitudes toward generative artificial intelligence among healthcare professionals: a cross-sectional survey using multi-group structural equation modeling</title>
-      <link>https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1997260/pdf</link>
-      <guid isPermaLink="false">b201f64423e3b4b6</guid>
-      <pubDate>Thu, 26 Nov 2026 19:18:18 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychiatry · Published Nov 25, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Yanyan Liu, 葛志勤, Jiaqi Shi, Wenjing Li, Guo Zhang, Yuya Song</dc:creator>
-    </item>
-    <item>
-      <title>PENGARUH TRANSFORMASI SIMRS DAN KOMPETENSI DIGITAL TERHADAP TECHNOSTRESS STAF DENGAN DIGITAL CONFIDENCE SEBAGAI VARIABEL INTERVENING DI DKH HOSPITALS CIBADAK</title>
-      <link>https://journal.unpas.ac.id/index.php/pendas/article/download/74204/43939</link>
-      <guid isPermaLink="false">a0336d4dd2c4fc05</guid>
-      <pubDate>Thu, 26 Nov 2026 19:18:18 GMT</pubDate>
-      <description>Peer-reviewed · Pendas Jurnal Ilmiah Pendidikan Dasar · Published Nov 23, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Taruma B Tribudiman, Supriyantoro, Rina Anindita</dc:creator>
     </item>
   </channel>
 </rss>
