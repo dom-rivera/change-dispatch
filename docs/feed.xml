@@ -6,13 +6,77 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:13:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:18:00 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Expect more job losses as AI improves</title>
+      <link>https://www.philstar.com/business/2026/12/02/2573935/expect-more-job-losses-ai-improves</link>
+      <guid isPermaLink="false">9b013a36263a22bf</guid>
+      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
+      <description>News · Philstar Business · Published Dec 1, 2026 · Free to read. Topics: AI at work, Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Marianne Go</dc:creator>
+    </item>
+    <item>
+      <title>AI stocks rebound, yields rise ahead of jobs data</title>
+      <link>https://www.channelnewsasia.com/business/ai-stocks-rebound-yields-rise-ahead-jobs-data-6594806</link>
+      <guid isPermaLink="false">f66582698c300461</guid>
+      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 1, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+    </item>
+    <item>
+      <title>Workers using AI say they feel like managers — without the training</title>
+      <link>https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/</link>
+      <guid isPermaLink="false">55e601781b0d1da2</guid>
+      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
+      <description>News · HR Dive · Published Dec 1, 2026 · Free to read. Topics: Leadership and change communication, AI at work.</description>
+      <category>News</category>
+      <category>Leadership and change communication</category>
+      <category>AI at work</category>
+      <dc:creator>Kathryn Moody</dc:creator>
+    </item>
+    <item>
+      <title>DOLE orders fireworks businesses to ensure compliance with safety standards</title>
+      <link>https://www.gmanetwork.com/news/money/economy/1011371/dole-orders-fireworks-businesses-to-ensure-compliance-with-safety-standards/story/</link>
+      <guid isPermaLink="false">0f1336cfe7847fe4</guid>
+      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
+      <description>News · GMA News · Published Dec 1, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>IT-BPM sector on track to reach $42.3 billion in revenues this year</title>
+      <link>https://bworldonline.com/top-stories/2026/12/01/797966/it-bpm-sector-on-track-to-reach-42-3-billion-in-revenues-this-year/</link>
+      <guid isPermaLink="false">e4af5139182c208d</guid>
+      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 1, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Future of work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>Employers ordered to submit minimum wage report</title>
+      <link>https://bworldonline.com/the-nation/2026/12/01/797999/employers-ordered-to-submit-minimum-wage-report/</link>
+      <guid isPermaLink="false">228e7f154fa477bb</guid>
+      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 1, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
     <item>
       <title>Filipinos urged to join Dec. 9 nationwide anti-corruption rally</title>
       <link>https://newsinfo.inquirer.net/2350335/filipinos-urged-to-join-dec-9-nationwide-anti-corruption-rally</link>
@@ -179,7 +243,7 @@
       <link>https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall</link>
       <guid isPermaLink="false">6f8ff4dbd5c235ce</guid>
       <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Nov 30, 2026 · Free to read. Topics: AI at work.</description>
+      <description>News · The Guardian (Work &amp; careers) · Published Nov 30, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Jessica Elgot</dc:creator>
@@ -590,71 +654,6 @@
       <category>Peer-reviewed</category>
       <category>AI at work</category>
       <dc:creator>Pedro J. Ramos‐Villagrasa, María Patricia Navas, Ioannis Nikolaou, Ramón Hermoso</dc:creator>
-    </item>
-    <item>
-      <title>No flight disruptions despite job cuts—AirAsia PH</title>
-      <link>https://business.inquirer.net/623098/no-flight-disruptions-despite-job-cutsairasia-ph</link>
-      <guid isPermaLink="false">e4a477f6bd8f6b23</guid>
-      <pubDate>Fri, 27 Nov 2026 05:22:30 GMT</pubDate>
-      <description>News · Inquirer Business · Published Nov 27, 2026 · Free to read. Topics: Organizational change, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>jcristobal</dc:creator>
-    </item>
-    <item>
-      <title>Labor group seeks probe into AirAsia’s retrenchment of 90 pilots</title>
-      <link>https://newsinfo.inquirer.net/2347824/labor-group-seeks-probe-into-airasias-retrenchment-of-90-pilots-2</link>
-      <guid isPermaLink="false">92081439c95d328d</guid>
-      <pubDate>Fri, 27 Nov 2026 04:18:09 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cbuban</dc:creator>
-    </item>
-    <item>
-      <title>SAP reportedly considering at least 10,000 job cuts in AI restructuring</title>
-      <link>https://www.channelnewsasia.com/business/sap-job-cuts-ai-restructuring-6585781</link>
-      <guid isPermaLink="false">0f56701db12eb363</guid>
-      <pubDate>Fri, 27 Nov 2026 04:18:09 GMT</pubDate>
-      <description>News · CNA (Business) · Published Nov 26, 2026 · Free to read. Topics: Organizational change, AI at work.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-      <category>AI at work</category>
-    </item>
-    <item>
-      <title>AirAsia slashes PH workforce</title>
-      <link>https://business.inquirer.net/623007/airasia-slashes-ph-workforce</link>
-      <guid isPermaLink="false">e93533373f6f3353</guid>
-      <pubDate>Thu, 26 Nov 2026 19:18:18 GMT</pubDate>
-      <description>News · Inquirer Business · Published Nov 27, 2026 · Free to read. Topics: Organizational change, Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>NewsPublish</dc:creator>
-    </item>
-    <item>
-      <title>Dole launches online portal to monitor employers’ wage order compliance</title>
-      <link>https://newsinfo.inquirer.net/2347812/dole-launches-online-portal-to-monitor-employers-wage-order-compliance</link>
-      <guid isPermaLink="false">0026e09d57677906</guid>
-      <pubDate>Thu, 26 Nov 2026 19:18:18 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cbuban</dc:creator>
-    </item>
-    <item>
-      <title>SAP considers at least 10,000 job cuts in AI restructuring, Bloomberg reports</title>
-      <link>https://www.channelnewsasia.com/business/sap-considers-least-10000-job-cuts-in-ai-restructuring-bloomberg-reports-6585781</link>
-      <guid isPermaLink="false">b1fe2543ba52ba77</guid>
-      <pubDate>Thu, 26 Nov 2026 19:18:18 GMT</pubDate>
-      <description>News · CNA (Business) · Published Nov 26, 2026 · Free to read. Topics: Organizational change, AI at work.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-      <category>AI at work</category>
     </item>
   </channel>
 </rss>
