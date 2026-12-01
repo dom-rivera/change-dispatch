@@ -6,13 +6,45 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:56:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:58:03 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Mindoro farmers may get cash aid, crop insurance amid El Niño</title>
+      <link>https://newsinfo.inquirer.net/2350046/mindoro-farmers-may-get-cash-aid-crop-insurance-amid-el-nino</link>
+      <guid isPermaLink="false">5ae51802557343f2</guid>
+      <pubDate>Tue, 01 Dec 2026 10:58:03 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 1, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>cavendano</dc:creator>
+    </item>
+    <item>
+      <title>Donald Lim steps down as DITO CME president</title>
+      <link>https://www.gmanetwork.com/news/money/companies/1011291/donald-lim-steps-down-as-dito-cme-president/story/</link>
+      <guid isPermaLink="false">17a12029fd534cd0</guid>
+      <pubDate>Tue, 01 Dec 2026 10:58:03 GMT</pubDate>
+      <description>News · GMA News · Published Dec 1, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Leadership and change communication</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>THE INFLUENCE OF TRANSFORMATIONAL LEADERSHIP STYLE AND ORGANIZATION CULTURE ON EMPLOYEE PERFORMANCE AT ISLAMIC BOARDING SCHOOL „X“ PEKANBARU</title>
+      <link>https://journal.unpas.ac.id/index.php/pendas/article/download/74279/42997</link>
+      <guid isPermaLink="false">ec20aa663d15de4f</guid>
+      <pubDate>Tue, 01 Dec 2026 10:58:03 GMT</pubDate>
+      <description>Peer-reviewed · Pendas Jurnal Ilmiah Pendidikan Dasar · Published Nov 13, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Raspan Hamdi, Lailatul Izzah, Eva Yuliza, Willytiyo Kurniawan, Renny Rahmaliae, Abdullah Nur Wakhid</dc:creator>
+    </item>
     <item>
       <title>Bonifacio Day protesters demand higher pay, ban on dynasties</title>
       <link>https://newsinfo.inquirer.net/2349758/bonifacio-day-protesters-demand-higher-pay-ban-on-dynasties</link>
@@ -621,39 +653,6 @@
       <category>AI at work</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Taruma B Tribudiman, Supriyantoro, Rina Anindita</dc:creator>
-    </item>
-    <item>
-      <title>SBMA marks 34 years, cites growth in Subic Freeport workforce</title>
-      <link>https://newsinfo.inquirer.net/2347678/sbma-marks-34-years-cites-growth-in-subic-freeport-workforce</link>
-      <guid isPermaLink="false">99b662e3c1c5f4c3</guid>
-      <pubDate>Thu, 26 Nov 2026 10:55:02 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>jvicente</dc:creator>
-    </item>
-    <item>
-      <title>Labor group: End VAW by tackling patriarchy, inequality</title>
-      <link>https://newsinfo.inquirer.net/2347625/labor-group-end-vaw-by-tackling-patriarchy-inequality</link>
-      <guid isPermaLink="false">7d51eecd0d58ac71</guid>
-      <pubDate>Thu, 26 Nov 2026 10:55:02 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>postie</dc:creator>
-    </item>
-    <item>
-      <title>Villanueva urges creation of unemployment insurance</title>
-      <link>https://newsinfo.inquirer.net/2347614/villanueva-urges-creation-of-unemployment-insurance-amid-rising-joblessness-and-stagflation</link>
-      <guid isPermaLink="false">3c636d99c6f2c0af</guid>
-      <pubDate>Thu, 26 Nov 2026 10:55:02 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 26, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>ctulipat</dc:creator>
     </item>
   </channel>
 </rss>

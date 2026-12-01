@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T22:56:23Z",
- "count": 444,
+ "generated": "2026-12-01T10:58:03Z",
+ "count": 446,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,68 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "5ae51802557343f2",
+   "title": "Mindoro farmers may get cash aid, crop insurance amid El Niño",
+   "url": "https://newsinfo.inquirer.net/2350046/mindoro-farmers-may-get-cash-aid-crop-insurance-amid-el-nino",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-01T14:17:37Z",
+   "first_seen": "2026-12-01T10:58:03Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "department of labor and employment",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "cavendano"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "17a12029fd534cd0",
+   "title": "Donald Lim steps down as DITO CME president",
+   "url": "https://www.gmanetwork.com/news/money/companies/1011291/donald-lim-steps-down-as-dito-cme-president/story/",
+   "source": "GMA News",
+   "source_id": "gma-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-01T05:46:52Z",
+   "first_seen": "2026-12-01T10:58:03Z",
+   "window_days": 7,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "leadership change",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "GMA News",
+    "authors": []
+   }
+  },
   {
    "id": "532f746d33627020",
    "title": "Bonifacio Day protesters demand higher pay, ban on dynasties",
@@ -7245,7 +7307,7 @@
    }
   },
   {
-   "id": "ebeedd9482319b09",
+   "id": "ec20aa663d15de4f",
    "title": "THE INFLUENCE OF TRANSFORMATIONAL LEADERSHIP STYLE AND ORGANIZATION CULTURE ON EMPLOYEE PERFORMANCE AT ISLAMIC BOARDING SCHOOL „X“ PEKANBARU",
    "url": "https://journal.unpas.ac.id/index.php/pendas/article/download/74279/42997",
    "source": "Pendas Jurnal Ilmiah Pendidikan Dasar",
@@ -7253,7 +7315,7 @@
    "layer": "research",
    "type": "Peer-reviewed",
    "published": "2026-11-13T00:00:00Z",
-   "first_seen": "2026-11-17T04:33:01Z",
+   "first_seen": "2026-12-01T10:58:03Z",
    "window_days": 60,
    "topics": [
     "leadership"
@@ -7280,8 +7342,7 @@
     ],
     "container": "Pendas Jurnal Ilmiah Pendidikan Dasar",
     "volume": "11",
-    "issue": "4",
-    "doi": "https://doi.org/10.23969/jp.v11i4.74279"
+    "issue": "4"
    }
   },
   {
@@ -7772,42 +7833,6 @@
    }
   },
   {
-   "id": "fa225738cda57b3c",
-   "title": "TRANSFORMATIONAL LEADERSHIP AND TEACHER HUMAN RESOURCES DEVELOPMENT: PATHWAYS TO SCHOOL COMPETITIVENESS IN MUHAMMADIYAH SCHOOL",
-   "url": "https://jurnal.staialhidayahbogor.ac.id/index.php/ei/article/download/11005/3611",
-   "source": "Edukasi Islami Jurnal Pendidikan Islam",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-12T00:00:00Z",
-   "first_seen": "2026-11-16T19:52:51Z",
-   "window_days": 60,
-   "topics": [
-    "leadership"
-   ],
-   "why": {
-    "leadership": {
-     "phrase": "transformational leadership",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Ruli Astuti",
-     "Wahid Murni",
-     "Mulyono Mulyono"
-    ],
-    "container": "Edukasi Islami Jurnal Pendidikan Islam",
-    "volume": "15",
-    "issue": "4"
-   }
-  },
-  {
    "id": "64f1dec1b531dd9d",
    "title": "Green nudges for sustainable e-commerce: a bibliometric analysis",
    "url": "https://www.sciencedirect.com/science/article/pii/S2666188826006416/pdf",
@@ -7841,6 +7866,42 @@
     "first_page": "102284",
     "last_page": "102284",
     "doi": "https://doi.org/10.1016/j.sftr.2026.102284"
+   }
+  },
+  {
+   "id": "fa225738cda57b3c",
+   "title": "TRANSFORMATIONAL LEADERSHIP AND TEACHER HUMAN RESOURCES DEVELOPMENT: PATHWAYS TO SCHOOL COMPETITIVENESS IN MUHAMMADIYAH SCHOOL",
+   "url": "https://jurnal.staialhidayahbogor.ac.id/index.php/ei/article/download/11005/3611",
+   "source": "Edukasi Islami Jurnal Pendidikan Islam",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-12T00:00:00Z",
+   "first_seen": "2026-11-16T19:52:51Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ruli Astuti",
+     "Wahid Murni",
+     "Mulyono Mulyono"
+    ],
+    "container": "Edukasi Islami Jurnal Pendidikan Islam",
+    "volume": "15",
+    "issue": "4"
    }
   },
   {
@@ -10985,6 +11046,8 @@
     ],
     "container": "Journal of Medical Education and Curricular Development",
     "volume": "13",
+    "first_page": "23821205261506802",
+    "last_page": "23821205261506802",
     "doi": "https://doi.org/10.1177/23821205261506802"
    }
   },
@@ -16319,6 +16382,9 @@
      "Rabih El Chammay"
     ],
     "container": "BMC Psychiatry",
+    "volume": "26",
+    "issue": "1",
+    "first_page": "956",
     "doi": "https://doi.org/10.1186/s12888-026-08591-z"
    }
   },
