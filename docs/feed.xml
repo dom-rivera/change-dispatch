@@ -6,13 +6,34 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:18:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:18:38 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Mandaue City Government employees receive year-end bonus on schedule</title>
+      <link>https://www.sunstar.com.ph/cebu/mandaue-city-government-employees-receive-year-end-bonus-on-schedule</link>
+      <guid isPermaLink="false">cc061b1a223eb5b7</guid>
+      <pubDate>Wed, 02 Dec 2026 07:18:38 GMT</pubDate>
+      <description>News · SunStar · Published Dec 2, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>April Blanche Cabañog</dc:creator>
+    </item>
+    <item>
+      <title>A Commentary on McCarthy et al. (2026): Relational Bypass of Human Connection in AI-Enabled Workplaces</title>
+      <link>https://osf.io/preprints/psyarxiv/t62sc_v1/</link>
+      <guid isPermaLink="false">0bbf68d7489305fa</guid>
+      <pubDate>Wed, 02 Dec 2026 07:18:38 GMT</pubDate>
+      <description>Preprint · PsyArXiv · Published Dec 1, 2026 · Free to read · Not yet peer-reviewed. Topics: AI at work.</description>
+      <category>Preprint</category>
+      <category>AI at work</category>
+      <dc:creator>Justin Bruce Keeler, Pierre Andrieux, Norma Juma, Walter J. Sowden</dc:creator>
+    </item>
     <item>
       <title>Expect more job losses as AI improves</title>
       <link>https://www.philstar.com/business/2026/12/02/2573935/expect-more-job-losses-ai-improves</link>
@@ -632,28 +653,6 @@
       <category>Psychological safety and culture</category>
       <category>AI at work</category>
       <dc:creator>Socheon Yoon, Kwang Tae Kim</dc:creator>
-    </item>
-    <item>
-      <title>An ethical leadership framework for governing responsible artificial intelligence adoption in education</title>
-      <link>https://link.springer.com/content/pdf/10.1007/s44217-026-02469-8.pdf</link>
-      <guid isPermaLink="false">8a54a6f4e34c4917</guid>
-      <pubDate>Fri, 27 Nov 2026 10:52:06 GMT</pubDate>
-      <description>Peer-reviewed · Discover Education · Published Nov 26, 2026 · Free to read. Topics: Leadership and change communication, AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Amelie E. Trinidad</dc:creator>
-    </item>
-    <item>
-      <title>The FATE is Inclusion: AI-Driven Inclusive Personnel Selection and HR Professionals’ Perspectives</title>
-      <link>https://journals.copmadrid.org/jwop/files/1576-5962-jwop-42-e260777.pdf</link>
-      <guid isPermaLink="false">246763559f10afb0</guid>
-      <pubDate>Fri, 27 Nov 2026 10:52:06 GMT</pubDate>
-      <description>Peer-reviewed · Journal of Work and Organizational Psychology · Published Nov 1, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Pedro J. Ramos‐Villagrasa, María Patricia Navas, Ioannis Nikolaou, Ramón Hermoso</dc:creator>
     </item>
   </channel>
 </rss>

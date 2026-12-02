@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T19:18:00Z",
- "count": 461,
+ "generated": "2026-12-02T07:18:38Z",
+ "count": 463,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,76 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "cc061b1a223eb5b7",
+   "title": "Mandaue City Government employees receive year-end bonus on schedule",
+   "url": "https://www.sunstar.com.ph/cebu/mandaue-city-government-employees-receive-year-end-bonus-on-schedule",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-02T06:45:12Z",
+   "first_seen": "2026-12-02T07:18:38Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "year-end bonus",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "April Blanche Cabañog"
+    ],
+    "container": "SunStar"
+   }
+  },
+  {
+   "id": "0bbf68d7489305fa",
+   "title": "A Commentary on McCarthy et al. (2026): Relational Bypass of Human Connection in AI-Enabled Workplaces",
+   "url": "https://osf.io/preprints/psyarxiv/t62sc_v1/",
+   "source": "PsyArXiv",
+   "source_id": "psyarxiv",
+   "layer": "preprint",
+   "type": "Preprint",
+   "published": "2026-12-01T21:22:51Z",
+   "first_seen": "2026-12-02T07:18:38Z",
+   "window_days": 30,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [
+    "Not yet peer-reviewed"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "preprint",
+    "container": "PsyArXiv",
+    "doi": "https://doi.org/10.31234/osf.io/t62sc_v1",
+    "authors": [
+     "Justin Bruce Keeler",
+     "Pierre Andrieux",
+     "Norma Juma",
+     "Walter J. Sowden"
+    ]
+   }
+  },
   {
    "id": "5dcd64f793c0a6ea",
    "title": "Filipinos urged to join Dec. 9 nationwide anti-corruption rally",
