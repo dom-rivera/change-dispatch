@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T07:18:38Z",
+ "generated": "2026-12-02T17:29:07Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -46,7 +46,7 @@
    "name": "Journal of Organizational Behavior",
    "layer": "research",
    "ok": true,
-   "found": 7,
+   "found": 6,
    "kept": 1,
    "error": null,
    "openalex_source": "https://openalex.org/S160573970",
@@ -72,7 +72,7 @@
    "name": "Asian Journal of Social Psychology",
    "layer": "research",
    "ok": true,
-   "found": 6,
+   "found": 4,
    "kept": 0,
    "error": null,
    "openalex_source": "https://openalex.org/S174197836",
@@ -91,9 +91,9 @@
    "openalex_source": "https://openalex.org/S206927904",
    "journal_matched": "Asia Pacific Journal of Human Resources",
    "diagnostic": {
-    "recent_any_type": 0,
-    "recent_free": 0,
-    "latest_in_openalex": "2026-10-01"
+    "recent_any_type": 3,
+    "recent_free": 1,
+    "latest_in_openalex": "2026-12-01"
    }
   },
   {
@@ -101,12 +101,12 @@
    "name": "Frontiers in Organizational Psychology",
    "layer": "research",
    "ok": true,
-   "found": 21,
+   "found": 22,
    "kept": 8,
    "error": null,
    "openalex_source": "https://openalex.org/S4387291118",
    "journal_matched": "Frontiers in Organizational Psychology",
-   "newest_item": "2026-11-27T00:00:00Z",
+   "newest_item": "2026-12-01T00:00:00Z",
    "stale": false
   },
   {
@@ -140,12 +140,12 @@
    "name": "Journal of Behavioral Public Administration",
    "layer": "research",
    "ok": true,
-   "found": 2,
+   "found": 4,
    "kept": 0,
    "error": null,
    "openalex_source": "https://openalex.org/S4210206727",
    "journal_matched": "Journal of Behavioral Public Administration",
-   "newest_item": "2026-11-05T00:00:00Z",
+   "newest_item": "2026-12-01T00:00:00Z",
    "stale": false
   },
   {
@@ -153,8 +153,8 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 278,
-   "kept": 91,
+   "found": 276,
+   "kept": 89,
    "error": null,
    "results_per_phrase": {
     "readiness for change": 15,
@@ -181,15 +181,15 @@
     "transformational leadership": 25,
     "leadership development": 25,
     "remote work": 25,
-    "hybrid work": 13,
-    "reskilling": 15,
-    "upskilling": 24,
+    "hybrid work": 14,
+    "reskilling": 16,
+    "upskilling": 25,
     "job redesign": 0,
     "nudge": 25,
     "status quo bias": 1,
-    "loss aversion": 17
+    "loss aversion": 18
    },
-   "dropped_low_h_index": 120,
+   "dropped_low_h_index": 123,
    "min_h_index": 30,
    "newest_item": "2026-12-31T00:00:00Z",
    "stale": false
@@ -199,12 +199,12 @@
    "name": "Philippine research search",
    "layer": "research",
    "ok": true,
-   "found": 67,
+   "found": 69,
    "kept": 9,
    "error": null,
    "results_per_phrase": {
-    "employees": 18,
-    "workplace": 10,
+    "employees": 19,
+    "workplace": 11,
     "organizational": 25,
     "work engagement": 0,
     "burnout": 5,
@@ -215,9 +215,9 @@
     "self-efficacy": 12,
     "change": 25
    },
-   "dropped_low_h_index": 56,
+   "dropped_low_h_index": 55,
    "min_h_index": 30,
-   "newest_item": "2026-11-30T00:00:00Z",
+   "newest_item": "2026-12-01T00:00:00Z",
    "stale": false
   },
   {
@@ -272,7 +272,7 @@
    "name": "Asian Development Bank",
    "layer": "institutional",
    "ok": true,
-   "found": 11,
+   "found": 9,
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.feedburner.com/adb_news",
@@ -284,7 +284,7 @@
    "name": "The Conversation",
    "layer": "analysis",
    "ok": true,
-   "found": 168,
+   "found": 169,
    "kept": 0,
    "error": null,
    "feed_used": [
@@ -295,7 +295,7 @@
     "https://theconversation.com/topics/automation-4443/articles.atom",
     "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"
    ],
-   "newest_item": "2026-12-02T01:18:26Z",
+   "newest_item": "2026-12-02T14:57:58Z",
    "stale": false
   },
   {
@@ -304,10 +304,10 @@
    "layer": "news",
    "ok": true,
    "found": 20,
-   "kept": 1,
+   "kept": 2,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-02T01:00:00Z",
+   "newest_item": "2026-12-02T16:00:00Z",
    "stale": false
   },
   {
@@ -316,10 +316,10 @@
    "layer": "news",
    "ok": true,
    "found": 30,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-02T07:00:11Z",
+   "newest_item": "2026-12-02T13:32:53Z",
    "stale": false
   },
   {
@@ -328,10 +328,10 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-12-02T11:38:01Z",
+   "newest_item": "2026-12-02T19:44:20Z",
    "stale": false
   },
   {
@@ -343,7 +343,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.theguardian.com/business/rss",
-   "newest_item": "2026-12-02T04:13:24Z",
+   "newest_item": "2026-12-02T16:43:06Z",
    "stale": false
   },
   {
@@ -355,7 +355,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-02T07:00:26Z",
+   "newest_item": "2026-12-02T15:27:49Z",
    "stale": false
   },
   {
@@ -370,7 +370,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-02T07:00:26Z",
+   "newest_item": "2026-12-02T16:31:52Z",
    "stale": false
   },
   {
@@ -382,7 +382,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-02T06:23:57Z",
+   "newest_item": "2026-12-02T17:11:36Z",
    "stale": false
   },
   {
@@ -391,10 +391,10 @@
    "layer": "news",
    "ok": true,
    "found": 10,
-   "kept": 1,
+   "kept": 2,
    "error": null,
    "feed_used": "https://feeds.npr.org/1006/rss.xml",
-   "newest_item": "2026-12-01T23:20:45Z",
+   "newest_item": "2026-12-02T10:00:00Z",
    "stale": false
   },
   {
@@ -406,7 +406,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-02T06:33:13Z",
+   "newest_item": "2026-12-02T17:10:56Z",
    "stale": false
   },
   {
@@ -426,11 +426,11 @@
    "name": "HR Dive",
    "layer": "news",
    "ok": true,
-   "found": 7,
+   "found": 9,
    "kept": 2,
    "error": null,
    "feed_used": "https://www.hrdive.com/feeds/news/",
-   "newest_item": "2026-12-01T21:07:00Z",
+   "newest_item": "2026-12-02T15:40:00Z",
    "stale": false
   },
   {
@@ -445,7 +445,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-02T07:01:48Z",
+   "newest_item": "2026-12-02T17:24:57Z",
    "stale": false
   },
   {
@@ -454,13 +454,13 @@
    "layer": "news",
    "ok": true,
    "found": 30,
-   "kept": 1,
+   "kept": 2,
    "error": null,
    "feed_used": [
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-02T07:12:09Z",
+   "newest_item": "2026-12-02T17:24:43Z",
    "stale": false
   },
   {
@@ -469,10 +469,10 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-02T15:13:33Z",
+   "newest_item": "2026-12-03T00:43:22Z",
    "stale": false
   },
   {
@@ -480,11 +480,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 17,
-   "kept": 1,
+   "found": 33,
+   "kept": 0,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-02T06:58:45Z",
+   "newest_item": "2026-12-02T16:40:14Z",
    "stale": false
   },
   {
@@ -496,7 +496,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-02T04:55:00Z",
+   "newest_item": "2026-12-02T13:00:00Z",
    "stale": false
   }
  ]

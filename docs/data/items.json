@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T07:18:38Z",
- "count": 463,
+ "generated": "2026-12-02T17:29:07Z",
+ "count": 473,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,170 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "c147f2a44dfa520c",
+   "title": "DOLE orders employers to report minimum wage compliance within 15 days",
+   "url": "https://newsinfo.inquirer.net/2350923/dole-orders-employers-to-report-minimum-wage-compliance-within-15-days",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-02T22:50:09Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "minimum wage",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "cbuban"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "e09d39e9b97bf950",
+   "title": "GCash remittance fee waived until December 31",
+   "url": "https://www.philstar.com/business/2026/12/03/2574189/gcash-remittance-fee-waived-until-december-31",
+   "source": "Philstar Business",
+   "source_id": "philstar-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-02T16:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "overseas filipino workers",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Elijah Felice Rosales"
+    ],
+    "container": "Philstar Business"
+   }
+  },
+  {
+   "id": "f3924a5b9e3d9162",
+   "title": "ASEAN banks push common AI governance",
+   "url": "https://www.philstar.com/business/2026/12/03/2574191/asean-banks-push-common-ai-governance",
+   "source": "Philstar Business",
+   "source_id": "philstar-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-02T16:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai governance",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Keisha Ta-Asan"
+    ],
+    "container": "Philstar Business"
+   }
+  },
+  {
+   "id": "2a8f356a645acf8d",
+   "title": "DOE, ERC warn expanded electricity subsidy for poor could burden consumers",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1011491/doe-erc-warn-expanded-electricity-subsidy-for-poor-could-burden-consumers/story/",
+   "source": "GMA News",
+   "source_id": "gma-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-02T15:26:25Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "minimum wage",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "GMA News",
+    "authors": []
+   }
+  },
+  {
+   "id": "9c055f8772311b65",
+   "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+   "source": "NPR (Business)",
+   "source_id": "npr-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-02T10:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 7,
+   "topics": [
+    "future-of-work",
+    "ai-at-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "skills",
+     "kind": "news",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Cory Turner"
+    ],
+    "container": "NPR"
+   }
+  },
   {
    "id": "cc061b1a223eb5b7",
    "title": "Mandaue City Government employees receive year-end bonus on schedule",
@@ -563,6 +727,117 @@
    }
   },
   {
+   "id": "7eaa0f84c0b063ad",
+   "title": "Enhancing Employee Loyalty through Motivation: The Role of Spiritual-Based Transformational Leadership",
+   "url": "https://doi.org/10.21776/ub.jam.2026.024.1.05",
+   "source": "Jurnal Aplikasi Manajemen",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Tamriatin Hidayah",
+     "Agustin Hari Prastyowati",
+     "Pawestri Winahyu",
+     "Zainudin Hassan"
+    ],
+    "container": "Jurnal Aplikasi Manajemen",
+    "volume": "24",
+    "issue": "1",
+    "first_page": "86",
+    "last_page": "106",
+    "doi": "https://doi.org/10.21776/ub.jam.2026.024.1.05"
+   }
+  },
+  {
+   "id": "ca788082b1084e08",
+   "title": "Nursing students’ and educators’ experiences of conflict resolution and perceived leadership development during clinical internships: a qualitative content analysis",
+   "url": "https://doi.org/10.1186/s12912-026-05725-2",
+   "source": "BMC Nursing",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "leadership development",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Moluk Pouralizadeh",
+     "Ali Bazzi",
+     "Abbas Ebadi"
+    ],
+    "container": "BMC Nursing",
+    "doi": "https://doi.org/10.1186/s12912-026-05725-2"
+   }
+  },
+  {
+   "id": "adde126244c3e9f4",
+   "title": "Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary",
+   "url": "https://doi.org/10.14267/1588970x.2026.033",
+   "source": "Society and Economy",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "hybrid work",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Levente Molnár",
+     "Zsuzsanna Eszter Tóth"
+    ],
+    "container": "Society and Economy",
+    "first_page": "1",
+    "last_page": "1",
+    "doi": "https://doi.org/10.14267/1588970x.2026.033"
+   }
+  },
+  {
    "id": "b0bece535114a035",
    "title": "More employers say AI is driving, not reducing, job growth",
    "url": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/",
@@ -952,7 +1227,7 @@
   {
    "id": "03c569385088f0e2",
    "title": "Organisational readiness, facilitators and barriers to the uptake of intravenous iron for the treatment of maternal anaemia in Nigeria: A mixed-methods pre-implementation assessment",
-   "url": "https://doi.org/10.1371/journal.pone.0355760",
+   "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0355760&type=printable",
    "source": "PLoS ONE",
    "source_id": "core-search",
    "layer": "research",
@@ -988,6 +1263,50 @@
     "first_page": "e0355760",
     "last_page": "e0355760",
     "doi": "https://doi.org/10.1371/journal.pone.0355760"
+   }
+  },
+  {
+   "id": "ee0e443dd6b2b8dc",
+   "title": "Workload, Transformational Leadership, and Work Environment: Effects on Employee Performance through Employee Engagement",
+   "url": "https://journal.perbanas.ac.id/index.php/jbb/article/download/5749/2091",
+   "source": "Journal of Business and Banking",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 60,
+   "topics": [
+    "leadership",
+    "well-being"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    },
+    "well-being": {
+     "phrase": "employee engagement",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Sinthya Anggraeny",
+     "Lindiawati Lindiawati"
+    ],
+    "container": "Journal of Business and Banking",
+    "volume": "16",
+    "issue": "01",
+    "first_page": "59",
+    "last_page": "76",
+    "doi": "https://doi.org/10.14414/jbb.v16i01.5749"
    }
   },
   {
@@ -1063,7 +1382,7 @@
   {
    "id": "0fa989858997f42f",
    "title": "Health emergency workforce training needs in the WHO European Region: analysis of self-assessment annual report narrative comments, 2023–2024",
-   "url": "https://doi.org/10.3389/fpubh.2026.1963486",
+   "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1963486/pdf",
    "source": "Frontiers in Public Health",
    "source_id": "ph-research",
    "layer": "research",
@@ -2858,6 +3177,44 @@
    }
   },
   {
+   "id": "c2e799f7327ee841",
+   "title": "A socio-cognitive framework for managing change in visual analytics",
+   "url": "https://www.management-poland.com/pdf-242594-150732?filename=A-socio-cognitive-framewo.pdf",
+   "source": "Management",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-26T00:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 60,
+   "topics": [
+    "change-management"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "managing change",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Augustín Stareček",
+     "Martin Lišaník",
+     "Zdenka Gyurák Babeľová"
+    ],
+    "container": "Management",
+    "issue": "2",
+    "first_page": "414",
+    "last_page": "435",
+    "doi": "https://doi.org/10.58691/man/242594"
+   }
+  },
+  {
    "id": "0ffca95e4f539bff",
    "title": "Career Adaptability, Perceived Usefulness of Generative AI, and Innovative Work Behavior: The Conditional Role of Occupational Future Time Perspective and Psychological Safety",
    "url": "https://doi.org/10.3390/bs16122260",
@@ -3335,89 +3692,6 @@
    }
   },
   {
-   "id": "a6f3a8d095fe5cc3",
-   "title": "CEO environmentally responsible leadership and ambidextrous green innovation: the roles of organizational climate for psychological safety and environmental dynamism",
-   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1986911/pdf",
-   "source": "Frontiers in Psychology",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-25T00:00:00Z",
-   "first_seen": "2026-11-26T10:55:02Z",
-   "window_days": 60,
-   "topics": [
-    "psych-safety"
-   ],
-   "why": {
-    "psych-safety": {
-     "phrase": "psychological safety",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Shabahat Ali",
-     "Xiaoying Wang",
-     "Sadaqat Ali",
-     "Hazrat Hassan"
-    ],
-    "container": "Frontiers in Psychology",
-    "volume": "17",
-    "first_page": "1986911",
-    "doi": "https://doi.org/10.3389/fpsyg.2026.1986911"
-   }
-  },
-  {
-   "id": "66cf4ee98073a03b",
-   "title": "Generative AI and Perceived Team Innovation Performance in Tourism Enterprises: Dual Pathways and the Moderating Role of Team Psychological Safety",
-   "url": "https://doi.org/10.3390/systems14121528",
-   "source": "Systems",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-25T00:00:00Z",
-   "first_seen": "2026-11-26T19:18:18Z",
-   "window_days": 60,
-   "topics": [
-    "psych-safety",
-    "ai-at-work"
-   ],
-   "why": {
-    "psych-safety": {
-     "phrase": "psychological safety",
-     "kind": "strong",
-     "in_title": true
-    },
-    "ai-at-work": {
-     "phrase": "generative ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Wenjuan Tu",
-     "Jialu Chen",
-     "Yongyue Zhu"
-    ],
-    "container": "Systems",
-    "volume": "14",
-    "issue": "12",
-    "first_page": "1528",
-    "last_page": "1528",
-    "doi": "https://doi.org/10.3390/systems14121528"
-   }
-  },
-  {
    "id": "b201f64423e3b4b6",
    "title": "Factors associated with attitudes toward generative artificial intelligence among healthcare professionals: a cross-sectional survey using multi-group structural equation modeling",
    "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1997260/pdf",
@@ -3501,6 +3775,89 @@
     "first_page": "253",
     "last_page": "269",
     "doi": "https://doi.org/10.1108/rausp-12-2025-0285"
+   }
+  },
+  {
+   "id": "a6f3a8d095fe5cc3",
+   "title": "CEO environmentally responsible leadership and ambidextrous green innovation: the roles of organizational climate for psychological safety and environmental dynamism",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1986911/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-25T00:00:00Z",
+   "first_seen": "2026-11-26T10:55:02Z",
+   "window_days": 60,
+   "topics": [
+    "psych-safety"
+   ],
+   "why": {
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Shabahat Ali",
+     "Xiaoying Wang",
+     "Sadaqat Ali",
+     "Hazrat Hassan"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "1986911",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1986911"
+   }
+  },
+  {
+   "id": "66cf4ee98073a03b",
+   "title": "Generative AI and Perceived Team Innovation Performance in Tourism Enterprises: Dual Pathways and the Moderating Role of Team Psychological Safety",
+   "url": "https://doi.org/10.3390/systems14121528",
+   "source": "Systems",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-25T00:00:00Z",
+   "first_seen": "2026-11-26T19:18:18Z",
+   "window_days": 60,
+   "topics": [
+    "psych-safety",
+    "ai-at-work"
+   ],
+   "why": {
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "generative ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Wenjuan Tu",
+     "Jialu Chen",
+     "Yongyue Zhu"
+    ],
+    "container": "Systems",
+    "volume": "14",
+    "issue": "12",
+    "first_page": "1528",
+    "last_page": "1528",
+    "doi": "https://doi.org/10.3390/systems14121528"
    }
   },
   {
@@ -3835,91 +4192,6 @@
    }
   },
   {
-   "id": "79c5fb86c8877c8b",
-   "title": "Linking employee engagement and innovative work behaviour through psychological safety among lecturers in Chinese public universities",
-   "url": "https://link.springer.com/content/pdf/10.1007/s44217-026-02434-5.pdf",
-   "source": "Discover Education",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-24T00:00:00Z",
-   "first_seen": "2026-11-25T19:37:29Z",
-   "window_days": 60,
-   "topics": [
-    "well-being",
-    "psych-safety"
-   ],
-   "why": {
-    "well-being": {
-     "phrase": "employee engagement",
-     "kind": "strong",
-     "in_title": true
-    },
-    "psych-safety": {
-     "phrase": "psychological safety",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Yanan Wu",
-     "Jun Zhou Thong",
-     "Qian Long Kweh",
-     "Irene Wei Kiong Ting"
-    ],
-    "container": "Discover Education",
-    "volume": "5",
-    "issue": "1",
-    "first_page": "1377",
-    "doi": "https://doi.org/10.1007/s44217-026-02434-5"
-   }
-  },
-  {
-   "id": "8ccec969fed2115a",
-   "title": "Speaking up at work: When support meets safety",
-   "url": "https://f1000research.com/articles/15-1961/pdf",
-   "source": "F1000Research",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-24T00:00:00Z",
-   "first_seen": "2026-11-25T19:37:29Z",
-   "window_days": 60,
-   "topics": [
-    "psych-safety"
-   ],
-   "why": {
-    "psych-safety": {
-     "phrase": "speaking up",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Aji Suprayogo",
-     "Praptini Yulianti",
-     "Ahmad Rizki Sridadi",
-     "Sri Yayu Ninglasari",
-     "Andika Setia Pratama"
-    ],
-    "container": "F1000Research",
-    "volume": "15",
-    "first_page": "1961",
-    "last_page": "1961",
-    "doi": "https://doi.org/10.12688/f1000research.194726.1"
-   }
-  },
-  {
    "id": "b48f0239f09c9d71",
    "title": "Factors associated with teachers' adoption of Artificial Intelligence in Vietnamese high schools",
    "url": "https://doi.org/10.1016/j.ssaho.2026.104008",
@@ -4002,6 +4274,91 @@
     "volume": "14",
     "first_page": "1937356",
     "doi": "https://doi.org/10.3389/fpubh.2026.1937356"
+   }
+  },
+  {
+   "id": "79c5fb86c8877c8b",
+   "title": "Linking employee engagement and innovative work behaviour through psychological safety among lecturers in Chinese public universities",
+   "url": "https://link.springer.com/content/pdf/10.1007/s44217-026-02434-5.pdf",
+   "source": "Discover Education",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-24T00:00:00Z",
+   "first_seen": "2026-11-25T19:37:29Z",
+   "window_days": 60,
+   "topics": [
+    "well-being",
+    "psych-safety"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "employee engagement",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Yanan Wu",
+     "Jun Zhou Thong",
+     "Qian Long Kweh",
+     "Irene Wei Kiong Ting"
+    ],
+    "container": "Discover Education",
+    "volume": "5",
+    "issue": "1",
+    "first_page": "1377",
+    "doi": "https://doi.org/10.1007/s44217-026-02434-5"
+   }
+  },
+  {
+   "id": "8ccec969fed2115a",
+   "title": "Speaking up at work: When support meets safety",
+   "url": "https://f1000research.com/articles/15-1961/pdf",
+   "source": "F1000Research",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-24T00:00:00Z",
+   "first_seen": "2026-11-25T19:37:29Z",
+   "window_days": 60,
+   "topics": [
+    "psych-safety"
+   ],
+   "why": {
+    "psych-safety": {
+     "phrase": "speaking up",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Aji Suprayogo",
+     "Praptini Yulianti",
+     "Ahmad Rizki Sridadi",
+     "Sri Yayu Ninglasari",
+     "Andika Setia Pratama"
+    ],
+    "container": "F1000Research",
+    "volume": "15",
+    "first_page": "1961",
+    "last_page": "1961",
+    "doi": "https://doi.org/10.12688/f1000research.194726.1"
    }
   },
   {
@@ -7817,43 +8174,6 @@
    }
   },
   {
-   "id": "65cdd1faebf4c47a",
-   "title": "Implementation of ICD-11 for Pediatric Neurodevelopmental Disorders: Clinical Challenges, Organizational Readiness, and Ensuring Equitable Access to Care Across Regional Disparities",
-   "url": "https://www.aaem.pl/pdf-241923-150103?filename=Implementation-of-ICD-11-.pdf",
-   "source": "Annals of Agricultural and Environmental Medicine",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-13T00:00:00Z",
-   "first_seen": "2026-11-14T16:09:20Z",
-   "window_days": 60,
-   "topics": [
-    "change-readiness"
-   ],
-   "why": {
-    "change-readiness": {
-     "phrase": "organizational readiness",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Mateusz Barłóg",
-     "Paulina Droździel",
-     "Aleksandra Sobieszczańska-Droździel",
-     "Katarzyna Barłóg",
-     "Marzena Samardakiewicz"
-    ],
-    "container": "Annals of Agricultural and Environmental Medicine",
-    "doi": "https://doi.org/10.26444/aaem/241923"
-   }
-  },
-  {
    "id": "db2e204e65dbc94d",
    "title": "Servant Leadership and Employee Openness to Change: Examining the Roles of Psychological Safety and Psychological Well-Being",
    "url": "https://doi.org/10.3390/admsci16110571",
@@ -7943,6 +8263,43 @@
     ],
     "container": "Discover Sustainability",
     "doi": "https://doi.org/10.1007/s43621-026-05296-x"
+   }
+  },
+  {
+   "id": "65cdd1faebf4c47a",
+   "title": "Implementation of ICD-11 for Pediatric Neurodevelopmental Disorders: Clinical Challenges, Organizational Readiness, and Ensuring Equitable Access to Care Across Regional Disparities",
+   "url": "https://www.aaem.pl/pdf-241923-150103?filename=Implementation-of-ICD-11-.pdf",
+   "source": "Annals of Agricultural and Environmental Medicine",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-13T00:00:00Z",
+   "first_seen": "2026-11-14T16:09:20Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "organizational readiness",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Mateusz Barłóg",
+     "Paulina Droździel",
+     "Aleksandra Sobieszczańska-Droździel",
+     "Katarzyna Barłóg",
+     "Marzena Samardakiewicz"
+    ],
+    "container": "Annals of Agricultural and Environmental Medicine",
+    "doi": "https://doi.org/10.26444/aaem/241923"
    }
   },
   {
@@ -11338,7 +11695,7 @@
   {
    "id": "c61d41e8ebee567d",
    "title": "AI Adoption at Higher Education Institutions: A Call for Designated AI Management",
-   "url": "https://doi.org/10.3390/educsci16111839",
+   "url": "https://www.mdpi.com/2227-7102/16/11/1839/pdf",
    "source": "Education Sciences",
    "source_id": "core-search",
    "layer": "research",
