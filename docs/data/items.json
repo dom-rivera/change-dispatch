@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T12:05:14Z",
- "count": 485,
+ "generated": "2026-12-03T21:35:05Z",
+ "count": 492,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,70 @@
  },
  "items": [
   {
+   "id": "aa45c6ebcb5104e4",
+   "title": "Bacolod City job fair draws 1,171 applicants",
+   "url": "https://newsinfo.inquirer.net/2351564/bacolod-city-job-fair-draws-1171-applicants",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-04T01:23:00Z",
+   "first_seen": "2026-12-03T21:35:05Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "job fair",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "cbuban"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "dd891cfc9160988e",
+   "title": "Dole reminds employers in Negros to comply with new wage hike",
+   "url": "https://newsinfo.inquirer.net/2351567/dole-reminds-employers-in-negros-to-comply-with-new-wage-hike",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-04T01:10:13Z",
+   "first_seen": "2026-12-03T21:35:05Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "cbuban"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
    "id": "b161e58b79c8437a",
    "title": "DOLE issues pay guidelines for 5 special days in December",
    "url": "https://newsinfo.inquirer.net/2351361/fwd-dole-issues-pay-rules-for-december-holidays-special-non-working-days",
@@ -98,6 +162,172 @@
      "postie"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "959c2774aacea3e0",
+   "title": "Caregiving affects half your workforce: What employers need to know",
+   "url": "https://www.hrdive.com/news/caregiving-is-affecting-half-your-workforce-what-employers-need-to-know/876112/",
+   "source": "HR Dive",
+   "source_id": "hr-dive",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-03T16:51:00Z",
+   "first_seen": "2026-12-03T21:35:05Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "workforce",
+     "kind": "news",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Kai Walker",
+     "Cyndi Hutchins"
+    ],
+    "container": "HR Dive"
+   }
+  },
+  {
+   "id": "d92d5774455f8364",
+   "title": "Many teachers use AI for lesson plans, which rarely suggest meaningful uses of technology for students",
+   "url": "https://theconversation.com/many-teachers-use-ai-for-lesson-plans-which-rarely-suggest-meaningful-uses-of-technology-for-students-295229",
+   "source": "The Conversation",
+   "source_id": "the-conversation",
+   "layer": "analysis",
+   "type": "Expert analysis",
+   "published": "2026-12-03T13:39:45Z",
+   "first_seen": "2026-12-03T21:35:05Z",
+   "window_days": 30,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Torrey Trust",
+     "Professor of Learning Technology",
+     "UMass Amherst",
+     "Robert Maloy",
+     "Senior Lecturer of Education",
+     "UMass Amherst"
+    ],
+    "container": "The Conversation"
+   }
+  },
+  {
+   "id": "517129587f197a58",
+   "title": "AI hit to PHL jobs more severe than average — WEF",
+   "url": "https://bworldonline.com/labor-and-management/2026/12/03/798640/ai-hit-to-phl-jobs-more-severe-than-average-wef/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-03T12:30:54Z",
+   "first_seen": "2026-12-03T21:35:05Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "b591c0a9c810c41e",
+   "title": "DICT, in charge of PH cybersecurity, called out for lack of data breach reports",
+   "url": "https://www.rappler.com/technology/dict-called-out-lack-data-breach-reports-npc/",
+   "source": "Rappler",
+   "source_id": "rappler",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-03T12:15:47Z",
+   "first_seen": "2026-12-03T21:35:05Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Victor Barreiro Jr."
+    ],
+    "container": "Rappler"
+   }
+  },
+  {
+   "id": "8ab2cef1b6457b12",
+   "title": "Philippine labor productivity dips in third quarter",
+   "url": "https://bworldonline.com/infographics/2026/12/03/798644/philippine-labor-productivity-dips-in-third-quarter/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-03T12:02:55Z",
+   "first_seen": "2026-12-03T21:35:05Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "labor productivity",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
    }
   },
   {

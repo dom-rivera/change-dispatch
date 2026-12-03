@@ -6,13 +6,88 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:05:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:35:05 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Bacolod City job fair draws 1,171 applicants</title>
+      <link>https://newsinfo.inquirer.net/2351564/bacolod-city-job-fair-draws-1171-applicants</link>
+      <guid isPermaLink="false">aa45c6ebcb5104e4</guid>
+      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 4, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>cbuban</dc:creator>
+    </item>
+    <item>
+      <title>Dole reminds employers in Negros to comply with new wage hike</title>
+      <link>https://newsinfo.inquirer.net/2351567/dole-reminds-employers-in-negros-to-comply-with-new-wage-hike</link>
+      <guid isPermaLink="false">dd891cfc9160988e</guid>
+      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 4, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>cbuban</dc:creator>
+    </item>
+    <item>
+      <title>Caregiving affects half your workforce: What employers need to know</title>
+      <link>https://www.hrdive.com/news/caregiving-is-affecting-half-your-workforce-what-employers-need-to-know/876112/</link>
+      <guid isPermaLink="false">959c2774aacea3e0</guid>
+      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
+      <description>News · HR Dive · Published Dec 3, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Kai Walker, Cyndi Hutchins</dc:creator>
+    </item>
+    <item>
+      <title>Many teachers use AI for lesson plans, which rarely suggest meaningful uses of technology for students</title>
+      <link>https://theconversation.com/many-teachers-use-ai-for-lesson-plans-which-rarely-suggest-meaningful-uses-of-technology-for-students-295229</link>
+      <guid isPermaLink="false">d92d5774455f8364</guid>
+      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
+      <description>Expert analysis · The Conversation · Published Dec 3, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Expert analysis</category>
+      <category>AI at work</category>
+      <dc:creator>Torrey Trust, Professor of Learning Technology, UMass Amherst, Robert Maloy, Senior Lecturer of Education, UMass Amherst</dc:creator>
+    </item>
+    <item>
+      <title>AI hit to PHL jobs more severe than average — WEF</title>
+      <link>https://bworldonline.com/labor-and-management/2026/12/03/798640/ai-hit-to-phl-jobs-more-severe-than-average-wef/</link>
+      <guid isPermaLink="false">517129587f197a58</guid>
+      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 3, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>DICT, in charge of PH cybersecurity, called out for lack of data breach reports</title>
+      <link>https://www.rappler.com/technology/dict-called-out-lack-data-breach-reports-npc/</link>
+      <guid isPermaLink="false">b591c0a9c810c41e</guid>
+      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
+      <description>News · Rappler · Published Dec 3, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Victor Barreiro Jr.</dc:creator>
+    </item>
+    <item>
+      <title>Philippine labor productivity dips in third quarter</title>
+      <link>https://bworldonline.com/infographics/2026/12/03/798644/philippine-labor-productivity-dips-in-third-quarter/</link>
+      <guid isPermaLink="false">8ab2cef1b6457b12</guid>
+      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 3, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
     <item>
       <title>DOLE issues pay guidelines for 5 special days in December</title>
       <link>https://newsinfo.inquirer.net/2351361/fwd-dole-issues-pay-rules-for-december-holidays-special-non-working-days</link>
@@ -574,79 +649,6 @@
       <category>AI at work</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Bonifacio Day protesters call for end to political dynasties, higher wages</title>
-      <link>https://newsinfo.inquirer.net/2349318/bonifacio-day-protesters-call-for-end-to-political-dynasties-higher-wages</link>
-      <guid isPermaLink="false">404edf6e417a6b95</guid>
-      <pubDate>Mon, 30 Nov 2026 04:32:04 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 30, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Dona Policar</dc:creator>
-    </item>
-    <item>
-      <title>Dole issues pay rules for employees working on Bonifacio Day</title>
-      <link>https://newsinfo.inquirer.net/2349257/dole-issues-pay-rules-for-employees-working-on-bonifacio-day</link>
-      <guid isPermaLink="false">cbc377068e66947d</guid>
-      <pubDate>Mon, 30 Nov 2026 03:28:42 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 30, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>postie</dc:creator>
-    </item>
-    <item>
-      <title>‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid</title>
-      <link>https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid</link>
-      <guid isPermaLink="false">d45069a6c9c14d2c</guid>
-      <pubDate>Sun, 29 Nov 2026 18:19:54 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Nov 29, 2026 · Free to read. Topics: Employee well-being.</description>
-      <category>News</category>
-      <category>Employee well-being</category>
-      <dc:creator>Anita Chaudhuri</dc:creator>
-    </item>
-    <item>
-      <title>What’s next after ASEAN’s Regional Digital Economy and AI Governance?</title>
-      <link>https://bworldonline.com/opinion/2026/11/29/797473/whats-next-after-aseans-regional-digital-economy-and-ai-governance/</link>
-      <guid isPermaLink="false">a04c50c0ffd07831</guid>
-      <pubDate>Sun, 29 Nov 2026 18:19:54 GMT</pubDate>
-      <description>News · BusinessWorld · Published Nov 29, 2026 · Free to read · Opinion. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Staff readiness and adherence to delivering motivational interviewing with parents in a school-based health promotion and prevention program: a longitudinal study</title>
-      <link>https://link.springer.com/content/pdf/10.1186/s12889-026-30606-3.pdf</link>
-      <guid isPermaLink="false">1f078e0a432f5abd</guid>
-      <pubDate>Sun, 29 Nov 2026 18:19:54 GMT</pubDate>
-      <description>Peer-reviewed · BMC Public Health · Published Nov 28, 2026 · Free to read. Topics: Change readiness.</description>
-      <category>Peer-reviewed</category>
-      <category>Change readiness</category>
-      <dc:creator>Jhon Álvarez Ahlgren, Liselotte Schäfer Elinder, Susanne Andermo, Lydia Kwak, Henrike Häbel, Kristi Sidney Annerstedt</dc:creator>
-    </item>
-    <item>
-      <title>A structured review of traditional team effectiveness frameworks in human-AI design collaboration</title>
-      <link>https://link.springer.com/content/pdf/10.1007/s44163-026-02901-w.pdf</link>
-      <guid isPermaLink="false">9b49122b93700c5b</guid>
-      <pubDate>Sun, 29 Nov 2026 18:19:54 GMT</pubDate>
-      <description>Peer-reviewed · Discover Artificial Intelligence · Published Nov 28, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Narambunathan Arunachalam Natraj, Abhijit P. Deshpande, R. K. Bharathi, V. R. Azhaguramyaa</dc:creator>
-    </item>
-    <item>
-      <title>The influence of socio-psychological factors on employees’ personal attitude toward organizational change</title>
-      <link>https://vestnik.guu.ru/jour/article/download/7100/3731</link>
-      <guid isPermaLink="false">d77dcfd9a8ffd361</guid>
-      <pubDate>Sun, 29 Nov 2026 18:19:54 GMT</pubDate>
-      <description>Peer-reviewed · Vestnik Universiteta · Published Nov 12, 2026 · Free to read. Topics: Organizational change.</description>
-      <category>Peer-reviewed</category>
-      <category>Organizational change</category>
-      <dc:creator>Ol'ga Igorevna Alferova</dc:creator>
     </item>
   </channel>
 </rss>
