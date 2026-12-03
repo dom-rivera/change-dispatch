@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T18:31:03Z",
- "count": 473,
+ "generated": "2026-12-03T00:29:28Z",
+ "count": 475,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,42 @@
  },
  "items": [
   {
+   "id": "e67594b17a147867",
+   "title": "Amazon cloud chief warns replacing entry-level recruits with AI will ‘age out’ workforce, says they bring fresh ideas",
+   "url": "https://www.malaymail.com/news/money/2026/12/03/amazon-cloud-chief-warns-replacing-entry-level-recruits-with-ai-will-age-out-workforce-says-they-bring-fresh-ideas/245629",
+   "source": "Malay Mail (Money)",
+   "source_id": "malay-mail",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-02T23:00:00Z",
+   "first_seen": "2026-12-03T00:29:28Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work",
+    "labor-economics"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    },
+    "labor-economics": {
+     "phrase": "workforce",
+     "kind": "news",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "Malay Mail",
+    "authors": []
+   }
+  },
+  {
    "id": "c147f2a44dfa520c",
    "title": "DOLE orders employers to report minimum wage compliance within 15 days",
    "url": "https://newsinfo.inquirer.net/2350923/dole-orders-employers-to-report-minimum-wage-compliance-within-15-days",
@@ -98,6 +134,38 @@
      "cbuban"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "e64caa3d20e18a87",
+   "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+   "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+   "source": "The Guardian (Business)",
+   "source_id": "guardian-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-02T20:01:10Z",
+   "first_seen": "2026-12-03T00:29:28Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Maya Yang"
+    ],
+    "container": "The Guardian"
    }
   },
   {

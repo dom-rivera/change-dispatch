@@ -6,13 +6,34 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:31:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:29:28 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Amazon cloud chief warns replacing entry-level recruits with AI will ‘age out’ workforce, says they bring fresh ideas</title>
+      <link>https://www.malaymail.com/news/money/2026/12/03/amazon-cloud-chief-warns-replacing-entry-level-recruits-with-ai-will-age-out-workforce-says-they-bring-fresh-ideas/245629</link>
+      <guid isPermaLink="false">e67594b17a147867</guid>
+      <pubDate>Thu, 03 Dec 2026 00:29:28 GMT</pubDate>
+      <description>News · Malay Mail (Money) · Published Dec 2, 2026 · Free to read. Topics: AI at work, Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Business Insider to cut a quarter of staff as AI disrupts website traffic</title>
+      <link>https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai</link>
+      <guid isPermaLink="false">e64caa3d20e18a87</guid>
+      <pubDate>Thu, 03 Dec 2026 00:29:28 GMT</pubDate>
+      <description>News · The Guardian (Business) · Published Dec 2, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Maya Yang</dc:creator>
+    </item>
     <item>
       <title>DOLE orders employers to report minimum wage compliance within 15 days</title>
       <link>https://newsinfo.inquirer.net/2350923/dole-orders-employers-to-report-minimum-wage-compliance-within-15-days</link>
@@ -632,28 +653,6 @@
       <category>Peer-reviewed</category>
       <category>AI at work</category>
       <dc:creator>Prerna, Raksha Yadav, Prasuna Jelly</dc:creator>
-    </item>
-    <item>
-      <title>The Impact of Employee Recognition Practices to Job Satisfaction in Business Process Outsourcing (BPO): The Mediating Role of Employee Productivity</title>
-      <link>https://pdfs.semanticscholar.org/8167/2a6a44e8fe26fcc82585897d00e8eb8dfe24.pdf?utm_source=chatgpt.com</link>
-      <guid isPermaLink="false">f4d827e26d881bb5</guid>
-      <pubDate>Sat, 28 Nov 2026 17:49:35 GMT</pubDate>
-      <description>Peer-reviewed · The South East Asian Journal of Management · Published Oct 31, 2026 · Free to read. Topics: Employee well-being, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Genesis Austria</dc:creator>
-    </item>
-    <item>
-      <title>2,758 job openings offered at campus mega job fair in Tagbilaran</title>
-      <link>https://newsinfo.inquirer.net/2348531/2758-job-openings-offered-at-campus-mega-job-fair-in-tagbilaran</link>
-      <guid isPermaLink="false">4dd28208a86664d9</guid>
-      <pubDate>Sat, 28 Nov 2026 10:27:41 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 28, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>jcristobal</dc:creator>
     </item>
   </channel>
 </rss>

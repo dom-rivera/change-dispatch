@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:31:03Z",
+ "generated": "2026-12-03T00:29:28Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -181,7 +181,7 @@
     "transformational leadership": 25,
     "leadership development": 25,
     "remote work": 25,
-    "hybrid work": 14,
+    "hybrid work": 13,
     "reskilling": 16,
     "upskilling": 25,
     "job redesign": 0,
@@ -189,7 +189,7 @@
     "status quo bias": 1,
     "loss aversion": 18
    },
-   "dropped_low_h_index": 123,
+   "dropped_low_h_index": 122,
    "min_h_index": 30,
    "newest_item": "2026-12-31T00:00:00Z",
    "stale": false
@@ -203,11 +203,11 @@
    "kept": 9,
    "error": null,
    "results_per_phrase": {
-    "employees": 19,
+    "employees": 18,
     "workplace": 11,
     "organizational": 25,
     "work engagement": 0,
-    "burnout": 5,
+    "burnout": 4,
     "leadership": 25,
     "job satisfaction": 3,
     "teachers": 25,
@@ -215,7 +215,7 @@
     "self-efficacy": 12,
     "change": 25
    },
-   "dropped_low_h_index": 55,
+   "dropped_low_h_index": 54,
    "min_h_index": 30,
    "newest_item": "2026-12-01T00:00:00Z",
    "stale": false
@@ -225,10 +225,10 @@
    "name": "PsyArXiv",
    "layer": "preprint",
    "ok": true,
-   "found": 1282,
+   "found": 1235,
    "kept": 15,
    "error": null,
-   "newest_item": "2026-12-02T18:31:47Z",
+   "newest_item": "2026-12-02T22:44:52Z",
    "stale": false
   },
   {
@@ -295,7 +295,7 @@
     "https://theconversation.com/topics/automation-4443/articles.atom",
     "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"
    ],
-   "newest_item": "2026-12-02T14:57:58Z",
+   "newest_item": "2026-12-02T22:58:19Z",
    "stale": false
   },
   {
@@ -340,10 +340,10 @@
    "layer": "news",
    "ok": true,
    "found": 19,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/business/rss",
-   "newest_item": "2026-12-02T16:43:06Z",
+   "newest_item": "2026-12-02T20:01:10Z",
    "stale": false
   },
   {
@@ -352,10 +352,10 @@
    "layer": "news",
    "ok": true,
    "found": 36,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-02T15:52:42Z",
+   "newest_item": "2026-12-02T22:30:33Z",
    "stale": false
   },
   {
@@ -364,13 +364,13 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 2,
+   "kept": 3,
    "error": null,
    "feed_used": [
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-02T16:31:52Z",
+   "newest_item": "2026-12-02T22:30:33Z",
    "stale": false
   },
   {
@@ -382,7 +382,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-02T17:11:36Z",
+   "newest_item": "2026-12-03T00:10:18Z",
    "stale": false
   },
   {
@@ -406,7 +406,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-02T18:08:26Z",
+   "newest_item": "2026-12-03T00:04:08Z",
    "stale": false
   },
   {
@@ -426,11 +426,11 @@
    "name": "HR Dive",
    "layer": "news",
    "ok": true,
-   "found": 9,
+   "found": 10,
    "kept": 2,
    "error": null,
    "feed_used": "https://www.hrdive.com/feeds/news/",
-   "newest_item": "2026-12-02T15:40:00Z",
+   "newest_item": "2026-12-02T19:57:00Z",
    "stale": false
   },
   {
@@ -438,14 +438,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 19,
+   "found": 20,
    "kept": 0,
    "error": null,
    "feed_used": [
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-02T17:58:59Z",
+   "newest_item": "2026-12-03T00:30:38Z",
    "stale": false
   },
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-02T18:25:28Z",
+   "newest_item": "2026-12-02T23:56:25Z",
    "stale": false
   },
   {
@@ -472,20 +472,17 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-03T00:43:22Z",
+   "newest_item": "2026-12-03T07:32:31Z",
    "stale": false
   },
   {
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": true,
-   "found": 20,
+   "ok": false,
+   "found": 0,
    "kept": 0,
-   "error": null,
-   "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-02T17:42:56Z",
-   "stale": false
+   "error": "no entries found (not a valid feed?)"
   },
   {
    "id": "malay-mail",
@@ -493,10 +490,10 @@
    "layer": "news",
    "ok": true,
    "found": 50,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-02T13:00:00Z",
+   "newest_item": "2026-12-02T23:00:00Z",
    "stale": false
   }
  ]
