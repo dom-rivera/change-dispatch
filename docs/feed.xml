@@ -6,13 +6,116 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:29:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:05:14 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>DOLE issues pay guidelines for 5 special days in December</title>
+      <link>https://newsinfo.inquirer.net/2351361/fwd-dole-issues-pay-rules-for-december-holidays-special-non-working-days</link>
+      <guid isPermaLink="false">b161e58b79c8437a</guid>
+      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 3, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>postie</dc:creator>
+    </item>
+    <item>
+      <title>AI set to create 217 million jobs but wipe out 128 million by 2032, WEF says</title>
+      <link>https://www.malaymail.com/news/money/2026/12/03/ai-set-to-create-217-million-jobs-but-wipe-out-128-million-by-2032-wef-says/245805</link>
+      <guid isPermaLink="false">eb31a8a9826bd78b</guid>
+      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
+      <description>News · Malay Mail (Money) · Published Dec 3, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>[Good Business] ‘Kapwa’: A valuable Filipino contribution to leadership, future of work</title>
+      <link>https://www.rappler.com/business/good-kapwa-valuable-filipino-contribution-leadership-future-work/</link>
+      <guid isPermaLink="false">a52e366b83464a88</guid>
+      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
+      <description>News · Rappler · Published Dec 3, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Future of work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Anton Ledesma</dc:creator>
+    </item>
+    <item>
+      <title>Jensen Huang under fire, Nvidia slides, yet Europe and Seoul rally</title>
+      <link>https://www.malaymail.com/news/money/2026/12/03/jensen-huang-under-fire-nvidia-slides-yet-europe-and-seoul-rally/245705</link>
+      <guid isPermaLink="false">7585f7bfe6708890</guid>
+      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
+      <description>News · Malay Mail (Money) · Published Dec 3, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Flock lays off hundreds after nationwide backlash to AI-powered surveillance cameras</title>
+      <link>https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash</link>
+      <guid isPermaLink="false">48c88cc091c52505</guid>
+      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
+      <description>News · The Guardian (Business) · Published Dec 2, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Johana Bhuiyan</dc:creator>
+    </item>
+    <item>
+      <title>How fully remote employees experience organizational culture: signals of trust, connection, and belonging</title>
+      <link>https://www.frontiersin.org/journals/organizational-psychology/articles/10.3389/forgp.2026.1981838/pdf</link>
+      <guid isPermaLink="false">7896fcdff4e66373</guid>
+      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Organizational Psychology · Published Dec 2, 2026 · Free to read. Topics: Psychological safety and culture, Future of work.</description>
+      <category>Peer-reviewed</category>
+      <category>Psychological safety and culture</category>
+      <category>Future of work</category>
+      <dc:creator>Ryan Sommer</dc:creator>
+    </item>
+    <item>
+      <title>Transformational Leadership in Open-Source Software Projects: An Exploratory Two-Case Study</title>
+      <link>https://doi.org/10.3390/info17121242</link>
+      <guid isPermaLink="false">68f64e5620457c20</guid>
+      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
+      <description>Peer-reviewed · Information · Published Dec 2, 2026 · Free to read. Topics: Leadership and change communication.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <dc:creator>Derrick J. Neufeld, Haoyue Gu</dc:creator>
+    </item>
+    <item>
+      <title>Participation in female leadership development program, women’s empowerment, and economic decision-making in agriculture: evidence from a fragile state in the Central African Republic</title>
+      <link>https://doi.org/10.1080/23311932.2026.2764431</link>
+      <guid isPermaLink="false">a837afa5973532b1</guid>
+      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
+      <description>Peer-reviewed · Cogent Food &amp; Agriculture · Published Dec 2, 2026 · Free to read. Topics: Leadership and change communication.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <dc:creator>Derebona Ngaisset, Hong Zhou, Wenjie Ji</dc:creator>
+    </item>
+    <item>
+      <title>Exploring the voices and experiences of online leaders as change agents of online programs in higher education: Perspectives and challenges</title>
+      <link>https://olj.onlinelearningconsortium.org/index.php/olj/article/download/5953/1661</link>
+      <guid isPermaLink="false">b041963805746796</guid>
+      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
+      <description>Peer-reviewed · Online Learning · Published Dec 1, 2026 · Free to read. Topics: Change management.</description>
+      <category>Peer-reviewed</category>
+      <category>Change management</category>
+      <dc:creator>Alex Kumi Yeboah, YangHyun Kim, Ali Ait Si Mhamed, Meg Benke</dc:creator>
+    </item>
+    <item>
+      <title>Perceived Leadership Behaviour and Organisational Commitment among Nursing Personnel Working at Selected Tertiary Care Hospitals in India: A Multicentric Study</title>
+      <link>https://doi.org/10.17533/udea.iee.v44n3e05</link>
+      <guid isPermaLink="false">0751d134dd1f919c</guid>
+      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
+      <description>Peer-reviewed · Investigación y Educación en Enfermería · Published Nov 17, 2026 · Free to read. Topics: Leadership and change communication.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <dc:creator>Shiv Kumar Mudgal, Vipin Patidar, Rakhi Gaur, Rimple Sharma, Latha T Bhat, Satyaveer Rulaniya</dc:creator>
+    </item>
     <item>
       <title>Amazon cloud chief warns replacing entry-level recruits with AI will ‘age out’ workforce, says they bring fresh ideas</title>
       <link>https://www.malaymail.com/news/money/2026/12/03/amazon-cloud-chief-warns-replacing-entry-level-recruits-with-ai-will-age-out-workforce-says-they-bring-fresh-ideas/245629</link>
@@ -111,7 +214,7 @@
     </item>
     <item>
       <title>Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary</title>
-      <link>https://doi.org/10.14267/1588970x.2026.033</link>
+      <link>https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481</link>
       <guid isPermaLink="false">adde126244c3e9f4</guid>
       <pubDate>Wed, 02 Dec 2026 17:29:07 GMT</pubDate>
       <description>Peer-reviewed · Society and Economy · Published Dec 1, 2026 · Free to read. Topics: Future of work.</description>
@@ -310,7 +413,7 @@
       <category>Peer-reviewed</category>
       <category>Future of work</category>
       <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Mercedes Rumi, Katrina Litam, Sonam Wangdi, Janusz Janiec, Cynthia Bell, S Lindmark</dc:creator>
+      <dc:creator>Mercedes Rumi, Katrina Litam, Sonam Wangdi, Janusz Janiec, Cynthia Bell, Sandra Lindmark</dc:creator>
     </item>
     <item>
       <title>MENGELOLA EFISIENSI DAN AUTENTISITAS DALAM PEMASARAN KONTEN BERBASIS GENERATIVE AI PADA UMKM: INTEGRASI TECHNOLOGY–ORGANIZATION–ENVIRONMENT, RESOURCE-BASED VIEW, DAN SOCIO-TECHNICAL SYSTEMS THEORY</title>
@@ -544,115 +647,6 @@
       <category>Peer-reviewed</category>
       <category>Organizational change</category>
       <dc:creator>Ol'ga Igorevna Alferova</dc:creator>
-    </item>
-    <item>
-      <title>Balancing innovation, protection cited in making AI work for people</title>
-      <link>https://newsinfo.inquirer.net/2348638/balancing-innovation-protection-cited-in-making-ai-work-for-people</link>
-      <guid isPermaLink="false">07eac95f479a4fe2</guid>
-      <pubDate>Sun, 29 Nov 2026 10:24:48 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 29, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>ggaviola</dc:creator>
-    </item>
-    <item>
-      <title>Gov’t employee arrested in La Union over shooting incident</title>
-      <link>https://newsinfo.inquirer.net/2348908/govt-employee-arrested-in-la-union-over-shooting-incident</link>
-      <guid isPermaLink="false">1fb810ef06a34c5f</guid>
-      <pubDate>Sun, 29 Nov 2026 10:24:48 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 29, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>ggaviola</dc:creator>
-    </item>
-    <item>
-      <title>Group of BPO workers threatens coordinated work stoppage</title>
-      <link>https://newsinfo.inquirer.net/2348691/group-of-bpo-workers-threatens-coordinated-work-stoppage</link>
-      <guid isPermaLink="false">e92fe9c7f737ff2e</guid>
-      <pubDate>Sun, 29 Nov 2026 03:03:56 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 29, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Future of work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>jvicente</dc:creator>
-    </item>
-    <item>
-      <title>How Burnham’s 10-year plan can turn more happiness into higher growth</title>
-      <link>https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth</link>
-      <guid isPermaLink="false">4368ae26f97153ee</guid>
-      <pubDate>Sat, 28 Nov 2026 17:49:35 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Nov 28, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Phillip Inman</dc:creator>
-    </item>
-    <item>
-      <title>Change Leadership of Islamic Junior High School Principals in Fostering Organizational Readiness for the Merdeka Curriculum</title>
-      <link>https://nidhomulhaq.uacmjk.ac.id/index.php/ndh/article/download/501/189</link>
-      <guid isPermaLink="false">2e7db7e4e57caf7e</guid>
-      <pubDate>Sat, 28 Nov 2026 17:49:35 GMT</pubDate>
-      <description>Peer-reviewed · Nidhomul Haq Jurnal Manajemen Pendidikan Islam · Published Nov 27, 2026 · Free to read. Topics: Change readiness, Change management, Leadership and change communication, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Change readiness</category>
-      <category>Change management</category>
-      <category>Leadership and change communication</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Amini Amini, Suzatmiko Wijaya, Mardianto Mardianto</dc:creator>
-    </item>
-    <item>
-      <title>Developing a context-specific model of organizational readiness for implementing knowledge translation in leading Iranian medical universities: a three-round Delphi study</title>
-      <link>https://doi.org/10.1186/s12961-026-01548-4</link>
-      <guid isPermaLink="false">cfae1c05d998a347</guid>
-      <pubDate>Sat, 28 Nov 2026 17:49:35 GMT</pubDate>
-      <description>Peer-reviewed · Health Research Policy and Systems · Published Nov 27, 2026 · Free to read. Topics: Change readiness.</description>
-      <category>Peer-reviewed</category>
-      <category>Change readiness</category>
-      <dc:creator>Ali Sadatmoosavi, Hamed Hosseinzadeh, Oranus Tajedini, Asghar Tavan, Mohammad Azami</dc:creator>
-    </item>
-    <item>
-      <title>Artificial intelligence reliance and the psychological safety of researchers: the moderating role of ethical determinants</title>
-      <link>https://link.springer.com/content/pdf/10.1007/s44491-026-00043-4.pdf</link>
-      <guid isPermaLink="false">e8b597734342d415</guid>
-      <pubDate>Sat, 28 Nov 2026 17:49:35 GMT</pubDate>
-      <description>Peer-reviewed · Management &amp; Marketing · Published Nov 27, 2026 · Free to read. Topics: Psychological safety and culture.</description>
-      <category>Peer-reviewed</category>
-      <category>Psychological safety and culture</category>
-      <dc:creator>Faez Nasser Mugahed, Mansour Saleh Al-Abdi</dc:creator>
-    </item>
-    <item>
-      <title>Teacher innovative work behavior in public senior high schools: the sequential mediating roles of psychological safety and work engagement</title>
-      <link>https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2026.2761174?needAccess=true</link>
-      <guid isPermaLink="false">556152cfbf4aa2db</guid>
-      <pubDate>Sat, 28 Nov 2026 17:49:35 GMT</pubDate>
-      <description>Peer-reviewed · Cogent Education · Published Nov 27, 2026 · Free to read. Topics: Employee well-being, Psychological safety and culture, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <category>Psychological safety and culture</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Herty Ramayanti Sinaga, Joeliaty Joeliaty, Dina Sartika, Wa Ode Zusnita Muizu</dc:creator>
-    </item>
-    <item>
-      <title>Development and validation of a generative AI readiness scale for K-12 teachers: knowledge, beliefs, practice and the regulation of cognitive offloading</title>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1998250/pdf</link>
-      <guid isPermaLink="false">c05c51e80aefbca4</guid>
-      <pubDate>Sat, 28 Nov 2026 17:49:35 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychology · Published Nov 27, 2026 · Free to read. Topics: Change readiness, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Change readiness</category>
-      <category>AI at work</category>
-      <dc:creator>Jue Wu, Hong Yi, Zhuo Wang</dc:creator>
-    </item>
-    <item>
-      <title>Attitudes and anxiety toward artificial intelligence among healthcare professionals and students: a systematic review</title>
-      <link>https://doi.org/10.1186/s12912-026-05534-7</link>
-      <guid isPermaLink="false">0ea089f25a41a845</guid>
-      <pubDate>Sat, 28 Nov 2026 17:49:35 GMT</pubDate>
-      <description>Peer-reviewed · BMC Nursing · Published Nov 27, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Prerna, Raksha Yadav, Prasuna Jelly</dc:creator>
     </item>
   </channel>
 </rss>
