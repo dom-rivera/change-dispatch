@@ -6,13 +6,107 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:12:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:04:53 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Ringgit ends lower against US dollar as cautious sentiment persists ahead of FOMC meeting</title>
+      <link>https://www.malaymail.com/news/money/2026/12/04/ringgit-ends-lower-against-us-dollar-as-cautious-sentiment-persists-ahead-of-fomc-meeting/245977</link>
+      <guid isPermaLink="false">08d48dfa7d8d2a5c</guid>
+      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
+      <description>News · Malay Mail (Money) · Published Dec 4, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Cebu BPO workers get AI skills boost</title>
+      <link>https://www.sunstar.com.ph/cebu/cebu-bpo-workers-get-ai-skills-boost</link>
+      <guid isPermaLink="false">4faf8fa50275530b</guid>
+      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
+      <description>News · SunStar · Published Dec 4, 2026 · Free to read. Topics: Future of work, AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Future of work</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Katlene O. Cacho</dc:creator>
+    </item>
+    <item>
+      <title>AI adoption could boost euro zone productivity sharply, ECB's Vujcic says</title>
+      <link>https://www.channelnewsasia.com/business/ai-adoption-could-boost-euro-zone-productivity-sharply-ecbs-vujcic-says-6604621</link>
+      <guid isPermaLink="false">6b9671defe1a0657</guid>
+      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 4, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+    </item>
+    <item>
+      <title>Stocks struggle as cyber and AI fears hit sentiment ahead of payrolls data</title>
+      <link>https://www.channelnewsasia.com/business/stocks-struggle-cyber-and-ai-fears-hit-sentiment-ahead-payrolls-data-6603886</link>
+      <guid isPermaLink="false">be8d1dfa17c5b744</guid>
+      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 4, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+    </item>
+    <item>
+      <title>Acceptance of artificial intelligence techniques for evaluating mind maps by secondary and higher education teachers in the Moroccan context</title>
+      <link>https://link.springer.com/content/pdf/10.1007/s44217-026-02533-3.pdf</link>
+      <guid isPermaLink="false">192bf6a6e9281f92</guid>
+      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
+      <description>Peer-reviewed · Discover Education · Published Dec 3, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Openness to change</category>
+      <category>AI at work</category>
+      <dc:creator>Safa Boukhari, Mohamed Radid, Mounir Sadiq, Ghizlane Chemsi</dc:creator>
+    </item>
+    <item>
+      <title>Generative AI Acceptance for Learning-Material Design Across Three Disciplinary–Institutional Contexts: Symmetric, Configurational and Predictive Evidence</title>
+      <link>https://doi.org/10.3390/educsci16122080</link>
+      <guid isPermaLink="false">bc0ae4e1bcb57ca3</guid>
+      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
+      <description>Peer-reviewed · Education Sciences · Published Dec 3, 2026 · Free to read. Topics: Openness to change, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Openness to change</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Dang-Nhac Lu, Nhat-Quang Le, Gia-Bao Lu, Tuan-Ha Vu</dc:creator>
+    </item>
+    <item>
+      <title>Developing an AI-based transformational leadership assessment system for higher education using a nine-dimension research and development approach</title>
+      <link>https://link.springer.com/content/pdf/10.1007/s44217-026-02479-6.pdf</link>
+      <guid isPermaLink="false">7d8905632f364f21</guid>
+      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
+      <description>Peer-reviewed · Discover Education · Published Dec 3, 2026 · Free to read. Topics: Leadership and change communication, AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Aan Komariah, Dedy Achmad Kurniady, Nurochim, Bambang Budi Wiyono, Hendra Hidayat, Siti Nurlatifah</dc:creator>
+    </item>
+    <item>
+      <title>Women’s Leadership Development Programs: A Multicriteria Framework for Programme Design and Evaluation</title>
+      <link>https://doi.org/10.3390/admsci16120600</link>
+      <guid isPermaLink="false">ad02df6b5dd662e2</guid>
+      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
+      <description>Peer-reviewed · Administrative Sciences · Published Dec 3, 2026 · Free to read. Topics: Leadership and change communication.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <dc:creator>Eugenia Babiloni, Ana Verdú</dc:creator>
+    </item>
+    <item>
+      <title>Internal Organizational Communication in the Digital Transformation of Academic Libraries: Evidence from Kazakhstan</title>
+      <link>https://doi.org/10.3390/publications14040087</link>
+      <guid isPermaLink="false">12011e1ed694a85a</guid>
+      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
+      <description>Peer-reviewed · Publications · Published Dec 2, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>Peer-reviewed</category>
+      <category>Organizational change</category>
+      <dc:creator>Kalima Tuyenbayeva, D. Karzhaubayeva, Danakul Seitimbetova, Аманжол Калыш, Отарбаева Гульжан Кобеевна, S. Mussayeva</dc:creator>
+    </item>
     <item>
       <title>Bursa Malaysia snaps three-day losing streak, FBM KLCI edges up</title>
       <link>https://www.malaymail.com/news/money/2026/12/04/bursa-malaysia-snaps-three-day-losing-streak-fbm-klci-edges-up/245856</link>
@@ -163,7 +257,7 @@
     </item>
     <item>
       <title>Transformational Leadership in Open-Source Software Projects: An Exploratory Two-Case Study</title>
-      <link>https://doi.org/10.3390/info17121242</link>
+      <link>https://www.mdpi.com/2078-2489/17/12/1242/pdf</link>
       <guid isPermaLink="false">68f64e5620457c20</guid>
       <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
       <description>Peer-reviewed · Information · Published Dec 2, 2026 · Free to read. Topics: Leadership and change communication.</description>
@@ -173,7 +267,7 @@
     </item>
     <item>
       <title>Participation in female leadership development program, women’s empowerment, and economic decision-making in agriculture: evidence from a fragile state in the Central African Republic</title>
-      <link>https://doi.org/10.1080/23311932.2026.2764431</link>
+      <link>https://www.tandfonline.com/doi/pdf/10.1080/23311932.2026.2764431?needAccess=true</link>
       <guid isPermaLink="false">a837afa5973532b1</guid>
       <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
       <description>Peer-reviewed · Cogent Food &amp; Agriculture · Published Dec 2, 2026 · Free to read. Topics: Leadership and change communication.</description>
@@ -553,101 +647,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>cbuban</dc:creator>
-    </item>
-    <item>
-      <title>More employers say AI is driving, not reducing, job growth</title>
-      <link>https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/</link>
-      <guid isPermaLink="false">b0bece535114a035</guid>
-      <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
-      <description>News · HR Dive · Published Nov 30, 2026 · Free to read. Topics: AI at work, Labor economics.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Labor economics</category>
-      <dc:creator>Lara Ewen</dc:creator>
-    </item>
-    <item>
-      <title>A Mosaic of Mental Health Literacies: Faith Leaders’ Constructions of Mental Health in Diverse UK Faith Communities</title>
-      <link>https://osf.io/preprints/psyarxiv/vgctx_v1/</link>
-      <guid isPermaLink="false">7cf5ea2fccef7079</guid>
-      <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
-      <description>Preprint · PsyArXiv · Published Nov 30, 2026 · Free to read · Not yet peer-reviewed. Topics: Employee well-being.</description>
-      <category>Preprint</category>
-      <category>Employee well-being</category>
-      <dc:creator>Blessing Marandure, Celina Czarnecka, Raghu Raghavan</dc:creator>
-    </item>
-    <item>
-      <title>Burnham must change AI strategy to protect British people and jobs, says Kendall</title>
-      <link>https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall</link>
-      <guid isPermaLink="false">6f8ff4dbd5c235ce</guid>
-      <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Nov 30, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Jessica Elgot</dc:creator>
-    </item>
-    <item>
-      <title>Dark leadership personality dimensions and job stress are associated through role conflict among Iranian Ministry of Education administrative staff</title>
-      <link>https://www.nature.com/articles/s41598-026-83171-5_reference.pdf</link>
-      <guid isPermaLink="false">ceb5f56e72a37010</guid>
-      <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
-      <description>Peer-reviewed · Scientific Reports · Published Nov 29, 2026 · Free to read. Topics: Employee well-being.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <dc:creator>Bahar Hashempour, Mohammad Feizi Zengir, Farnaz Asadiof</dc:creator>
-    </item>
-    <item>
-      <title>The role of artificial intelligence in change management: ethical and organizational culture implications</title>
-      <link>https://researchonline.gcu.ac.uk/ws/files/118212027/116644144.pdf</link>
-      <guid isPermaLink="false">d0c5bfd984dec794</guid>
-      <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
-      <description>Peer-reviewed · Journal of Organizational Change Management · Published Nov 26, 2026 · Free to read. Topics: Change management, Psychological safety and culture, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Change management</category>
-      <category>Psychological safety and culture</category>
-      <category>AI at work</category>
-      <dc:creator>David Edgar, Roberto Biloslavo, Matteo Rizzo</dc:creator>
-    </item>
-    <item>
-      <title>Labor group seeks wealth tax, more renewable energy investments</title>
-      <link>https://newsinfo.inquirer.net/2349463/labor-group-seeks-wealth-tax-more-renewable-energy-investments</link>
-      <guid isPermaLink="false">793614c065c9d7c3</guid>
-      <pubDate>Mon, 30 Nov 2026 11:35:48 GMT</pubDate>
-      <description>News · Inquirer News · Published Nov 30, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>ggaviola</dc:creator>
-    </item>
-    <item>
-      <title>Who Benefits from Remote Work?</title>
-      <link>https://www.nber.org/papers/w36067</link>
-      <guid isPermaLink="false">b87d2e6280677040</guid>
-      <pubDate>Mon, 30 Nov 2026 11:35:48 GMT</pubDate>
-      <description>Preprint · NBER Working Papers · Added Nov 30, 2026 · Free to read · Not yet peer-reviewed. Topics: Future of work.</description>
-      <category>Preprint</category>
-      <category>Future of work</category>
-      <dc:creator>Abhinav Gupta, Arpit Gupta, Elena Simintzi</dc:creator>
-    </item>
-    <item>
-      <title>Gender Disparities in the Welfare Effect of the Minimum Wage</title>
-      <link>https://www.nber.org/papers/w36076</link>
-      <guid isPermaLink="false">70a06ba1dd009f04</guid>
-      <pubDate>Mon, 30 Nov 2026 11:35:48 GMT</pubDate>
-      <description>Preprint · NBER Working Papers · Added Nov 30, 2026 · Free to read · Not yet peer-reviewed. Topics: Labor economics.</description>
-      <category>Preprint</category>
-      <category>Labor economics</category>
-      <dc:creator>Decio Coviello, Erika Deserranno, Nicola Persico</dc:creator>
-    </item>
-    <item>
-      <title>Bangladesh garment workers return to factories as protests ease</title>
-      <link>https://bworldonline.com/world/2026/11/30/797618/bangladesh-garment-workers-return-to-factories-as-protests-ease/</link>
-      <guid isPermaLink="false">e9812ccda9c26ea4</guid>
-      <pubDate>Mon, 30 Nov 2026 11:35:48 GMT</pubDate>
-      <description>News · BusinessWorld · Published Nov 30, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
     </item>
   </channel>
 </rss>

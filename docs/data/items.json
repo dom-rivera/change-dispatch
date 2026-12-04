@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T03:12:08Z",
- "count": 493,
+ "generated": "2026-12-04T11:04:53Z",
+ "count": 502,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,134 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "08d48dfa7d8d2a5c",
+   "title": "Ringgit ends lower against US dollar as cautious sentiment persists ahead of FOMC meeting",
+   "url": "https://www.malaymail.com/news/money/2026/12/04/ringgit-ends-lower-against-us-dollar-as-cautious-sentiment-persists-ahead-of-fomc-meeting/245977",
+   "source": "Malay Mail (Money)",
+   "source_id": "malay-mail",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-04T10:54:00Z",
+   "first_seen": "2026-12-04T11:04:53Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "payrolls",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "Malay Mail",
+    "authors": []
+   }
+  },
+  {
+   "id": "4faf8fa50275530b",
+   "title": "Cebu BPO workers get AI skills boost",
+   "url": "https://www.sunstar.com.ph/cebu/cebu-bpo-workers-get-ai-skills-boost",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-04T10:37:45Z",
+   "first_seen": "2026-12-04T11:04:53Z",
+   "window_days": 7,
+   "topics": [
+    "future-of-work",
+    "ai-at-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "bpo workers",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Katlene O. Cacho"
+    ],
+    "container": "SunStar"
+   }
+  },
+  {
+   "id": "6b9671defe1a0657",
+   "title": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says",
+   "url": "https://www.channelnewsasia.com/business/ai-adoption-could-boost-euro-zone-productivity-sharply-ecbs-vujcic-says-6604621",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-04T08:20:20Z",
+   "first_seen": "2026-12-04T11:04:53Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai adoption",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
+    "authors": []
+   }
+  },
+  {
+   "id": "be8d1dfa17c5b744",
+   "title": "Stocks struggle as cyber and AI fears hit sentiment ahead of payrolls data",
+   "url": "https://www.channelnewsasia.com/business/stocks-struggle-cyber-and-ai-fears-hit-sentiment-ahead-payrolls-data-6603886",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-04T02:23:21Z",
+   "first_seen": "2026-12-04T11:04:53Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "payrolls",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
+    "authors": []
+   }
+  },
   {
    "id": "0fabea7f6e0c9ab5",
    "title": "Bursa Malaysia snaps three-day losing streak, FBM KLCI edges up",
@@ -453,6 +581,178 @@
    }
   },
   {
+   "id": "192bf6a6e9281f92",
+   "title": "Acceptance of artificial intelligence techniques for evaluating mind maps by secondary and higher education teachers in the Moroccan context",
+   "url": "https://link.springer.com/content/pdf/10.1007/s44217-026-02533-3.pdf",
+   "source": "Discover Education",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-03T00:00:00Z",
+   "first_seen": "2026-12-04T11:04:53Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change",
+    "ai-at-work"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "acceptance of artificial intelligence",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Safa Boukhari",
+     "Mohamed Radid",
+     "Mounir Sadiq",
+     "Ghizlane Chemsi"
+    ],
+    "container": "Discover Education",
+    "volume": "5",
+    "issue": "1",
+    "first_page": "1441",
+    "doi": "https://doi.org/10.1007/s44217-026-02533-3"
+   }
+  },
+  {
+   "id": "bc0ae4e1bcb57ca3",
+   "title": "Generative AI Acceptance for Learning-Material Design Across Three Disciplinary–Institutional Contexts: Symmetric, Configurational and Predictive Evidence",
+   "url": "https://doi.org/10.3390/educsci16122080",
+   "source": "Education Sciences",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-03T00:00:00Z",
+   "first_seen": "2026-12-04T11:04:53Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "ai acceptance",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Dang-Nhac Lu",
+     "Nhat-Quang Le",
+     "Gia-Bao Lu",
+     "Tuan-Ha Vu"
+    ],
+    "container": "Education Sciences",
+    "volume": "16",
+    "issue": "12",
+    "first_page": "2080",
+    "last_page": "2080",
+    "doi": "https://doi.org/10.3390/educsci16122080"
+   }
+  },
+  {
+   "id": "7d8905632f364f21",
+   "title": "Developing an AI-based transformational leadership assessment system for higher education using a nine-dimension research and development approach",
+   "url": "https://link.springer.com/content/pdf/10.1007/s44217-026-02479-6.pdf",
+   "source": "Discover Education",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-03T00:00:00Z",
+   "first_seen": "2026-12-04T11:04:53Z",
+   "window_days": 60,
+   "topics": [
+    "leadership",
+    "ai-at-work"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Aan Komariah",
+     "Dedy Achmad Kurniady",
+     "Nurochim",
+     "Bambang Budi Wiyono",
+     "Hendra Hidayat",
+     "Siti Nurlatifah",
+     "Asep Dikdik",
+     "Le Thai Hung"
+    ],
+    "container": "Discover Education",
+    "volume": "5",
+    "issue": "1",
+    "first_page": "1439",
+    "doi": "https://doi.org/10.1007/s44217-026-02479-6"
+   }
+  },
+  {
+   "id": "ad02df6b5dd662e2",
+   "title": "Women’s Leadership Development Programs: A Multicriteria Framework for Programme Design and Evaluation",
+   "url": "https://doi.org/10.3390/admsci16120600",
+   "source": "Administrative Sciences",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-03T00:00:00Z",
+   "first_seen": "2026-12-04T11:04:53Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "leadership development",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Eugenia Babiloni",
+     "Ana Verdú"
+    ],
+    "container": "Administrative Sciences",
+    "volume": "16",
+    "issue": "12",
+    "first_page": "600",
+    "last_page": "600",
+    "doi": "https://doi.org/10.3390/admsci16120600"
+   }
+  },
+  {
    "id": "e67594b17a147867",
    "title": "Amazon cloud chief warns replacing entry-level recruits with AI will ‘age out’ workforce, says they bring fresh ideas",
    "url": "https://www.malaymail.com/news/money/2026/12/03/amazon-cloud-chief-warns-replacing-entry-level-recruits-with-ai-will-age-out-workforce-says-they-bring-fresh-ideas/245629",
@@ -790,9 +1090,51 @@
    }
   },
   {
+   "id": "12011e1ed694a85a",
+   "title": "Internal Organizational Communication in the Digital Transformation of Academic Libraries: Evidence from Kazakhstan",
+   "url": "https://doi.org/10.3390/publications14040087",
+   "source": "Publications",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-02T00:00:00Z",
+   "first_seen": "2026-12-04T11:04:53Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Kalima Tuyenbayeva",
+     "D. Karzhaubayeva",
+     "Danakul Seitimbetova",
+     "Аманжол Калыш",
+     "Отарбаева Гульжан Кобеевна",
+     "S. Mussayeva"
+    ],
+    "container": "Publications",
+    "volume": "14",
+    "issue": "4",
+    "first_page": "87",
+    "last_page": "87",
+    "doi": "https://doi.org/10.3390/publications14040087"
+   }
+  },
+  {
    "id": "68f64e5620457c20",
    "title": "Transformational Leadership in Open-Source Software Projects: An Exploratory Two-Case Study",
-   "url": "https://doi.org/10.3390/info17121242",
+   "url": "https://www.mdpi.com/2078-2489/17/12/1242/pdf",
    "source": "Information",
    "source_id": "core-search",
    "layer": "research",
@@ -830,7 +1172,7 @@
   {
    "id": "a837afa5973532b1",
    "title": "Participation in female leadership development program, women’s empowerment, and economic decision-making in agriculture: evidence from a fragile state in the Central African Republic",
-   "url": "https://doi.org/10.1080/23311932.2026.2764431",
+   "url": "https://www.tandfonline.com/doi/pdf/10.1080/23311932.2026.2764431?needAccess=true",
    "source": "Cogent Food & Agriculture",
    "source_id": "core-search",
    "layer": "research",
@@ -1474,7 +1816,7 @@
     ],
     "container": "Society and Economy",
     "first_page": "1",
-    "last_page": "1",
+    "last_page": "32",
     "doi": "https://doi.org/10.14267/1588970x.2026.033"
    }
   },
@@ -6962,6 +7304,7 @@
     "container": "Frontiers in Psychology",
     "volume": "17",
     "first_page": "1860710",
+    "last_page": "1860710",
     "doi": "https://doi.org/10.3389/fpsyg.2026.1860710"
    }
   },
@@ -6998,6 +7341,7 @@
     "container": "Frontiers in Psychology",
     "volume": "17",
     "first_page": "1988832",
+    "last_page": "1988832",
     "doi": "https://doi.org/10.3389/fpsyg.2026.1988832"
    }
   },
@@ -7309,6 +7653,40 @@
    }
   },
   {
+   "id": "cbaf7d6594340837",
+   "title": "Artificial intelligence and work organisation",
+   "url": "https://doi.org/10.1787/5a208f6b-en",
+   "source": "OECD (Artificial Intelligence)",
+   "source_id": "oecd-ai",
+   "layer": "institutional",
+   "type": "Institutional",
+   "published": "2026-11-17T00:00:00Z",
+   "first_seen": "2026-11-14T16:09:20Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "report",
+    "authors": [
+     "OECD",
+     "Eurofound"
+    ],
+    "container": "OECD artificial intelligence papers",
+    "doi": "https://doi.org/10.1787/5a208f6b-en"
+   }
+  },
+  {
    "id": "0751d134dd1f919c",
    "title": "Perceived Leadership Behaviour and Organisational Commitment among Nursing Personnel Working at Selected Tertiary Care Hospitals in India: A Multicentric Study",
    "url": "https://doi.org/10.17533/udea.iee.v44n3e05",
@@ -7349,40 +7727,6 @@
     "volume": "44",
     "issue": "3",
     "doi": "https://doi.org/10.17533/udea.iee.v44n3e05"
-   }
-  },
-  {
-   "id": "cbaf7d6594340837",
-   "title": "Artificial intelligence and work organisation",
-   "url": "https://doi.org/10.1787/5a208f6b-en",
-   "source": "OECD (Artificial Intelligence)",
-   "source_id": "oecd-ai",
-   "layer": "institutional",
-   "type": "Institutional",
-   "published": "2026-11-17T00:00:00Z",
-   "first_seen": "2026-11-14T16:09:20Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "artificial intelligence",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "report",
-    "authors": [
-     "OECD",
-     "Eurofound"
-    ],
-    "container": "OECD artificial intelligence papers",
-    "doi": "https://doi.org/10.1787/5a208f6b-en"
    }
   },
   {
@@ -7807,49 +8151,6 @@
    }
   },
   {
-   "id": "ee6fff4eec562ecc",
-   "title": "The Governance Gap in Generative AI Adoption in Small and Medium-Sized Enterprises (SMEs): A TAM–TOE Study of University Extension Bridging Individual Acceptance and Organizational Readiness",
-   "url": "https://doi.org/10.3390/informatics13110198",
-   "source": "Informatics",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-16T00:00:00Z",
-   "first_seen": "2026-11-17T18:46:45Z",
-   "window_days": 60,
-   "topics": [
-    "change-readiness",
-    "ai-at-work"
-   ],
-   "why": {
-    "change-readiness": {
-     "phrase": "organizational readiness",
-     "kind": "strong",
-     "in_title": true
-    },
-    "ai-at-work": {
-     "phrase": "ai adoption",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Xue A. Dong"
-    ],
-    "container": "Informatics",
-    "volume": "13",
-    "issue": "11",
-    "first_page": "198",
-    "last_page": "198",
-    "doi": "https://doi.org/10.3390/informatics13110198"
-   }
-  },
-  {
    "id": "cdecbecbb0ec4399",
    "title": "Effect of change management practices on organizational performance in the Ethiopian public sector: Employee engagement as mediator, E-governance as moderator",
    "url": "https://doi.org/10.1016/j.ssaho.2026.103959",
@@ -7992,6 +8293,49 @@
     ],
     "container": "OECD social employment and migration working papers",
     "doi": "https://doi.org/10.1787/e3e6068f-en"
+   }
+  },
+  {
+   "id": "ee6fff4eec562ecc",
+   "title": "The Governance Gap in Generative AI Adoption in Small and Medium-Sized Enterprises (SMEs): A TAM–TOE Study of University Extension Bridging Individual Acceptance and Organizational Readiness",
+   "url": "https://doi.org/10.3390/informatics13110198",
+   "source": "Informatics",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-16T00:00:00Z",
+   "first_seen": "2026-11-17T18:46:45Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness",
+    "ai-at-work"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "organizational readiness",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai adoption",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Xue A. Dong"
+    ],
+    "container": "Informatics",
+    "volume": "13",
+    "issue": "11",
+    "first_page": "198",
+    "last_page": "198",
+    "doi": "https://doi.org/10.3390/informatics13110198"
    }
   },
   {
