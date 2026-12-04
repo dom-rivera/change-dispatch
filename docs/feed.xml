@@ -6,13 +6,63 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:40:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:25:47 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>AI and the power to transform society</title>
+      <link>https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society</link>
+      <guid isPermaLink="false">190a7b57b8e54d45</guid>
+      <pubDate>Fri, 04 Dec 2026 18:25:47 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 4, 2026 · Free to read. Topics: Change management.</description>
+      <category>News</category>
+      <category>Change management</category>
+      <dc:creator>Guardian</dc:creator>
+    </item>
+    <item>
+      <title>Automatic class suspensions, and other things to know about new rules</title>
+      <link>https://www.rappler.com/philippines/class-suspension-guidelines-deped-ched-tesda-december-2026/</link>
+      <guid isPermaLink="false">0d9f73cba92a37d2</guid>
+      <pubDate>Fri, 04 Dec 2026 18:25:47 GMT</pubDate>
+      <description>News · Rappler · Published Dec 4, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Jelo Ritzhie Mantaring</dc:creator>
+    </item>
+    <item>
+      <title>‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike</title>
+      <link>https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia</link>
+      <guid isPermaLink="false">2b258c92e68304da</guid>
+      <pubDate>Fri, 04 Dec 2026 18:25:47 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 4, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Francisco Dominguez</dc:creator>
+    </item>
+    <item>
+      <title>US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions</title>
+      <link>https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november</link>
+      <guid isPermaLink="false">cc2a53070d20d9ef</guid>
+      <pubDate>Fri, 04 Dec 2026 18:25:47 GMT</pubDate>
+      <description>News · The Guardian (Business) · Published Dec 4, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Gaya Gupta</dc:creator>
+    </item>
+    <item>
+      <title>Online travel agency AirAsia Move to cut up to 30% of staff, sources say</title>
+      <link>https://www.channelnewsasia.com/business/airasia-move-job-cuts-6604921</link>
+      <guid isPermaLink="false">ce12514a8aa2ec5f</guid>
+      <pubDate>Fri, 04 Dec 2026 18:25:47 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 4, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>News</category>
+      <category>Organizational change</category>
+    </item>
     <item>
       <title>Ringgit ends lower against US dollar as cautious sentiment persists ahead of FOMC meeting</title>
       <link>https://www.malaymail.com/news/money/2026/12/04/ringgit-ends-lower-against-us-dollar-as-cautious-sentiment-persists-ahead-of-fomc-meeting/245977</link>
@@ -593,60 +643,6 @@
       <category>Future of work</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Mercedes Rumi, Katrina Litam, Sonam Wangdi, Janusz Janiec, Cynthia Bell, Sandra Lindmark</dc:creator>
-    </item>
-    <item>
-      <title>MENGELOLA EFISIENSI DAN AUTENTISITAS DALAM PEMASARAN KONTEN BERBASIS GENERATIVE AI PADA UMKM: INTEGRASI TECHNOLOGY–ORGANIZATION–ENVIRONMENT, RESOURCE-BASED VIEW, DAN SOCIO-TECHNICAL SYSTEMS THEORY</title>
-      <link>https://journal.unpas.ac.id/index.php/pendas/article/download/76110/44602</link>
-      <guid isPermaLink="false">eb1e7bafe011b874</guid>
-      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
-      <description>Peer-reviewed · Pendas Jurnal Ilmiah Pendidikan Dasar · Published Nov 25, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Ageng Jihan Faradilla, Karin Rimina Bangun, Nesah Sartika Harahap, Cindy Lastiur Silaen, Dea Divella Br Tarigan</dc:creator>
-    </item>
-    <item>
-      <title>Mindoro farmers may get cash aid, crop insurance amid El Niño</title>
-      <link>https://newsinfo.inquirer.net/2350046/mindoro-farmers-may-get-cash-aid-crop-insurance-amid-el-nino</link>
-      <guid isPermaLink="false">5ae51802557343f2</guid>
-      <pubDate>Tue, 01 Dec 2026 10:58:03 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 1, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cavendano</dc:creator>
-    </item>
-    <item>
-      <title>Donald Lim steps down as DITO CME president</title>
-      <link>https://www.gmanetwork.com/news/money/companies/1011291/donald-lim-steps-down-as-dito-cme-president/story/</link>
-      <guid isPermaLink="false">17a12029fd534cd0</guid>
-      <pubDate>Tue, 01 Dec 2026 10:58:03 GMT</pubDate>
-      <description>News · GMA News · Published Dec 1, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Leadership and change communication</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>THE INFLUENCE OF TRANSFORMATIONAL LEADERSHIP STYLE AND ORGANIZATION CULTURE ON EMPLOYEE PERFORMANCE AT ISLAMIC BOARDING SCHOOL „X“ PEKANBARU</title>
-      <link>https://journal.unpas.ac.id/index.php/pendas/article/download/74279/42997</link>
-      <guid isPermaLink="false">ec20aa663d15de4f</guid>
-      <pubDate>Tue, 01 Dec 2026 10:58:03 GMT</pubDate>
-      <description>Peer-reviewed · Pendas Jurnal Ilmiah Pendidikan Dasar · Published Nov 13, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Raspan Hamdi, Lailatul Izzah, Eva Yuliza, Willytiyo Kurniawan, Renny Rahmaliae, Abdullah Nur Wakhid</dc:creator>
-    </item>
-    <item>
-      <title>Bonifacio Day protesters demand higher pay, ban on dynasties</title>
-      <link>https://newsinfo.inquirer.net/2349758/bonifacio-day-protesters-demand-higher-pay-ban-on-dynasties</link>
-      <guid isPermaLink="false">532f746d33627020</guid>
-      <pubDate>Mon, 30 Nov 2026 22:56:23 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 1, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cbuban</dc:creator>
     </item>
   </channel>
 </rss>

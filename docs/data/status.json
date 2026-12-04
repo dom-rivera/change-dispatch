@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:40:50Z",
+ "generated": "2026-12-04T18:25:47Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -307,7 +307,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-04T08:54:00Z",
+   "newest_item": "2026-12-04T16:00:00Z",
    "stale": false
   },
   {
@@ -319,7 +319,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-04T10:40:00Z",
+   "newest_item": "2026-12-04T11:30:49Z",
    "stale": false
   },
   {
@@ -331,7 +331,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-12-04T17:09:24Z",
+   "newest_item": "2026-12-05T02:18:00Z",
    "stale": false
   },
   {
@@ -340,10 +340,10 @@
    "layer": "news",
    "ok": true,
    "found": 20,
-   "kept": 2,
+   "kept": 3,
    "error": null,
    "feed_used": "https://www.theguardian.com/business/rss",
-   "newest_item": "2026-12-03T21:54:11Z",
+   "newest_item": "2026-12-04T15:37:27Z",
    "stale": false
   },
   {
@@ -352,10 +352,10 @@
    "layer": "news",
    "ok": true,
    "found": 36,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-04T10:00:42Z",
+   "newest_item": "2026-12-04T17:12:59Z",
    "stale": false
   },
   {
@@ -364,13 +364,13 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 1,
+   "kept": 3,
    "error": null,
    "feed_used": [
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-04T10:00:42Z",
+   "newest_item": "2026-12-04T18:12:21Z",
    "stale": false
   },
   {
@@ -378,11 +378,11 @@
    "name": "BBC News (Business)",
    "layer": "news",
    "ok": true,
-   "found": 51,
+   "found": 52,
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-04T10:51:22Z",
+   "newest_item": "2026-12-04T18:04:45Z",
    "stale": false
   },
   {
@@ -394,7 +394,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://feeds.npr.org/1006/rss.xml",
-   "newest_item": "2026-12-04T10:00:00Z",
+   "newest_item": "2026-12-04T12:00:00Z",
    "stale": false
   },
   {
@@ -406,7 +406,7 @@
    "kept": 2,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-04T10:51:41Z",
+   "newest_item": "2026-12-04T17:35:10Z",
    "stale": false
   },
   {
@@ -438,14 +438,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 19,
-   "kept": 1,
+   "found": 20,
+   "kept": 2,
    "error": null,
    "feed_used": [
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-04T11:26:39Z",
+   "newest_item": "2026-12-04T17:30:14Z",
    "stale": false
   },
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-04T11:07:39Z",
+   "newest_item": "2026-12-04T18:03:08Z",
    "stale": false
   },
   {
@@ -472,7 +472,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-04T19:15:23Z",
+   "newest_item": "2026-12-05T02:05:50Z",
    "stale": false
   },
   {
@@ -480,11 +480,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 16,
+   "found": 55,
    "kept": 1,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-04T11:27:27Z",
+   "newest_item": "2026-12-04T16:21:34Z",
    "stale": false
   },
   {
@@ -496,7 +496,7 @@
    "kept": 5,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-04T10:54:00Z",
+   "newest_item": "2026-12-04T13:00:00Z",
    "stale": false
   }
  ]

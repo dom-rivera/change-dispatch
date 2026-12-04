@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T11:40:50Z",
- "count": 502,
+ "generated": "2026-12-04T18:25:47Z",
+ "count": 507,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,134 @@
  },
  "items": [
   {
+   "id": "190a7b57b8e54d45",
+   "title": "AI and the power to transform society",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-04T17:30:44Z",
+   "first_seen": "2026-12-04T18:25:47Z",
+   "window_days": 7,
+   "topics": [
+    "change-management"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "lewin",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Guardian"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "0d9f73cba92a37d2",
+   "title": "Automatic class suspensions, and other things to know about new rules",
+   "url": "https://www.rappler.com/philippines/class-suspension-guidelines-deped-ched-tesda-december-2026/",
+   "source": "Rappler",
+   "source_id": "rappler",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-04T15:05:38Z",
+   "first_seen": "2026-12-04T18:25:47Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "tesda",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Jelo Ritzhie Mantaring"
+    ],
+    "container": "Rappler"
+   }
+  },
+  {
+   "id": "2b258c92e68304da",
+   "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+   "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-04T14:00:56Z",
+   "first_seen": "2026-12-04T18:25:47Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Francisco Dominguez"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "cc2a53070d20d9ef",
+   "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+   "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+   "source": "The Guardian (Business)",
+   "source_id": "guardian-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-04T13:41:07Z",
+   "first_seen": "2026-12-04T18:25:47Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Gaya Gupta"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
    "id": "08d48dfa7d8d2a5c",
    "title": "Ringgit ends lower against US dollar as cautious sentiment persists ahead of FOMC meeting",
    "url": "https://www.malaymail.com/news/money/2026/12/04/ringgit-ends-lower-against-us-dollar-as-cautious-sentiment-persists-ahead-of-fomc-meeting/245977",
@@ -95,6 +223,36 @@
    "cite": {
     "kind": "news",
     "container": "Malay Mail",
+    "authors": []
+   }
+  },
+  {
+   "id": "ce12514a8aa2ec5f",
+   "title": "Online travel agency AirAsia Move to cut up to 30% of staff, sources say",
+   "url": "https://www.channelnewsasia.com/business/airasia-move-job-cuts-6604921",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-04T10:51:00Z",
+   "first_seen": "2026-12-04T18:25:47Z",
+   "window_days": 7,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "job cuts",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
     "authors": []
    }
   },
