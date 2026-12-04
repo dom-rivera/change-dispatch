@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:04:53Z",
+ "generated": "2026-12-04T11:40:50Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -295,7 +295,7 @@
     "https://theconversation.com/topics/automation-4443/articles.atom",
     "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"
    ],
-   "newest_item": "2026-12-03T23:24:34Z",
+   "newest_item": "2026-12-04T10:55:46Z",
    "stale": false
   },
   {
@@ -445,7 +445,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-04T11:05:45Z",
+   "newest_item": "2026-12-04T11:26:39Z",
    "stale": false
   },
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-04T10:57:28Z",
+   "newest_item": "2026-12-04T11:07:39Z",
    "stale": false
   },
   {
@@ -472,7 +472,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-04T19:03:16Z",
+   "newest_item": "2026-12-04T19:15:23Z",
    "stale": false
   },
   {
@@ -480,11 +480,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 15,
+   "found": 16,
    "kept": 1,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-04T10:37:45Z",
+   "newest_item": "2026-12-04T11:27:27Z",
    "stale": false
   },
   {
