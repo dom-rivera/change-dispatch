@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T03:40:01Z",
+ "generated": "2026-12-05T04:44:14Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -445,7 +445,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-05T03:30:00Z",
+   "newest_item": "2026-12-05T04:30:00Z",
    "stale": false
   },
   {
@@ -472,7 +472,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-05T11:25:19Z",
+   "newest_item": "2026-12-05T12:47:10Z",
    "stale": false
   },
   {
@@ -493,7 +493,7 @@
    "kept": 6,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-05T03:02:00Z",
+   "newest_item": "2026-12-05T04:27:00Z",
    "stale": false
   }
  ]
