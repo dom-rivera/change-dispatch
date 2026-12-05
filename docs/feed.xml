@@ -6,13 +6,88 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:42:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:26:35 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Zamboanga Peninsula wage hike under review – DOLE</title>
+      <link>https://newsinfo.inquirer.net/2352710/zamboanga-peninsula-wage-hike-under-review-dole</link>
+      <guid isPermaLink="false">2b08eeaeef3e9b5b</guid>
+      <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 5, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>ggaviola</dc:creator>
+    </item>
+    <item>
+      <title>AI-Driven HRM Digitization, Compassionate Leadership, and Change Fatigue: The Mediating Role of Digital Well-Being</title>
+      <link>https://doi.org/10.3390/admsci16120609</link>
+      <guid isPermaLink="false">9ec981e8991369b2</guid>
+      <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
+      <description>Peer-reviewed · Administrative Sciences · Published Dec 4, 2026 · Free to read. Topics: Change management, Employee well-being, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Change management</category>
+      <category>Employee well-being</category>
+      <category>AI at work</category>
+      <dc:creator>Mohammad Bataineh</dc:creator>
+    </item>
+    <item>
+      <title>AI as a New Voice in the Multidisciplinary Team: An Interpretative Phenomenological Study of Interprofessional Collaboration in Mental Health Practice</title>
+      <link>https://doi.org/10.3390/nursrep16120449</link>
+      <guid isPermaLink="false">39a3c476bb592b9a</guid>
+      <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
+      <description>Peer-reviewed · Nursing Reports · Published Dec 4, 2026 · Free to read. Topics: Employee well-being, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Employee well-being</category>
+      <category>AI at work</category>
+      <dc:creator>Hani Mohammed Alghamdi, Seham Mansour Alyousef, Sami Abdulrahman Alhamidi</dc:creator>
+    </item>
+    <item>
+      <title>Remote work practices and employee engagement in Jordanian telecommunications organizations: the moderating role of isolation level</title>
+      <link>https://doi.org/10.1080/23311975.2026.2762435</link>
+      <guid isPermaLink="false">7cb5791548bf98db</guid>
+      <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
+      <description>Peer-reviewed · Cogent Business &amp; Management · Published Dec 4, 2026 · Free to read. Topics: Employee well-being, Future of work.</description>
+      <category>Peer-reviewed</category>
+      <category>Employee well-being</category>
+      <category>Future of work</category>
+      <dc:creator>Ruba Kutieshat</dc:creator>
+    </item>
+    <item>
+      <title>Generative AI and journalistic practices in China: individual choices, organisational attitudes, and the media environment</title>
+      <link>https://doi.org/10.1057/s41599-026-09746-9</link>
+      <guid isPermaLink="false">929aef30611690d3</guid>
+      <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
+      <description>Peer-reviewed · Humanities and Social Sciences Communications · Published Dec 4, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <dc:creator>Eugene Ch’ng, Yibing You</dc:creator>
+    </item>
+    <item>
+      <title>Examining the implementation and adaption of a large-scale, multi-site sustainable change initiative in diverse healthcare contexts: protocol for a mixed-methods study of European kidney centres participating as pilot sites in the KitNewCare project</title>
+      <link>https://bmjopen.bmj.com/content/bmjopen/16/12/e125606.full.pdf</link>
+      <guid isPermaLink="false">31f5454441d3567d</guid>
+      <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
+      <description>Peer-reviewed · BMJ Open · Published Dec 1, 2026 · Free to read. Topics: Change management.</description>
+      <category>Peer-reviewed</category>
+      <category>Change management</category>
+      <dc:creator>Harriet Attwell, Marlene Ockander, Boel Andersson Gäre, Frances Mortimer</dc:creator>
+    </item>
+    <item>
+      <title>Digital Transformation of the Academic Environment Through Artificial Intelligence Technologies: An Empirical Study Among Students and Faculty</title>
+      <link>https://doi.org/10.3390/higheredu5040144</link>
+      <guid isPermaLink="false">f8abaf5b0fc7d51f</guid>
+      <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
+      <description>Peer-reviewed · Trends in Higher Education · Published Nov 21, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>Peer-reviewed</category>
+      <category>Organizational change</category>
+      <dc:creator>Melina Neykova, Galin Milchev, Viktor Savov</dc:creator>
+    </item>
     <item>
       <title>US stocks slide as AI sell-off deepens on OpenAI revenue concerns</title>
       <link>https://www.malaymail.com/news/money/2026/12/05/us-stocks-slide-as-ai-sell-off-deepens-on-openai-revenue-concerns/246021</link>
@@ -156,7 +231,7 @@
     </item>
     <item>
       <title>Generative AI Acceptance for Learning-Material Design Across Three Disciplinary–Institutional Contexts: Symmetric, Configurational and Predictive Evidence</title>
-      <link>https://doi.org/10.3390/educsci16122080</link>
+      <link>https://www.mdpi.com/2227-7102/16/12/2080/pdf</link>
       <guid isPermaLink="false">bc0ae4e1bcb57ca3</guid>
       <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
       <description>Peer-reviewed · Education Sciences · Published Dec 3, 2026 · Free to read. Topics: Openness to change, Philippines &amp; Southeast Asia.</description>
@@ -179,7 +254,7 @@
     </item>
     <item>
       <title>Women’s Leadership Development Programs: A Multicriteria Framework for Programme Design and Evaluation</title>
-      <link>https://doi.org/10.3390/admsci16120600</link>
+      <link>https://www.mdpi.com/2076-3387/16/12/600/pdf</link>
       <guid isPermaLink="false">ad02df6b5dd662e2</guid>
       <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
       <description>Peer-reviewed · Administrative Sciences · Published Dec 3, 2026 · Free to read. Topics: Leadership and change communication.</description>
@@ -189,7 +264,7 @@
     </item>
     <item>
       <title>Internal Organizational Communication in the Digital Transformation of Academic Libraries: Evidence from Kazakhstan</title>
-      <link>https://doi.org/10.3390/publications14040087</link>
+      <link>https://www.mdpi.com/2304-6775/14/4/87/pdf</link>
       <guid isPermaLink="false">12011e1ed694a85a</guid>
       <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
       <description>Peer-reviewed · Publications · Published Dec 2, 2026 · Free to read. Topics: Organizational change.</description>
@@ -565,81 +640,6 @@
       <category>Leadership and change communication</category>
       <category>AI at work</category>
       <dc:creator>Kathryn Moody</dc:creator>
-    </item>
-    <item>
-      <title>DOLE orders fireworks businesses to ensure compliance with safety standards</title>
-      <link>https://www.gmanetwork.com/news/money/economy/1011371/dole-orders-fireworks-businesses-to-ensure-compliance-with-safety-standards/story/</link>
-      <guid isPermaLink="false">0f1336cfe7847fe4</guid>
-      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
-      <description>News · GMA News · Published Dec 1, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>IT-BPM sector on track to reach $42.3 billion in revenues this year</title>
-      <link>https://bworldonline.com/top-stories/2026/12/01/797966/it-bpm-sector-on-track-to-reach-42-3-billion-in-revenues-this-year/</link>
-      <guid isPermaLink="false">e4af5139182c208d</guid>
-      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 1, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Future of work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Employers ordered to submit minimum wage report</title>
-      <link>https://bworldonline.com/the-nation/2026/12/01/797999/employers-ordered-to-submit-minimum-wage-report/</link>
-      <guid isPermaLink="false">228e7f154fa477bb</guid>
-      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 1, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Filipinos urged to join Dec. 9 nationwide anti-corruption rally</title>
-      <link>https://newsinfo.inquirer.net/2350335/filipinos-urged-to-join-dec-9-nationwide-anti-corruption-rally</link>
-      <guid isPermaLink="false">5dcd64f793c0a6ea</guid>
-      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 1, 2026 · Free to read. Topics: Psychological safety and culture, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Psychological safety and culture</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>ggaviola</dc:creator>
-    </item>
-    <item>
-      <title>Dole orders monitoring of fireworks businesses</title>
-      <link>https://www.sunstar.com.ph/cebu/dole-orders-monitoring-of-fireworks-businesses</link>
-      <guid isPermaLink="false">867a3d18a6ff5b72</guid>
-      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
-      <description>News · SunStar · Published Dec 1, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Denise Mae P. Codis</dc:creator>
-    </item>
-    <item>
-      <title>Going into ube farming: The OFWs</title>
-      <link>https://bworldonline.com/opinion/2026/12/01/797934/going-into-ube-farming-the-ofws/</link>
-      <guid isPermaLink="false">8ef03680dd1e8fef</guid>
-      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 1, 2026 · Free to read · Opinion. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>AI is coming for Santa's job. How much is a human ho-ho-ho really worth?</title>
-      <link>https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth</link>
-      <guid isPermaLink="false">5037e1622cc7c331</guid>
-      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
-      <description>News · NPR (Business) · Published Dec 1, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Greg Rosalsky</dc:creator>
     </item>
   </channel>
 </rss>

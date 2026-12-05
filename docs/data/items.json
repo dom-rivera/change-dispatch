@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T10:42:50Z",
- "count": 511,
+ "generated": "2026-12-05T18:26:35Z",
+ "count": 518,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,38 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "2b08eeaeef3e9b5b",
+   "title": "Zamboanga Peninsula wage hike under review – DOLE",
+   "url": "https://newsinfo.inquirer.net/2352710/zamboanga-peninsula-wage-hike-under-review-dole",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-05T22:58:23Z",
+   "first_seen": "2026-12-05T18:26:35Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "ggaviola"
+    ],
+    "container": "Inquirer News"
+   }
+  },
   {
    "id": "8910597ea43f4577",
    "title": "US stocks slide as AI sell-off deepens on OpenAI revenue concerns",
@@ -543,6 +575,174 @@
    }
   },
   {
+   "id": "9ec981e8991369b2",
+   "title": "AI-Driven HRM Digitization, Compassionate Leadership, and Change Fatigue: The Mediating Role of Digital Well-Being",
+   "url": "https://doi.org/10.3390/admsci16120609",
+   "source": "Administrative Sciences",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-05T18:26:35Z",
+   "window_days": 60,
+   "topics": [
+    "change-management",
+    "well-being",
+    "ai-at-work"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "change fatigue",
+     "kind": "strong",
+     "in_title": true
+    },
+    "well-being": {
+     "phrase": "well-being",
+     "kind": "weak",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Mohammad Bataineh"
+    ],
+    "container": "Administrative Sciences",
+    "volume": "16",
+    "issue": "12",
+    "first_page": "609",
+    "doi": "https://doi.org/10.3390/admsci16120609"
+   }
+  },
+  {
+   "id": "39a3c476bb592b9a",
+   "title": "AI as a New Voice in the Multidisciplinary Team: An Interpretative Phenomenological Study of Interprofessional Collaboration in Mental Health Practice",
+   "url": "https://doi.org/10.3390/nursrep16120449",
+   "source": "Nursing Reports",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-05T18:26:35Z",
+   "window_days": 60,
+   "topics": [
+    "well-being",
+    "ai-at-work"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "mental health",
+     "kind": "weak",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Hani Mohammed Alghamdi",
+     "Seham Mansour Alyousef",
+     "Sami Abdulrahman Alhamidi"
+    ],
+    "container": "Nursing Reports",
+    "volume": "16",
+    "issue": "12",
+    "first_page": "449",
+    "doi": "https://doi.org/10.3390/nursrep16120449"
+   }
+  },
+  {
+   "id": "7cb5791548bf98db",
+   "title": "Remote work practices and employee engagement in Jordanian telecommunications organizations: the moderating role of isolation level",
+   "url": "https://doi.org/10.1080/23311975.2026.2762435",
+   "source": "Cogent Business & Management",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-05T18:26:35Z",
+   "window_days": 60,
+   "topics": [
+    "well-being",
+    "future-of-work"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "employee engagement",
+     "kind": "strong",
+     "in_title": true
+    },
+    "future-of-work": {
+     "phrase": "remote work",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ruba Kutieshat"
+    ],
+    "container": "Cogent Business & Management",
+    "volume": "13",
+    "issue": "1",
+    "first_page": "2762435",
+    "doi": "https://doi.org/10.1080/23311975.2026.2762435"
+   }
+  },
+  {
+   "id": "929aef30611690d3",
+   "title": "Generative AI and journalistic practices in China: individual choices, organisational attitudes, and the media environment",
+   "url": "https://doi.org/10.1057/s41599-026-09746-9",
+   "source": "Humanities and Social Sciences Communications",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-05T18:26:35Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "generative ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Eugene Ch’ng",
+     "Yibing You"
+    ],
+    "container": "Humanities and Social Sciences Communications",
+    "doi": "https://doi.org/10.1057/s41599-026-09746-9"
+   }
+  },
+  {
    "id": "b161e58b79c8437a",
    "title": "DOLE issues pay guidelines for 5 special days in December",
    "url": "https://newsinfo.inquirer.net/2351361/fwd-dole-issues-pay-rules-for-december-holidays-special-non-working-days",
@@ -880,7 +1080,7 @@
   {
    "id": "bc0ae4e1bcb57ca3",
    "title": "Generative AI Acceptance for Learning-Material Design Across Three Disciplinary–Institutional Contexts: Symmetric, Configurational and Predictive Evidence",
-   "url": "https://doi.org/10.3390/educsci16122080",
+   "url": "https://www.mdpi.com/2227-7102/16/12/2080/pdf",
    "source": "Education Sciences",
    "source_id": "core-search",
    "layer": "research",
@@ -913,7 +1113,6 @@
     "volume": "16",
     "issue": "12",
     "first_page": "2080",
-    "last_page": "2080",
     "doi": "https://doi.org/10.3390/educsci16122080"
    }
   },
@@ -969,7 +1168,7 @@
   {
    "id": "ad02df6b5dd662e2",
    "title": "Women’s Leadership Development Programs: A Multicriteria Framework for Programme Design and Evaluation",
-   "url": "https://doi.org/10.3390/admsci16120600",
+   "url": "https://www.mdpi.com/2076-3387/16/12/600/pdf",
    "source": "Administrative Sciences",
    "source_id": "core-search",
    "layer": "research",
@@ -1000,7 +1199,6 @@
     "volume": "16",
     "issue": "12",
     "first_page": "600",
-    "last_page": "600",
     "doi": "https://doi.org/10.3390/admsci16120600"
    }
   },
@@ -1344,7 +1542,7 @@
   {
    "id": "12011e1ed694a85a",
    "title": "Internal Organizational Communication in the Digital Transformation of Academic Libraries: Evidence from Kazakhstan",
-   "url": "https://doi.org/10.3390/publications14040087",
+   "url": "https://www.mdpi.com/2304-6775/14/4/87/pdf",
    "source": "Publications",
    "source_id": "core-search",
    "layer": "research",
@@ -1379,7 +1577,6 @@
     "volume": "14",
     "issue": "4",
     "first_page": "87",
-    "last_page": "87",
     "doi": "https://doi.org/10.3390/publications14040087"
    }
   },
@@ -1417,7 +1614,6 @@
     "volume": "17",
     "issue": "12",
     "first_page": "1242",
-    "last_page": "1242",
     "doi": "https://doi.org/10.3390/info17121242"
    }
   },
@@ -1919,6 +2115,46 @@
      "cbuban"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "31f5454441d3567d",
+   "title": "Examining the implementation and adaption of a large-scale, multi-site sustainable change initiative in diverse healthcare contexts: protocol for a mixed-methods study of European kidney centres participating as pilot sites in the KitNewCare project",
+   "url": "https://bmjopen.bmj.com/content/bmjopen/16/12/e125606.full.pdf",
+   "source": "BMJ Open",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-05T18:26:35Z",
+   "window_days": 60,
+   "topics": [
+    "change-management"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "change initiative",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Harriet Attwell",
+     "Marlene Ockander",
+     "Boel Andersson Gäre",
+     "Frances Mortimer"
+    ],
+    "container": "BMJ Open",
+    "volume": "16",
+    "issue": "12",
+    "first_page": "e125606",
+    "last_page": "e125606",
+    "doi": "https://doi.org/10.1136/bmjopen-2026-125606"
    }
   },
   {
@@ -4489,7 +4725,6 @@
     "volume": "16",
     "issue": "12",
     "first_page": "2260",
-    "last_page": "2260",
     "doi": "https://doi.org/10.3390/bs16122260"
    }
   },
@@ -6379,6 +6614,44 @@
    }
   },
   {
+   "id": "f8abaf5b0fc7d51f",
+   "title": "Digital Transformation of the Academic Environment Through Artificial Intelligence Technologies: An Empirical Study Among Students and Faculty",
+   "url": "https://doi.org/10.3390/higheredu5040144",
+   "source": "Trends in Higher Education",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-21T00:00:00Z",
+   "first_seen": "2026-12-05T18:26:35Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Melina Neykova",
+     "Galin Milchev",
+     "Viktor Savov"
+    ],
+    "container": "Trends in Higher Education",
+    "volume": "5",
+    "issue": "4",
+    "first_page": "144",
+    "doi": "https://doi.org/10.3390/higheredu5040144"
+   }
+  },
+  {
    "id": "8f41770791ff0ff4",
    "title": "Executives get more AI training than other workers, hurting adoption, report finds",
    "url": "https://www.hrdive.com/news/executives-get-more-ai-training-than-other-workers-hurting-adoption/875395/",
@@ -6829,7 +7102,6 @@
     "volume": "10",
     "issue": "11",
     "first_page": "278",
-    "last_page": "278",
     "doi": "https://doi.org/10.3390/logistics10110278"
    }
   },
@@ -9543,7 +9815,6 @@
     "volume": "16",
     "issue": "11",
     "first_page": "571",
-    "last_page": "571",
     "doi": "https://doi.org/10.3390/admsci16110571"
    }
   },
@@ -10469,7 +10740,6 @@
     "container": "F1000Research",
     "volume": "15",
     "first_page": "1890",
-    "last_page": "1890",
     "doi": "https://doi.org/10.12688/f1000research.193860.1"
    }
   },
@@ -13045,7 +13315,6 @@
     "volume": "16",
     "issue": "11",
     "first_page": "1839",
-    "last_page": "1839",
     "doi": "https://doi.org/10.3390/educsci16111839"
    }
   },
@@ -14174,7 +14443,6 @@
     "volume": "16",
     "issue": "11",
     "first_page": "383",
-    "last_page": "383",
     "doi": "https://doi.org/10.3390/nursrep16110383"
    }
   },
@@ -14211,7 +14479,6 @@
     "volume": "15",
     "issue": "11",
     "first_page": "745",
-    "last_page": "745",
     "doi": "https://doi.org/10.3390/socsci15110745"
    }
   },
@@ -14442,7 +14709,6 @@
     "volume": "14",
     "issue": "8",
     "first_page": "157",
-    "last_page": "157",
     "doi": "https://doi.org/10.3390/pharmacy14080157"
    }
   },
@@ -15757,7 +16023,6 @@
     "volume": "16",
     "issue": "10",
     "first_page": "355",
-    "last_page": "355",
     "doi": "https://doi.org/10.3390/soc16100355"
    }
   },
@@ -15795,7 +16060,6 @@
     "volume": "16",
     "issue": "10",
     "first_page": "514",
-    "last_page": "514",
     "doi": "https://doi.org/10.3390/admsci16100514"
    }
   },
