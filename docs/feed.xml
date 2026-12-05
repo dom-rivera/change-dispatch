@@ -6,13 +6,53 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:25:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:40:01 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>US stocks slide as AI sell-off deepens on OpenAI revenue concerns</title>
+      <link>https://www.malaymail.com/news/money/2026/12/05/us-stocks-slide-as-ai-sell-off-deepens-on-openai-revenue-concerns/246021</link>
+      <guid isPermaLink="false">8910597ea43f4577</guid>
+      <pubDate>Sat, 05 Dec 2026 03:40:01 GMT</pubDate>
+      <description>News · Malay Mail (Money) · Published Dec 5, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Week in review: ‘Welcome to the new zero’ labor market</title>
+      <link>https://www.hrdive.com/news/welcome-to-the-new-zero-labor-market/876455/</link>
+      <guid isPermaLink="false">38a218bbee3882fd</guid>
+      <pubDate>Sat, 05 Dec 2026 03:40:01 GMT</pubDate>
+      <description>News · HR Dive · Published Dec 4, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Kathryn Moody</dc:creator>
+    </item>
+    <item>
+      <title>Employees are staying at their jobs longer as hiring and quitting slow</title>
+      <link>https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/</link>
+      <guid isPermaLink="false">2070257e04a6b65f</guid>
+      <pubDate>Sat, 05 Dec 2026 03:40:01 GMT</pubDate>
+      <description>News · HR Dive · Published Dec 4, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Lara Ewen</dc:creator>
+    </item>
+    <item>
+      <title>Resilience Carries the Stronger Indirect Association: Perceived Digitalisation and Work-Related Mental Well-Being among Private-Sector Bank Employees in India</title>
+      <link>https://journal.seisense.com/jom/article/download/1880/263</link>
+      <guid isPermaLink="false">d2e7da345709b3ef</guid>
+      <pubDate>Sat, 05 Dec 2026 03:40:01 GMT</pubDate>
+      <description>Peer-reviewed · SEISENSE Journal of Management · Published Nov 25, 2026 · Free to read. Topics: Employee well-being.</description>
+      <category>Peer-reviewed</category>
+      <category>Employee well-being</category>
+      <dc:creator>Shivani Gulati, Sultan Singh</dc:creator>
+    </item>
     <item>
       <title>AI and the power to transform society</title>
       <link>https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society</link>
@@ -600,49 +640,6 @@
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Greg Rosalsky</dc:creator>
-    </item>
-    <item>
-      <title>Assessing organizational readiness for AI-enabled recruitment in the banking sector: a TOE-based integrated MCDM framework</title>
-      <link>https://link.springer.com/content/pdf/10.1186/s43093-026-01046-7.pdf</link>
-      <guid isPermaLink="false">308717518b761471</guid>
-      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
-      <description>Peer-reviewed · Future Business Journal · Published Nov 30, 2026 · Free to read. Topics: Change readiness, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Change readiness</category>
-      <category>AI at work</category>
-      <dc:creator>Kiarash Naseri, Saeid Aibaghi Esfahani, Reza Sheikh</dc:creator>
-    </item>
-    <item>
-      <title>Organisational readiness, facilitators and barriers to the uptake of intravenous iron for the treatment of maternal anaemia in Nigeria: A mixed-methods pre-implementation assessment</title>
-      <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0355760&amp;type=printable</link>
-      <guid isPermaLink="false">03c569385088f0e2</guid>
-      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
-      <description>Peer-reviewed · PLoS ONE · Published Nov 30, 2026 · Free to read. Topics: Change readiness.</description>
-      <category>Peer-reviewed</category>
-      <category>Change readiness</category>
-      <dc:creator>Mobolanle Rasheedat Balogun, Chisom Obi‐Jeff, Yusuf Adetomiwa Adelabu, Bosede Bukola Afolabi, Charles Ameh</dc:creator>
-    </item>
-    <item>
-      <title>Workforce Training Needs for the Use of AI in Public Health in the United States: Cross-Sectional Job Analysis</title>
-      <link>https://doi.org/10.2196/95568</link>
-      <guid isPermaLink="false">799993ada00f281c</guid>
-      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
-      <description>Peer-reviewed · JMIR Formative Research · Published Nov 30, 2026 · Free to read. Topics: Future of work, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Future of work</category>
-      <category>AI at work</category>
-      <dc:creator>Ashish Joshi, Nidhi Mittal, Niharika Jha, Shongkour Roy, Zebunnesa Zeba, Michael Arthur Ofori</dc:creator>
-    </item>
-    <item>
-      <title>Health emergency workforce training needs in the WHO European Region: analysis of self-assessment annual report narrative comments, 2023–2024</title>
-      <link>https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1963486/pdf</link>
-      <guid isPermaLink="false">0fa989858997f42f</guid>
-      <pubDate>Tue, 01 Dec 2026 12:13:46 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Public Health · Published Nov 30, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Future of work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Mercedes Rumi, Katrina Litam, Sonam Wangdi, Janusz Janiec, Cynthia Bell, Sandra Lindmark</dc:creator>
     </item>
   </channel>
 </rss>
