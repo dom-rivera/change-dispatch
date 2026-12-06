@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T10:23:29Z",
- "count": 523,
+ "generated": "2026-12-06T18:18:28Z",
+ "count": 526,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,38 @@
  },
  "items": [
   {
+   "id": "76b23a561521e296",
+   "title": "Beyond tools: Strategic leaders must lead the full adoption of AI",
+   "url": "https://business.inquirer.net/625080/beyond-tools-strategic-leaders-must-lead-the-full-adoption-of-ai",
+   "source": "Inquirer Business",
+   "source_id": "inquirer-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T02:02:00Z",
+   "first_seen": "2026-12-06T18:18:28Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "adoption of ai",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "NewsPublish"
+    ],
+    "container": "Inquirer Business"
+   }
+  },
+  {
    "id": "ba07b1ed18e368fe",
    "title": "Filipino values that inspire better ways of building and living",
    "url": "https://business.inquirer.net/624514/filipino-values-that-inspire-better-ways-of-building-and-living",
@@ -98,6 +130,44 @@
      "NewsPublish"
     ],
     "container": "Inquirer Business"
+   }
+  },
+  {
+   "id": "06983c430b96f41f",
+   "title": "AI readiness held back by gaps in PHL employer guidance, access to training",
+   "url": "https://bworldonline.com/economy/2026/12/06/798920/ai-readiness-held-back-by-gaps-in-phl-employer-guidance-access-to-training/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-06T12:27:23Z",
+   "first_seen": "2026-12-06T18:18:28Z",
+   "window_days": 7,
+   "topics": [
+    "change-readiness",
+    "ai-at-work"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "ai readiness",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
    }
   },
   {
@@ -294,6 +364,42 @@
    }
   },
   {
+   "id": "b2781be626251cb4",
+   "title": "Artificial intelligence and workforce transformation in environmental management and sustainability sector in Africa",
+   "url": "https://doi.org/10.1007/s44163-026-02934-1",
+   "source": "Discover Artificial Intelligence",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-05T00:00:00Z",
+   "first_seen": "2026-12-06T18:18:28Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Richard Kwame Adom"
+    ],
+    "container": "Discover Artificial Intelligence",
+    "volume": "6",
+    "issue": "1",
+    "first_page": "2051",
+    "doi": "https://doi.org/10.1007/s44163-026-02934-1"
+   }
+  },
+  {
    "id": "38a218bbee3882fd",
    "title": "Week in review: ‘Welcome to the new zero’ labor market",
    "url": "https://www.hrdive.com/news/welcome-to-the-new-zero-labor-market/876455/",
@@ -425,8 +531,8 @@
    "id": "2b258c92e68304da",
    "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
    "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
-   "source": "The Guardian (Technology)",
-   "source_id": "guardian-technology",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
    "layer": "news",
    "type": "News",
    "published": "2026-12-04T14:00:56Z",
@@ -740,7 +846,7 @@
   {
    "id": "9ec981e8991369b2",
    "title": "AI-Driven HRM Digitization, Compassionate Leadership, and Change Fatigue: The Mediating Role of Digital Well-Being",
-   "url": "https://doi.org/10.3390/admsci16120609",
+   "url": "https://www.mdpi.com/2076-3387/16/12/609/pdf",
    "source": "Administrative Sciences",
    "source_id": "core-search",
    "layer": "research",
@@ -788,7 +894,7 @@
   {
    "id": "39a3c476bb592b9a",
    "title": "AI as a New Voice in the Multidisciplinary Team: An Interpretative Phenomenological Study of Interprofessional Collaboration in Mental Health Practice",
-   "url": "https://doi.org/10.3390/nursrep16120449",
+   "url": "https://www.mdpi.com/2039-4403/16/12/449/pdf",
    "source": "Nursing Reports",
    "source_id": "core-search",
    "layer": "research",
@@ -832,7 +938,7 @@
   {
    "id": "7cb5791548bf98db",
    "title": "Remote work practices and employee engagement in Jordanian telecommunications organizations: the moderating role of isolation level",
-   "url": "https://doi.org/10.1080/23311975.2026.2762435",
+   "url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2762435?needAccess=true",
    "source": "Cogent Business & Management",
    "source_id": "core-search",
    "layer": "research",
@@ -874,7 +980,7 @@
   {
    "id": "929aef30611690d3",
    "title": "Generative AI and journalistic practices in China: individual choices, organisational attitudes, and the media environment",
-   "url": "https://doi.org/10.1057/s41599-026-09746-9",
+   "url": "https://www.nature.com/articles/s41599-026-09746-9_reference.pdf",
    "source": "Humanities and Social Sciences Communications",
    "source_id": "core-search",
    "layer": "research",
@@ -1730,7 +1836,7 @@
     "kind": "journal",
     "authors": [
      "Kalima Tuyenbayeva",
-     "D. Karzhaubayeva",
+     "Darukhan Karzhaubayeva",
      "Danakul Seitimbetova",
      "Аманжол Калыш",
      "Отарбаева Гульжан Кобеевна",

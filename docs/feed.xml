@@ -6,13 +6,46 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:23:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:18:28 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Beyond tools: Strategic leaders must lead the full adoption of AI</title>
+      <link>https://business.inquirer.net/625080/beyond-tools-strategic-leaders-must-lead-the-full-adoption-of-ai</link>
+      <guid isPermaLink="false">76b23a561521e296</guid>
+      <pubDate>Sun, 06 Dec 2026 18:18:28 GMT</pubDate>
+      <description>News · Inquirer Business · Published Dec 7, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>NewsPublish</dc:creator>
+    </item>
+    <item>
+      <title>AI readiness held back by gaps in PHL employer guidance, access to training</title>
+      <link>https://bworldonline.com/economy/2026/12/06/798920/ai-readiness-held-back-by-gaps-in-phl-employer-guidance-access-to-training/</link>
+      <guid isPermaLink="false">06983c430b96f41f</guid>
+      <pubDate>Sun, 06 Dec 2026 18:18:28 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 6, 2026 · Free to read. Topics: Change readiness, AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Change readiness</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>Artificial intelligence and workforce transformation in environmental management and sustainability sector in Africa</title>
+      <link>https://doi.org/10.1007/s44163-026-02934-1</link>
+      <guid isPermaLink="false">b2781be626251cb4</guid>
+      <pubDate>Sun, 06 Dec 2026 18:18:28 GMT</pubDate>
+      <description>Peer-reviewed · Discover Artificial Intelligence · Published Dec 5, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <dc:creator>Richard Kwame Adom</dc:creator>
+    </item>
     <item>
       <title>Filipino values that inspire better ways of building and living</title>
       <link>https://business.inquirer.net/624514/filipino-values-that-inspire-better-ways-of-building-and-living</link>
@@ -79,7 +112,7 @@
     </item>
     <item>
       <title>AI-Driven HRM Digitization, Compassionate Leadership, and Change Fatigue: The Mediating Role of Digital Well-Being</title>
-      <link>https://doi.org/10.3390/admsci16120609</link>
+      <link>https://www.mdpi.com/2076-3387/16/12/609/pdf</link>
       <guid isPermaLink="false">9ec981e8991369b2</guid>
       <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
       <description>Peer-reviewed · Administrative Sciences · Published Dec 4, 2026 · Free to read. Topics: Change management, Employee well-being, AI at work.</description>
@@ -91,7 +124,7 @@
     </item>
     <item>
       <title>AI as a New Voice in the Multidisciplinary Team: An Interpretative Phenomenological Study of Interprofessional Collaboration in Mental Health Practice</title>
-      <link>https://doi.org/10.3390/nursrep16120449</link>
+      <link>https://www.mdpi.com/2039-4403/16/12/449/pdf</link>
       <guid isPermaLink="false">39a3c476bb592b9a</guid>
       <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
       <description>Peer-reviewed · Nursing Reports · Published Dec 4, 2026 · Free to read. Topics: Employee well-being, AI at work.</description>
@@ -102,7 +135,7 @@
     </item>
     <item>
       <title>Remote work practices and employee engagement in Jordanian telecommunications organizations: the moderating role of isolation level</title>
-      <link>https://doi.org/10.1080/23311975.2026.2762435</link>
+      <link>https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2762435?needAccess=true</link>
       <guid isPermaLink="false">7cb5791548bf98db</guid>
       <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
       <description>Peer-reviewed · Cogent Business &amp; Management · Published Dec 4, 2026 · Free to read. Topics: Employee well-being, Future of work.</description>
@@ -113,7 +146,7 @@
     </item>
     <item>
       <title>Generative AI and journalistic practices in China: individual choices, organisational attitudes, and the media environment</title>
-      <link>https://doi.org/10.1057/s41599-026-09746-9</link>
+      <link>https://www.nature.com/articles/s41599-026-09746-9_reference.pdf</link>
       <guid isPermaLink="false">929aef30611690d3</guid>
       <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
       <description>Peer-reviewed · Humanities and Social Sciences Communications · Published Dec 4, 2026 · Free to read. Topics: AI at work.</description>
@@ -207,7 +240,7 @@
       <link>https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia</link>
       <guid isPermaLink="false">2b258c92e68304da</guid>
       <pubDate>Fri, 04 Dec 2026 18:25:47 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 4, 2026 · Free to read. Topics: AI at work.</description>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 4, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Francisco Dominguez</dc:creator>
@@ -323,7 +356,7 @@
       <description>Peer-reviewed · Publications · Published Dec 2, 2026 · Free to read. Topics: Organizational change.</description>
       <category>Peer-reviewed</category>
       <category>Organizational change</category>
-      <dc:creator>Kalima Tuyenbayeva, D. Karzhaubayeva, Danakul Seitimbetova, Аманжол Калыш, Отарбаева Гульжан Кобеевна, S. Mussayeva</dc:creator>
+      <dc:creator>Kalima Tuyenbayeva, Darukhan Karzhaubayeva, Danakul Seitimbetova, Аманжол Калыш, Отарбаева Гульжан Кобеевна, S. Mussayeva</dc:creator>
     </item>
     <item>
       <title>Bursa Malaysia snaps three-day losing streak, FBM KLCI edges up</title>
@@ -608,38 +641,6 @@
       <category>Peer-reviewed</category>
       <category>Leadership and change communication</category>
       <dc:creator>Moluk Pouralizadeh, Ali Bazzi, Abbas Ebadi</dc:creator>
-    </item>
-    <item>
-      <title>Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary</title>
-      <link>https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481</link>
-      <guid isPermaLink="false">adde126244c3e9f4</guid>
-      <pubDate>Wed, 02 Dec 2026 17:29:07 GMT</pubDate>
-      <description>Peer-reviewed · Society and Economy · Published Dec 1, 2026 · Free to read. Topics: Future of work.</description>
-      <category>Peer-reviewed</category>
-      <category>Future of work</category>
-      <dc:creator>Levente Molnár, Zsuzsanna Eszter Tóth</dc:creator>
-    </item>
-    <item>
-      <title>Workload, Transformational Leadership, and Work Environment: Effects on Employee Performance through Employee Engagement</title>
-      <link>https://journal.perbanas.ac.id/index.php/jbb/article/download/5749/2091</link>
-      <guid isPermaLink="false">ee0e443dd6b2b8dc</guid>
-      <pubDate>Wed, 02 Dec 2026 17:29:07 GMT</pubDate>
-      <description>Peer-reviewed · Journal of Business and Banking · Published Nov 30, 2026 · Free to read. Topics: Leadership and change communication, Employee well-being, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <category>Employee well-being</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Sinthya Anggraeny, Lindiawati Lindiawati</dc:creator>
-    </item>
-    <item>
-      <title>A socio-cognitive framework for managing change in visual analytics</title>
-      <link>https://www.management-poland.com/pdf-242594-150732?filename=A-socio-cognitive-framewo.pdf</link>
-      <guid isPermaLink="false">c2e799f7327ee841</guid>
-      <pubDate>Wed, 02 Dec 2026 17:29:07 GMT</pubDate>
-      <description>Peer-reviewed · Management · Published Nov 26, 2026 · Free to read. Topics: Change management.</description>
-      <category>Peer-reviewed</category>
-      <category>Change management</category>
-      <dc:creator>Augustín Stareček, Martin Lišaník, Zdenka Gyurák Babeľová</dc:creator>
     </item>
   </channel>
 </rss>
