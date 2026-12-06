@@ -6,13 +6,66 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:18:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:23:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Filipino values that inspire better ways of building and living</title>
+      <link>https://business.inquirer.net/624514/filipino-values-that-inspire-better-ways-of-building-and-living</link>
+      <guid isPermaLink="false">ba07b1ed18e368fe</guid>
+      <pubDate>Sun, 06 Dec 2026 10:23:29 GMT</pubDate>
+      <description>News · Inquirer Business · Published Dec 6, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>NewsPublish</dc:creator>
+    </item>
+    <item>
+      <title>As DepEd catches up with laptop distribution, teachers also seek AI training</title>
+      <link>https://www.rappler.com/philippines/deped-laptop-distribution-teachers-seek-artificial-intelligence-training/</link>
+      <guid isPermaLink="false">fb67fbccf697ac4d</guid>
+      <pubDate>Sun, 06 Dec 2026 10:23:29 GMT</pubDate>
+      <description>News · Rappler · Published Dec 6, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Jelo Ritzhie Mantaring</dc:creator>
+    </item>
+    <item>
+      <title>‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy</title>
+      <link>https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy</link>
+      <guid isPermaLink="false">0123339129903105</guid>
+      <pubDate>Sun, 06 Dec 2026 10:23:29 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 6, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Nicola Davis, Zoe Wood</dc:creator>
+    </item>
+    <item>
+      <title>As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris</title>
+      <link>https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence</link>
+      <guid isPermaLink="false">2bdd4de40c495561</guid>
+      <pubDate>Sun, 06 Dec 2026 10:23:29 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 6, 2026 · Free to read · Opinion. Topics: Behavioral economics.</description>
+      <category>News</category>
+      <category>Behavioral economics</category>
+      <dc:creator>John Harris</dc:creator>
+    </item>
+    <item>
+      <title>[Tech Thoughts] Stronger labor rights needed as AI upends work</title>
+      <link>https://www.rappler.com/technology/tech-thoughts-stronger-labor-rights-needed-ai-upends-work/</link>
+      <guid isPermaLink="false">27fb71471881ede8</guid>
+      <pubDate>Sun, 06 Dec 2026 10:23:29 GMT</pubDate>
+      <description>News · Rappler · Published Dec 6, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Victor Barreiro Jr.</dc:creator>
+    </item>
     <item>
       <title>Zamboanga Peninsula wage hike under review – DOLE</title>
       <link>https://newsinfo.inquirer.net/2352710/zamboanga-peninsula-wage-hike-under-review-dole</link>
@@ -587,59 +640,6 @@
       <category>Peer-reviewed</category>
       <category>Change management</category>
       <dc:creator>Augustín Stareček, Martin Lišaník, Zdenka Gyurák Babeľová</dc:creator>
-    </item>
-    <item>
-      <title>Mandaue City Government employees receive year-end bonus on schedule</title>
-      <link>https://www.sunstar.com.ph/cebu/mandaue-city-government-employees-receive-year-end-bonus-on-schedule</link>
-      <guid isPermaLink="false">cc061b1a223eb5b7</guid>
-      <pubDate>Wed, 02 Dec 2026 07:18:38 GMT</pubDate>
-      <description>News · SunStar · Published Dec 2, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>April Blanche Cabañog</dc:creator>
-    </item>
-    <item>
-      <title>A Commentary on McCarthy et al. (2026): Relational Bypass of Human Connection in AI-Enabled Workplaces</title>
-      <link>https://osf.io/preprints/psyarxiv/t62sc_v1/</link>
-      <guid isPermaLink="false">0bbf68d7489305fa</guid>
-      <pubDate>Wed, 02 Dec 2026 07:18:38 GMT</pubDate>
-      <description>Preprint · PsyArXiv · Published Dec 1, 2026 · Free to read · Not yet peer-reviewed. Topics: AI at work.</description>
-      <category>Preprint</category>
-      <category>AI at work</category>
-      <dc:creator>Justin Bruce Keeler, Pierre Andrieux, Norma Juma, Walter J. Sowden</dc:creator>
-    </item>
-    <item>
-      <title>Expect more job losses as AI improves</title>
-      <link>https://www.philstar.com/business/2026/12/02/2573935/expect-more-job-losses-ai-improves</link>
-      <guid isPermaLink="false">9b013a36263a22bf</guid>
-      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
-      <description>News · Philstar Business · Published Dec 1, 2026 · Free to read. Topics: AI at work, Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Marianne Go</dc:creator>
-    </item>
-    <item>
-      <title>AI stocks rebound, yields rise ahead of jobs data</title>
-      <link>https://www.channelnewsasia.com/business/ai-stocks-rebound-yields-rise-ahead-jobs-data-6594806</link>
-      <guid isPermaLink="false">f66582698c300461</guid>
-      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 1, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-    </item>
-    <item>
-      <title>Workers using AI say they feel like managers — without the training</title>
-      <link>https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/</link>
-      <guid isPermaLink="false">55e601781b0d1da2</guid>
-      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
-      <description>News · HR Dive · Published Dec 1, 2026 · Free to read. Topics: Leadership and change communication, AI at work.</description>
-      <category>News</category>
-      <category>Leadership and change communication</category>
-      <category>AI at work</category>
-      <dc:creator>Kathryn Moody</dc:creator>
     </item>
   </channel>
 </rss>
