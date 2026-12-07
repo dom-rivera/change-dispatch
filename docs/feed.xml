@@ -6,13 +6,56 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:18:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:32:48 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Dole reminds employers of pay rules for Dec. 8 special non-working day</title>
+      <link>https://newsinfo.inquirer.net/2353218/dole-reminds-employers-of-pay-rules-for-dec-8-special-non-working-day</link>
+      <guid isPermaLink="false">86db39e6ca6e149e</guid>
+      <pubDate>Mon, 07 Dec 2026 03:32:48 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>postie</dc:creator>
+    </item>
+    <item>
+      <title>Dole: Workers to get 130% pay for work on Dec. 8 holiday</title>
+      <link>https://www.sunstar.com.ph/cebu/dole-workers-to-get-130-pay-for-work-on-dec-8-holiday</link>
+      <guid isPermaLink="false">29bfbc05f623f579</guid>
+      <pubDate>Mon, 07 Dec 2026 03:32:48 GMT</pubDate>
+      <description>News · SunStar · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Denise Mae P. Codis</dc:creator>
+    </item>
+    <item>
+      <title>French out, AI in? What to teach kids in 2026 – podcast</title>
+      <link>https://www.theguardian.com/news/audio/2026/dec/07/french-out-ai-in-what-to-teach-kids-in-2026-podcast</link>
+      <guid isPermaLink="false">07c17a74d7e1e2df</guid>
+      <pubDate>Mon, 07 Dec 2026 03:32:48 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 7, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Presented by Annie Kelly with Richard Adams; produced by Ruth Abrahams, Ivor Manley, May Robson, Ross Burns; executive producer Sami Kent</dc:creator>
+    </item>
+    <item>
+      <title>US NSA weighing restrictions on AI-powered cryptography work</title>
+      <link>https://bworldonline.com/technology/2026/12/07/799113/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/</link>
+      <guid isPermaLink="false">6e27247247f5491c</guid>
+      <pubDate>Mon, 07 Dec 2026 03:32:48 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 7, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>AgarWalEkwensi</dc:creator>
+    </item>
     <item>
       <title>Beyond tools: Strategic leaders must lead the full adoption of AI</title>
       <link>https://business.inquirer.net/625080/beyond-tools-strategic-leaders-must-lead-the-full-adoption-of-ai</link>
@@ -599,48 +642,6 @@
       <category>AI at work</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Keisha Ta-Asan</dc:creator>
-    </item>
-    <item>
-      <title>DOE, ERC warn expanded electricity subsidy for poor could burden consumers</title>
-      <link>https://www.gmanetwork.com/news/topstories/nation/1011491/doe-erc-warn-expanded-electricity-subsidy-for-poor-could-burden-consumers/story/</link>
-      <guid isPermaLink="false">2a8f356a645acf8d</guid>
-      <pubDate>Wed, 02 Dec 2026 17:29:07 GMT</pubDate>
-      <description>News · GMA News · Published Dec 2, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Job hunting? Employers prefer critical-thinking skills to AI chops</title>
-      <link>https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking</link>
-      <guid isPermaLink="false">9c055f8772311b65</guid>
-      <pubDate>Wed, 02 Dec 2026 17:29:07 GMT</pubDate>
-      <description>News · NPR (Business) · Published Dec 2, 2026 · Free to read. Topics: Future of work, AI at work.</description>
-      <category>News</category>
-      <category>Future of work</category>
-      <category>AI at work</category>
-      <dc:creator>Cory Turner</dc:creator>
-    </item>
-    <item>
-      <title>Enhancing Employee Loyalty through Motivation: The Role of Spiritual-Based Transformational Leadership</title>
-      <link>https://doi.org/10.21776/ub.jam.2026.024.1.05</link>
-      <guid isPermaLink="false">7eaa0f84c0b063ad</guid>
-      <pubDate>Wed, 02 Dec 2026 17:29:07 GMT</pubDate>
-      <description>Peer-reviewed · Jurnal Aplikasi Manajemen · Published Dec 1, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Tamriatin Hidayah, Agustin Hari Prastyowati, Pawestri Winahyu, Zainudin Hassan</dc:creator>
-    </item>
-    <item>
-      <title>Nursing students’ and educators’ experiences of conflict resolution and perceived leadership development during clinical internships: a qualitative content analysis</title>
-      <link>https://doi.org/10.1186/s12912-026-05725-2</link>
-      <guid isPermaLink="false">ca788082b1084e08</guid>
-      <pubDate>Wed, 02 Dec 2026 17:29:07 GMT</pubDate>
-      <description>Peer-reviewed · BMC Nursing · Published Dec 1, 2026 · Free to read. Topics: Leadership and change communication.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <dc:creator>Moluk Pouralizadeh, Ali Bazzi, Abbas Ebadi</dc:creator>
     </item>
   </channel>
 </rss>
