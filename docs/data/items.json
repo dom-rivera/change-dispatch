@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T11:33:57Z",
- "count": 540,
+ "generated": "2026-12-07T23:20:52Z",
+ "count": 545,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,68 @@
  },
  "items": [
   {
+   "id": "2b670a08f7cc20f6",
+   "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+   "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+   "source": "The Guardian (Business)",
+   "source_id": "guardian-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T18:08:42Z",
+   "first_seen": "2026-12-07T23:20:52Z",
+   "window_days": 7,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "mergers and acquisitions",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Alex Daniel"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "2cf58ab5f16d0c1b",
+   "title": "Mexico hikes minimum wage for 2027 despite inflation concerns",
+   "url": "https://www.gmanetwork.com/news/topstories/world/1011962/mexico-hikes-minimum-wage-for-2027-despite-inflation-concerns/story/",
+   "source": "GMA News",
+   "source_id": "gma-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T16:33:22Z",
+   "first_seen": "2026-12-07T23:20:52Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "minimum wage",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "GMA News",
+    "authors": []
+   }
+  },
+  {
    "id": "e9de4d61daa48eb4",
    "title": "Tesda seeks child development workers for Leyte’s 1,478 barangays",
    "url": "https://newsinfo.inquirer.net/2353518/tesda-seeks-child-development-workers-for-leytes-1478-barangays",
@@ -130,6 +192,68 @@
      "mmercado"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "e286d79b1d938625",
+   "title": "Labor Department issues pay rules for December 8, 2026, a special non-working day",
+   "url": "https://www.gmanetwork.com/news/money/companies/1011954/labor-department-issues-pay-rules-for-for-december-8-2026-a-special-non-working-day/story/",
+   "source": "GMA News",
+   "source_id": "gma-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T15:33:13Z",
+   "first_seen": "2026-12-07T23:20:52Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "department of labor and employment",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "GMA News",
+    "authors": []
+   }
+  },
+  {
+   "id": "3c4293612d7d94af",
+   "title": "Over 100 OFWs back from Saudi",
+   "url": "https://bworldonline.com/the-nation/2026/12/07/799387/over-100-ofws-back-from-saudi/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T13:23:05Z",
+   "first_seen": "2026-12-07T23:20:52Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "ofws",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "RGEntRibirthFURD"
+    ],
+    "container": "BusinessWorld"
    }
   },
   {
@@ -197,6 +321,38 @@
     "kind": "news",
     "container": "CNA",
     "authors": []
+   }
+  },
+  {
+   "id": "881f30e41e27408f",
+   "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+   "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+   "source": "The Guardian (Business)",
+   "source_id": "guardian-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T11:00:23Z",
+   "first_seen": "2026-12-07T23:20:52Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "wages",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Jenna Zaza"
+    ],
+    "container": "The Guardian"
    }
   },
   {
@@ -656,8 +812,8 @@
    "id": "0123339129903105",
    "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
    "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-   "source": "The Guardian (Work & careers)",
-   "source_id": "guardian-work",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
    "layer": "news",
    "type": "News",
    "published": "2026-12-06T08:00:50Z",

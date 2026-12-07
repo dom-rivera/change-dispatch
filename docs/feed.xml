@@ -6,13 +6,64 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:33:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:20:52 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Elon Musk’s Tesla and SpaceX end merger talks</title>
+      <link>https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks</link>
+      <guid isPermaLink="false">2b670a08f7cc20f6</guid>
+      <pubDate>Mon, 07 Dec 2026 23:20:52 GMT</pubDate>
+      <description>News · The Guardian (Business) · Published Dec 7, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>News</category>
+      <category>Organizational change</category>
+      <dc:creator>Alex Daniel</dc:creator>
+    </item>
+    <item>
+      <title>Mexico hikes minimum wage for 2027 despite inflation concerns</title>
+      <link>https://www.gmanetwork.com/news/topstories/world/1011962/mexico-hikes-minimum-wage-for-2027-despite-inflation-concerns/story/</link>
+      <guid isPermaLink="false">2cf58ab5f16d0c1b</guid>
+      <pubDate>Mon, 07 Dec 2026 23:20:52 GMT</pubDate>
+      <description>News · GMA News · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Labor Department issues pay rules for December 8, 2026, a special non-working day</title>
+      <link>https://www.gmanetwork.com/news/money/companies/1011954/labor-department-issues-pay-rules-for-for-december-8-2026-a-special-non-working-day/story/</link>
+      <guid isPermaLink="false">e286d79b1d938625</guid>
+      <pubDate>Mon, 07 Dec 2026 23:20:52 GMT</pubDate>
+      <description>News · GMA News · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Over 100 OFWs back from Saudi</title>
+      <link>https://bworldonline.com/the-nation/2026/12/07/799387/over-100-ofws-back-from-saudi/</link>
+      <guid isPermaLink="false">3c4293612d7d94af</guid>
+      <pubDate>Mon, 07 Dec 2026 23:20:52 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>RGEntRibirthFURD</dc:creator>
+    </item>
+    <item>
+      <title>Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation</title>
+      <link>https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation</link>
+      <guid isPermaLink="false">881f30e41e27408f</guid>
+      <pubDate>Mon, 07 Dec 2026 23:20:52 GMT</pubDate>
+      <description>News · The Guardian (Business) · Published Dec 7, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Jenna Zaza</dc:creator>
+    </item>
     <item>
       <title>Tesda seeks child development workers for Leyte’s 1,478 barangays</title>
       <link>https://newsinfo.inquirer.net/2353518/tesda-seeks-child-development-workers-for-leytes-1478-barangays</link>
@@ -219,7 +270,7 @@
       <link>https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy</link>
       <guid isPermaLink="false">0123339129903105</guid>
       <pubDate>Sun, 06 Dec 2026 10:23:29 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 6, 2026 · Free to read. Topics: AI at work.</description>
+      <description>News · The Guardian (Technology) · Published Dec 6, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Nicola Davis, Zoe Wood</dc:creator>
@@ -588,58 +639,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>DOLE issues pay guidelines for 5 special days in December</title>
-      <link>https://newsinfo.inquirer.net/2351361/fwd-dole-issues-pay-rules-for-december-holidays-special-non-working-days</link>
-      <guid isPermaLink="false">b161e58b79c8437a</guid>
-      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 3, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>postie</dc:creator>
-    </item>
-    <item>
-      <title>AI set to create 217 million jobs but wipe out 128 million by 2032, WEF says</title>
-      <link>https://www.malaymail.com/news/money/2026/12/03/ai-set-to-create-217-million-jobs-but-wipe-out-128-million-by-2032-wef-says/245805</link>
-      <guid isPermaLink="false">eb31a8a9826bd78b</guid>
-      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
-      <description>News · Malay Mail (Money) · Published Dec 3, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>[Good Business] ‘Kapwa’: A valuable Filipino contribution to leadership, future of work</title>
-      <link>https://www.rappler.com/business/good-kapwa-valuable-filipino-contribution-leadership-future-work/</link>
-      <guid isPermaLink="false">a52e366b83464a88</guid>
-      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
-      <description>News · Rappler · Published Dec 3, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Future of work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Anton Ledesma</dc:creator>
-    </item>
-    <item>
-      <title>Jensen Huang under fire, Nvidia slides, yet Europe and Seoul rally</title>
-      <link>https://www.malaymail.com/news/money/2026/12/03/jensen-huang-under-fire-nvidia-slides-yet-europe-and-seoul-rally/245705</link>
-      <guid isPermaLink="false">7585f7bfe6708890</guid>
-      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
-      <description>News · Malay Mail (Money) · Published Dec 3, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Flock lays off hundreds after nationwide backlash to AI-powered surveillance cameras</title>
-      <link>https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash</link>
-      <guid isPermaLink="false">48c88cc091c52505</guid>
-      <pubDate>Thu, 03 Dec 2026 12:05:14 GMT</pubDate>
-      <description>News · The Guardian (Business) · Published Dec 2, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Johana Bhuiyan</dc:creator>
     </item>
   </channel>
 </rss>
