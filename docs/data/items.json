@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T04:38:43Z",
- "count": 530,
+ "generated": "2026-12-07T11:33:57Z",
+ "count": 540,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,231 @@
  },
  "items": [
   {
+   "id": "e9de4d61daa48eb4",
+   "title": "Tesda seeks child development workers for Leyte’s 1,478 barangays",
+   "url": "https://newsinfo.inquirer.net/2353518/tesda-seeks-child-development-workers-for-leytes-1478-barangays",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T16:13:39Z",
+   "first_seen": "2026-12-07T11:33:57Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "tesda",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "cavendano"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "853580d696591e34",
+   "title": "Labor group Sentro rejects wage restraint as way to curb inflation",
+   "url": "https://newsinfo.inquirer.net/2353493/labor-group-sentro-rejects-wage-restraint-as-way-to-curb-inflation",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T16:10:39Z",
+   "first_seen": "2026-12-07T11:33:57Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "labor group",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "mmercado"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "6488cb5693e79945",
+   "title": "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI",
+   "url": "https://www.nber.org/papers/w36094",
+   "source": "NBER Working Papers",
+   "source_id": "nber",
+   "layer": "preprint",
+   "type": "Preprint",
+   "published": "2026-12-07T11:33:57Z",
+   "first_seen": "2026-12-07T11:33:57Z",
+   "window_days": 30,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [
+    "Not yet peer-reviewed"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "working_paper",
+    "authors": [
+     "Joshua S. Gans",
+     "Peter Landry"
+    ],
+    "container": "NBER Working Papers",
+    "publisher": "National Bureau of Economic Research"
+   },
+   "date_estimated": true
+  },
+  {
+   "id": "b918707766bd63bc",
+   "title": "Syngenta to cut global workforce by 2% in response to farming downturn, source says",
+   "url": "https://www.channelnewsasia.com/business/syngenta-cut-global-workforce-2-in-response-farming-downturn-source-says-6616756",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T11:02:53Z",
+   "first_seen": "2026-12-07T11:33:57Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "workforce",
+     "kind": "news",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
+    "authors": []
+   }
+  },
+  {
+   "id": "7570f4f1099c995c",
+   "title": "WEF: 128M jobs lost to global workforce shifts",
+   "url": "https://www.sunstar.com.ph/cebu/wef-128m-jobs-lost-to-global-workforce-shifts",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T10:58:31Z",
+   "first_seen": "2026-12-07T11:33:57Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "workforce",
+     "kind": "news",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Katlene O. Cacho-Laurejas"
+    ],
+    "container": "SunStar"
+   }
+  },
+  {
+   "id": "356f41027da48b04",
+   "title": "Ringgit ends stronger against major currencies, buoyed by Fitch’s positive outlook on Malaysia",
+   "url": "https://www.malaymail.com/news/money/2026/12/07/ringgit-ends-stronger-against-major-currencies-buoyed-by-fitchs-positive-outlook-on-malaysia/246361",
+   "source": "Malay Mail (Money)",
+   "source_id": "malay-mail",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T10:31:00Z",
+   "first_seen": "2026-12-07T11:33:57Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "payrolls",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "Malay Mail",
+    "authors": []
+   }
+  },
+  {
+   "id": "f9c5ca888bc33a6f",
+   "title": "‘No work, no pay’ policy for Dec. 8 – DOLE",
+   "url": "https://www.sunstar.com.ph/manila/no-work-no-pay-policy-for-dec-8-dole",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T09:10:34Z",
+   "first_seen": "2026-12-07T11:33:57Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Philippine News Agency"
+    ],
+    "container": "SunStar"
+   }
+  },
+  {
    "id": "86db39e6ca6e149e",
    "title": "Dole reminds employers of pay rules for Dec. 8 special non-working day",
    "url": "https://newsinfo.inquirer.net/2353218/dole-reminds-employers-of-pay-rules-for-dec-8-special-non-working-day",
@@ -98,6 +323,100 @@
      "postie"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "2bc6f24a6a1ceb8b",
+   "title": "CD Projekt RED plans to boost developer workforce to over 1,300 by end-2027",
+   "url": "https://www.channelnewsasia.com/business/cd-projekt-red-plans-boost-developer-workforce-over-1300-end-2027-6612316",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T08:13:24Z",
+   "first_seen": "2026-12-07T11:33:57Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "workforce",
+     "kind": "news",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
+    "authors": []
+   }
+  },
+  {
+   "id": "44117bb3118174fd",
+   "title": "BPI introduces Employee Banking Program to enhance employee financial well-being",
+   "url": "https://bworldonline.com/spotlight/2026/12/07/799198/bpi-introduces-employee-banking-program-to-enhance-employee-financial-well-being/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T05:00:24Z",
+   "first_seen": "2026-12-07T11:33:57Z",
+   "window_days": 7,
+   "topics": [
+    "well-being"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "well-being",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Erika Mioten"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "b910ff7777860ea8",
+   "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+   "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-07T05:00:16Z",
+   "first_seen": "2026-12-07T11:33:57Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Richard Partington"
+    ],
+    "container": "The Guardian"
    }
   },
   {
@@ -497,7 +816,7 @@
   {
    "id": "b2781be626251cb4",
    "title": "Artificial intelligence and workforce transformation in environmental management and sustainability sector in Africa",
-   "url": "https://doi.org/10.1007/s44163-026-02934-1",
+   "url": "https://link.springer.com/content/pdf/10.1007/s44163-026-02934-1.pdf",
    "source": "Discover Artificial Intelligence",
    "source_id": "core-search",
    "layer": "research",
@@ -5086,6 +5405,48 @@
    }
   },
   {
+   "id": "8a54a6f4e34c4917",
+   "title": "An ethical leadership framework for governing responsible artificial intelligence adoption in education",
+   "url": "https://link.springer.com/content/pdf/10.1007/s44217-026-02469-8.pdf",
+   "source": "Discover Education",
+   "source_id": "ph-research",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-26T00:00:00Z",
+   "first_seen": "2026-11-27T10:52:06Z",
+   "window_days": 90,
+   "topics": [
+    "leadership",
+    "ai-at-work"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "ethical leadership",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "artificial intelligence adoption",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Amelie E. Trinidad"
+    ],
+    "container": "Discover Education",
+    "volume": "5",
+    "issue": "1",
+    "first_page": "1391",
+    "doi": "https://doi.org/10.1007/s44217-026-02469-8"
+   }
+  },
+  {
    "id": "0ffca95e4f539bff",
    "title": "Career Adaptability, Perceived Usefulness of Generative AI, and Innovative Work Behavior: The Conditional Role of Occupational Future Time Perspective and Psychological Safety",
    "url": "https://doi.org/10.3390/bs16122260",
@@ -5126,48 +5487,6 @@
     "issue": "12",
     "first_page": "2260",
     "doi": "https://doi.org/10.3390/bs16122260"
-   }
-  },
-  {
-   "id": "8a54a6f4e34c4917",
-   "title": "An ethical leadership framework for governing responsible artificial intelligence adoption in education",
-   "url": "https://link.springer.com/content/pdf/10.1007/s44217-026-02469-8.pdf",
-   "source": "Discover Education",
-   "source_id": "ph-research",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-26T00:00:00Z",
-   "first_seen": "2026-11-27T10:52:06Z",
-   "window_days": 90,
-   "topics": [
-    "leadership",
-    "ai-at-work"
-   ],
-   "why": {
-    "leadership": {
-     "phrase": "ethical leadership",
-     "kind": "strong",
-     "in_title": true
-    },
-    "ai-at-work": {
-     "phrase": "artificial intelligence adoption",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Amelie E. Trinidad"
-    ],
-    "container": "Discover Education",
-    "volume": "5",
-    "issue": "1",
-    "first_page": "1391",
-    "doi": "https://doi.org/10.1007/s44217-026-02469-8"
    }
   },
   {
@@ -5549,10 +5868,11 @@
    "cite": {
     "kind": "journal",
     "authors": [
-     "Ageng Jihan Faradilla",
+     "Hasyim",
      "Karin Rimina Bangun",
      "Nesah Sartika Harahap",
      "Cindy Lastiur Silaen",
+     "Ageng Jihan Faradilla",
      "Dea Divella Br Tarigan"
     ],
     "container": "Pendas Jurnal Ilmiah Pendidikan Dasar",
