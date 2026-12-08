@@ -6,13 +6,63 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:13:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:35:58 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Nobel laureates urge AI lab employees to define limits of AI development</title>
+      <link>https://www.channelnewsasia.com/business/nobel-laureates-urge-ai-lab-employees-define-limits-ai-development-6641816</link>
+      <guid isPermaLink="false">2d9feb82d71dbc90</guid>
+      <pubDate>Tue, 08 Dec 2026 21:35:58 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 8, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+    </item>
+    <item>
+      <title>Dec. 24 deadline for 13th month pay</title>
+      <link>https://www.sunstar.com.ph/davao/dec-24-deadline-for-13th-month-pay</link>
+      <guid isPermaLink="false">396b461095ea8b90</guid>
+      <pubDate>Tue, 08 Dec 2026 21:35:58 GMT</pubDate>
+      <description>News · SunStar · Published Dec 8, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Sun Star Davao Digital</dc:creator>
+    </item>
+    <item>
+      <title>Employees report little support for learning even amid AI pressures</title>
+      <link>https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/</link>
+      <guid isPermaLink="false">e32bf451aad3148a</guid>
+      <pubDate>Tue, 08 Dec 2026 21:35:58 GMT</pubDate>
+      <description>News · HR Dive · Published Dec 8, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Kathryn Moody</dc:creator>
+    </item>
+    <item>
+      <title>Nextbank advances AI, responsible innovation in rural banking</title>
+      <link>https://www.philstar.com/business/2026/12/09/2575469/nextbank-advances-ai-responsible-innovation-rural-banking</link>
+      <guid isPermaLink="false">b805d1ba26d93be8</guid>
+      <pubDate>Tue, 08 Dec 2026 21:35:58 GMT</pubDate>
+      <description>News · Philstar Business · Published Dec 8, 2026 · Free to read. Topics: Organizational change, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Organizational change</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Global labor unions call for AI regulation to tackle ‘significant risks’ to workers</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report</link>
+      <guid isPermaLink="false">146937541112c246</guid>
+      <pubDate>Tue, 08 Dec 2026 21:35:58 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 8, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Michael Sainato</dc:creator>
+    </item>
     <item>
       <title>Ringgit strengthens against US dollar and regional currencies as weak US jobs data and Fitch’s assessment lift sentiment</title>
       <link>https://www.malaymail.com/news/money/2026/12/08/ringgit-strengthens-against-us-dollar-and-regional-currencies-as-weak-us-jobs-data-and-fitchs-assessment-lift-sentiment/246490</link>
@@ -582,59 +632,6 @@
       <category>Openness to change</category>
       <category>AI at work</category>
       <dc:creator>Safa Boukhari, Mohamed Radid, Mounir Sadiq, Ghizlane Chemsi</dc:creator>
-    </item>
-    <item>
-      <title>Generative AI Acceptance for Learning-Material Design Across Three Disciplinary–Institutional Contexts: Symmetric, Configurational and Predictive Evidence</title>
-      <link>https://www.mdpi.com/2227-7102/16/12/2080/pdf</link>
-      <guid isPermaLink="false">bc0ae4e1bcb57ca3</guid>
-      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
-      <description>Peer-reviewed · Education Sciences · Published Dec 3, 2026 · Free to read. Topics: Openness to change, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Openness to change</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Dang-Nhac Lu, Nhat-Quang Le, Gia-Bao Lu, Tuan-Ha Vu</dc:creator>
-    </item>
-    <item>
-      <title>Developing an AI-based transformational leadership assessment system for higher education using a nine-dimension research and development approach</title>
-      <link>https://link.springer.com/content/pdf/10.1007/s44217-026-02479-6.pdf</link>
-      <guid isPermaLink="false">7d8905632f364f21</guid>
-      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
-      <description>Peer-reviewed · Discover Education · Published Dec 3, 2026 · Free to read. Topics: Leadership and change communication, AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Aan Komariah, Dedy Achmad Kurniady, Nurochim, Bambang Budi Wiyono, Hendra Hidayat, Siti Nurlatifah</dc:creator>
-    </item>
-    <item>
-      <title>Women’s Leadership Development Programs: A Multicriteria Framework for Programme Design and Evaluation</title>
-      <link>https://www.mdpi.com/2076-3387/16/12/600/pdf</link>
-      <guid isPermaLink="false">ad02df6b5dd662e2</guid>
-      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
-      <description>Peer-reviewed · Administrative Sciences · Published Dec 3, 2026 · Free to read. Topics: Leadership and change communication.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <dc:creator>Eugenia Babiloni, Ana Verdú</dc:creator>
-    </item>
-    <item>
-      <title>Internal Organizational Communication in the Digital Transformation of Academic Libraries: Evidence from Kazakhstan</title>
-      <link>https://www.mdpi.com/2304-6775/14/4/87/pdf</link>
-      <guid isPermaLink="false">12011e1ed694a85a</guid>
-      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
-      <description>Peer-reviewed · Publications · Published Dec 2, 2026 · Free to read. Topics: Organizational change.</description>
-      <category>Peer-reviewed</category>
-      <category>Organizational change</category>
-      <dc:creator>Kalima Tuyenbayeva, Darukhan Karzhaubayeva, Danakul Seitimbetova, Аманжол Калыш, Отарбаева Гульжан Кобеевна, S. Mussayeva</dc:creator>
-    </item>
-    <item>
-      <title>Bursa Malaysia snaps three-day losing streak, FBM KLCI edges up</title>
-      <link>https://www.malaymail.com/news/money/2026/12/04/bursa-malaysia-snaps-three-day-losing-streak-fbm-klci-edges-up/245856</link>
-      <guid isPermaLink="false">0fabea7f6e0c9ab5</guid>
-      <pubDate>Fri, 04 Dec 2026 03:12:08 GMT</pubDate>
-      <description>News · Malay Mail (Money) · Published Dec 4, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
     </item>
   </channel>
 </rss>
