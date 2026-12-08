@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T08:36:38Z",
- "count": 547,
+ "generated": "2026-12-08T13:13:53Z",
+ "count": 552,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,36 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "962dca45ff9ee6cf",
+   "title": "Ringgit strengthens against US dollar and regional currencies as weak US jobs data and Fitch’s assessment lift sentiment",
+   "url": "https://www.malaymail.com/news/money/2026/12/08/ringgit-strengthens-against-us-dollar-and-regional-currencies-as-weak-us-jobs-data-and-fitchs-assessment-lift-sentiment/246490",
+   "source": "Malay Mail (Money)",
+   "source_id": "malay-mail",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-08T11:07:00Z",
+   "first_seen": "2026-12-08T13:13:53Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "payrolls",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "Malay Mail",
+    "authors": []
+   }
+  },
   {
    "id": "529b0bd7c46857da",
    "title": "Ringgit gains against dollar on weaker US jobs data ahead of Fed meeting",
@@ -767,6 +797,89 @@
    }
   },
   {
+   "id": "14c44384f2a49c8f",
+   "title": "Implementation of Outcome-Based Education (OBE): Analyzing Organizational Change Readiness in Islamic Higher Education Institutions",
+   "url": "https://doi.org/10.31538/ndhq.v11i3.460",
+   "source": "Nidhomul Haq Jurnal Manajemen Pendidikan Islam",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-08T13:13:53Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness",
+    "organizational-change"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "change readiness",
+     "kind": "strong",
+     "in_title": true
+    },
+    "organizational-change": {
+     "phrase": "organizational change",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Defi Dachlian Nurdiana",
+     "Toto Suharto",
+     "Fauzi Muharom"
+    ],
+    "container": "Nidhomul Haq Jurnal Manajemen Pendidikan Islam",
+    "volume": "11",
+    "issue": "3",
+    "first_page": "838",
+    "last_page": "852",
+    "doi": "https://doi.org/10.31538/ndhq.v11i3.460"
+   }
+  },
+  {
+   "id": "246eac999319a3b5",
+   "title": "Influence, remote work, and need for recovery in SMEs: a two-wave mixed methods study",
+   "url": "https://www.tandfonline.com/doi/pdf/10.1080/23311908.2026.2755146?needAccess=true",
+   "source": "Cogent Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-08T13:13:53Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "remote work",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ingela Eng",
+     "Nestor Lögdal",
+     "Emmanuel Aboagye"
+    ],
+    "container": "Cogent Psychology",
+    "volume": "13",
+    "issue": "1",
+    "first_page": "2755146",
+    "doi": "https://doi.org/10.1080/23311908.2026.2755146"
+   }
+  },
+  {
    "id": "ba07b1ed18e368fe",
    "title": "Filipino values that inspire better ways of building and living",
    "url": "https://business.inquirer.net/624514/filipino-values-that-inspire-better-ways-of-building-and-living",
@@ -965,6 +1078,44 @@
      "Victor Barreiro Jr."
     ],
     "container": "Rappler"
+   }
+  },
+  {
+   "id": "8b06cb1874ffb6c3",
+   "title": "Understanding AI Use at Work: Trust, User Experience, and Basic Psychological Needs in U.S. and Chinese Workers",
+   "url": "https://doi.org/10.3390/bs16122340",
+   "source": "Behavioral Sciences",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-06T00:00:00Z",
+   "first_seen": "2026-12-08T13:13:53Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Tianxin Zhang",
+     "Victoria K. Lew",
+     "Christina M. Frederick"
+    ],
+    "container": "Behavioral Sciences",
+    "volume": "16",
+    "issue": "12",
+    "first_page": "2340",
+    "doi": "https://doi.org/10.3390/bs16122340"
    }
   },
   {
@@ -3244,6 +3395,47 @@
    }
   },
   {
+   "id": "ce674edb44c833fa",
+   "title": "Changing the food choice architecture at the FIFA World Cup Qatar",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2666535226001783/pdf",
+   "source": "Public Health in Practice",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-08T13:13:53Z",
+   "window_days": 60,
+   "topics": [
+    "behavioral-economics"
+   ],
+   "why": {
+    "behavioral-economics": {
+     "phrase": "choice architecture",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Hannah Ensaff",
+     "L. De Regil",
+     "K. Lundberg",
+     "K. Engesveen",
+     "Hatoun Saeb",
+     "F. Makki",
+     "E. Altieri"
+    ],
+    "container": "Public Health in Practice",
+    "first_page": "100899",
+    "last_page": "100899",
+    "doi": "https://doi.org/10.1016/j.puhip.2026.100899"
+   }
+  },
+  {
    "id": "b0bece535114a035",
    "title": "More employers say AI is driving, not reducing, job growth",
    "url": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/",
@@ -4590,88 +4782,6 @@
    }
   },
   {
-   "id": "e8b597734342d415",
-   "title": "Artificial intelligence reliance and the psychological safety of researchers: the moderating role of ethical determinants",
-   "url": "https://link.springer.com/content/pdf/10.1007/s44491-026-00043-4.pdf",
-   "source": "Management & Marketing",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-27T00:00:00Z",
-   "first_seen": "2026-11-28T17:49:35Z",
-   "window_days": 60,
-   "topics": [
-    "psych-safety"
-   ],
-   "why": {
-    "psych-safety": {
-     "phrase": "psychological safety",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Faez Nasser Mugahed",
-     "Mansour Saleh Al-Abdi"
-    ],
-    "container": "Management & Marketing",
-    "volume": "21",
-    "issue": "1",
-    "first_page": "40",
-    "doi": "https://doi.org/10.1007/s44491-026-00043-4"
-   }
-  },
-  {
-   "id": "556152cfbf4aa2db",
-   "title": "Teacher innovative work behavior in public senior high schools: the sequential mediating roles of psychological safety and work engagement",
-   "url": "https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2026.2761174?needAccess=true",
-   "source": "Cogent Education",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-27T00:00:00Z",
-   "first_seen": "2026-11-28T17:49:35Z",
-   "window_days": 60,
-   "topics": [
-    "well-being",
-    "psych-safety"
-   ],
-   "why": {
-    "well-being": {
-     "phrase": "work engagement",
-     "kind": "strong",
-     "in_title": true
-    },
-    "psych-safety": {
-     "phrase": "psychological safety",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Herty Ramayanti Sinaga",
-     "Joeliaty Joeliaty",
-     "Dina Sartika",
-     "Wa Ode Zusnita Muizu"
-    ],
-    "container": "Cogent Education",
-    "volume": "13",
-    "issue": "1",
-    "first_page": "2761174",
-    "doi": "https://doi.org/10.1080/2331186x.2026.2761174"
-   }
-  },
-  {
    "id": "c05c51e80aefbca4",
    "title": "Development and validation of a generative AI readiness scale for K-12 teachers: knowledge, beliefs, practice and the regulation of cognitive offloading",
    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1998250/pdf",
@@ -4747,6 +4857,88 @@
     ],
     "container": "BMC Nursing",
     "doi": "https://doi.org/10.1186/s12912-026-05534-7"
+   }
+  },
+  {
+   "id": "556152cfbf4aa2db",
+   "title": "Teacher innovative work behavior in public senior high schools: the sequential mediating roles of psychological safety and work engagement",
+   "url": "https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2026.2761174?needAccess=true",
+   "source": "Cogent Education",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-27T00:00:00Z",
+   "first_seen": "2026-11-28T17:49:35Z",
+   "window_days": 60,
+   "topics": [
+    "well-being",
+    "psych-safety"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "work engagement",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Herty Ramayanti Sinaga",
+     "Joeliaty Joeliaty",
+     "Dina Sartika",
+     "Wa Ode Zusnita Muizu"
+    ],
+    "container": "Cogent Education",
+    "volume": "13",
+    "issue": "1",
+    "first_page": "2761174",
+    "doi": "https://doi.org/10.1080/2331186x.2026.2761174"
+   }
+  },
+  {
+   "id": "e8b597734342d415",
+   "title": "Artificial intelligence reliance and the psychological safety of researchers: the moderating role of ethical determinants",
+   "url": "https://link.springer.com/content/pdf/10.1007/s44491-026-00043-4.pdf",
+   "source": "Management & Marketing",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-27T00:00:00Z",
+   "first_seen": "2026-11-28T17:49:35Z",
+   "window_days": 60,
+   "topics": [
+    "psych-safety"
+   ],
+   "why": {
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Faez Nasser Mugahed",
+     "Mansour Saleh Al-Abdi"
+    ],
+    "container": "Management & Marketing",
+    "volume": "21",
+    "issue": "1",
+    "first_page": "40",
+    "doi": "https://doi.org/10.1007/s44491-026-00043-4"
    }
   },
   {
@@ -16601,7 +16793,7 @@
   {
    "id": "55bffa6a9e0acb42",
    "title": "Scaffolding for Nascent Knowledge: Diverse Teams Tackling Grand Challenges",
-   "url": "https://doi.org/10.1177/00218863261487207",
+   "url": "https://journals.sagepub.com/doi/pdf/10.1177/00218863261487207",
    "source": "Journal of Applied Behavioral Science",
    "source_id": "jabs",
    "layer": "research",

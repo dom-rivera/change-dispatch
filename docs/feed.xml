@@ -6,13 +6,65 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:36:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:13:53 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Ringgit strengthens against US dollar and regional currencies as weak US jobs data and Fitch’s assessment lift sentiment</title>
+      <link>https://www.malaymail.com/news/money/2026/12/08/ringgit-strengthens-against-us-dollar-and-regional-currencies-as-weak-us-jobs-data-and-fitchs-assessment-lift-sentiment/246490</link>
+      <guid isPermaLink="false">962dca45ff9ee6cf</guid>
+      <pubDate>Tue, 08 Dec 2026 13:13:53 GMT</pubDate>
+      <description>News · Malay Mail (Money) · Published Dec 8, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Implementation of Outcome-Based Education (OBE): Analyzing Organizational Change Readiness in Islamic Higher Education Institutions</title>
+      <link>https://doi.org/10.31538/ndhq.v11i3.460</link>
+      <guid isPermaLink="false">14c44384f2a49c8f</guid>
+      <pubDate>Tue, 08 Dec 2026 13:13:53 GMT</pubDate>
+      <description>Peer-reviewed · Nidhomul Haq Jurnal Manajemen Pendidikan Islam · Published Dec 7, 2026 · Free to read. Topics: Change readiness, Organizational change, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Change readiness</category>
+      <category>Organizational change</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Defi Dachlian Nurdiana, Toto Suharto, Fauzi Muharom</dc:creator>
+    </item>
+    <item>
+      <title>Influence, remote work, and need for recovery in SMEs: a two-wave mixed methods study</title>
+      <link>https://www.tandfonline.com/doi/pdf/10.1080/23311908.2026.2755146?needAccess=true</link>
+      <guid isPermaLink="false">246eac999319a3b5</guid>
+      <pubDate>Tue, 08 Dec 2026 13:13:53 GMT</pubDate>
+      <description>Peer-reviewed · Cogent Psychology · Published Dec 7, 2026 · Free to read. Topics: Future of work.</description>
+      <category>Peer-reviewed</category>
+      <category>Future of work</category>
+      <dc:creator>Ingela Eng, Nestor Lögdal, Emmanuel Aboagye</dc:creator>
+    </item>
+    <item>
+      <title>Understanding AI Use at Work: Trust, User Experience, and Basic Psychological Needs in U.S. and Chinese Workers</title>
+      <link>https://doi.org/10.3390/bs16122340</link>
+      <guid isPermaLink="false">8b06cb1874ffb6c3</guid>
+      <pubDate>Tue, 08 Dec 2026 13:13:53 GMT</pubDate>
+      <description>Peer-reviewed · Behavioral Sciences · Published Dec 6, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <dc:creator>Tianxin Zhang, Victoria K. Lew, Christina M. Frederick</dc:creator>
+    </item>
+    <item>
+      <title>Changing the food choice architecture at the FIFA World Cup Qatar</title>
+      <link>https://www.sciencedirect.com/science/article/pii/S2666535226001783/pdf</link>
+      <guid isPermaLink="false">ce674edb44c833fa</guid>
+      <pubDate>Tue, 08 Dec 2026 13:13:53 GMT</pubDate>
+      <description>Peer-reviewed · Public Health in Practice · Published Dec 1, 2026 · Free to read. Topics: Behavioral economics.</description>
+      <category>Peer-reviewed</category>
+      <category>Behavioral economics</category>
+      <dc:creator>Hannah Ensaff, L. De Regil, K. Lundberg, K. Engesveen, Hatoun Saeb, F. Makki</dc:creator>
+    </item>
     <item>
       <title>Ringgit gains against dollar on weaker US jobs data ahead of Fed meeting</title>
       <link>https://www.malaymail.com/news/money/2026/12/08/ringgit-gains-against-dollar-on-weaker-us-jobs-data-ahead-of-fed-meeting/246394</link>
@@ -583,59 +635,6 @@
       <category>News</category>
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Bacolod City job fair draws 1,171 applicants</title>
-      <link>https://newsinfo.inquirer.net/2351564/bacolod-city-job-fair-draws-1171-applicants</link>
-      <guid isPermaLink="false">aa45c6ebcb5104e4</guid>
-      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 4, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cbuban</dc:creator>
-    </item>
-    <item>
-      <title>Dole reminds employers in Negros to comply with new wage hike</title>
-      <link>https://newsinfo.inquirer.net/2351567/dole-reminds-employers-in-negros-to-comply-with-new-wage-hike</link>
-      <guid isPermaLink="false">dd891cfc9160988e</guid>
-      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 4, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cbuban</dc:creator>
-    </item>
-    <item>
-      <title>Caregiving affects half your workforce: What employers need to know</title>
-      <link>https://www.hrdive.com/news/caregiving-is-affecting-half-your-workforce-what-employers-need-to-know/876112/</link>
-      <guid isPermaLink="false">959c2774aacea3e0</guid>
-      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
-      <description>News · HR Dive · Published Dec 3, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Kai Walker, Cyndi Hutchins</dc:creator>
-    </item>
-    <item>
-      <title>Many teachers use AI for lesson plans, which rarely suggest meaningful uses of technology for students</title>
-      <link>https://theconversation.com/many-teachers-use-ai-for-lesson-plans-which-rarely-suggest-meaningful-uses-of-technology-for-students-295229</link>
-      <guid isPermaLink="false">d92d5774455f8364</guid>
-      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
-      <description>Expert analysis · The Conversation · Published Dec 3, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Expert analysis</category>
-      <category>AI at work</category>
-      <dc:creator>Torrey Trust, Professor of Learning Technology, UMass Amherst, Robert Maloy, Senior Lecturer of Education, UMass Amherst</dc:creator>
-    </item>
-    <item>
-      <title>AI hit to PHL jobs more severe than average — WEF</title>
-      <link>https://bworldonline.com/labor-and-management/2026/12/03/798640/ai-hit-to-phl-jobs-more-severe-than-average-wef/</link>
-      <guid isPermaLink="false">517129587f197a58</guid>
-      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 3, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
     </item>
   </channel>
 </rss>
