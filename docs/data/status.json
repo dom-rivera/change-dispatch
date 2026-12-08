@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:20:52Z",
+ "generated": "2026-12-08T07:44:32Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -104,7 +104,7 @@
    "name": "Frontiers in Organizational Psychology",
    "layer": "research",
    "ok": true,
-   "found": 21,
+   "found": 19,
    "kept": 7,
    "error": null,
    "openalex_source": "https://openalex.org/S4387291118",
@@ -156,7 +156,7 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 275,
+   "found": 270,
    "kept": 89,
    "error": null,
    "results_per_phrase": {
@@ -173,12 +173,12 @@
     "change cynicism": 0,
     "organizational change": 25,
     "change management": 25,
-    "change fatigue": 9,
+    "change fatigue": 8,
     "psychological safety": 25,
     "technostress": 25,
     "AI adoption employees": 0,
     "attitudes toward AI": 25,
-    "AI acceptance": 23,
+    "AI acceptance": 20,
     "technology acceptance employees": 0,
     "change leadership": 6,
     "transformational leadership": 25,
@@ -186,13 +186,13 @@
     "remote work": 25,
     "hybrid work": 16,
     "reskilling": 18,
-    "upskilling": 25,
+    "upskilling": 24,
     "job redesign": 0,
     "nudge": 25,
     "status quo bias": 0,
-    "loss aversion": 19
+    "loss aversion": 18
    },
-   "dropped_low_h_index": 128,
+   "dropped_low_h_index": 127,
    "min_h_index": 30,
    "newest_item": "2026-12-31T00:00:00Z",
    "stale": false
@@ -202,12 +202,12 @@
    "name": "Philippine research search",
    "layer": "research",
    "ok": true,
-   "found": 60,
-   "kept": 7,
+   "found": 59,
+   "kept": 5,
    "error": null,
    "results_per_phrase": {
     "employees": 18,
-    "workplace": 11,
+    "workplace": 10,
     "organizational": 25,
     "work engagement": 0,
     "burnout": 2,
@@ -238,11 +238,10 @@
    "id": "nber",
    "name": "NBER Working Papers",
    "layer": "preprint",
-   "ok": true,
-   "found": 25,
-   "kept": 1,
-   "error": null,
-   "feed_used": "https://back.nber.org/rss/new.xml"
+   "ok": false,
+   "found": 0,
+   "kept": 0,
+   "error": "https://back.nber.org/rss/new.xml: HTTP 503"
   },
   {
    "id": "oecd-sem",
@@ -310,7 +309,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-07T16:00:00Z",
+   "newest_item": "2026-12-08T00:41:00Z",
    "stale": false
   },
   {
@@ -322,7 +321,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-07T15:16:48Z",
+   "newest_item": "2026-12-08T07:33:59Z",
    "stale": false
   },
   {
@@ -334,7 +333,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-12-08T05:35:00Z",
+   "newest_item": "2026-12-08T14:27:16Z",
    "stale": false
   },
   {
@@ -358,7 +357,7 @@
    "kept": 3,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-07T18:08:42Z",
+   "newest_item": "2026-12-08T07:00:53Z",
    "stale": false
   },
   {
@@ -367,13 +366,13 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 5,
+   "kept": 4,
    "error": null,
    "feed_used": [
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-07T17:30:18Z",
+   "newest_item": "2026-12-08T07:00:54Z",
    "stale": false
   },
   {
@@ -385,7 +384,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-07T23:09:48Z",
+   "newest_item": "2026-12-08T06:52:29Z",
    "stale": false
   },
   {
@@ -406,10 +405,10 @@
    "layer": "news",
    "ok": true,
    "found": 20,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-07T23:17:57Z",
+   "newest_item": "2026-12-08T07:05:39Z",
    "stale": false
   },
   {
@@ -441,14 +440,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 19,
+   "found": 17,
    "kept": 0,
    "error": null,
    "feed_used": [
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-07T23:00:00Z",
+   "newest_item": "2026-12-08T07:28:41Z",
    "stale": false
   },
   {
@@ -457,13 +456,13 @@
    "layer": "news",
    "ok": true,
    "found": 30,
-   "kept": 2,
+   "kept": 1,
    "error": null,
    "feed_used": [
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-07T20:52:51Z",
+   "newest_item": "2026-12-08T07:40:22Z",
    "stale": false
   },
   {
@@ -475,17 +474,20 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-08T05:45:00Z",
+   "newest_item": "2026-12-08T15:43:03Z",
    "stale": false
   },
   {
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 7,
    "kept": 0,
-   "error": "no entries found (not a valid feed?)"
+   "error": null,
+   "feed_used": "https://www.sunstar.com.ph/feed",
+   "newest_item": "2026-12-08T06:45:47Z",
+   "stale": false
   },
   {
    "id": "malay-mail",
@@ -493,10 +495,10 @@
    "layer": "news",
    "ok": true,
    "found": 50,
-   "kept": 7,
+   "kept": 6,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-07T10:31:00Z",
+   "newest_item": "2026-12-08T07:21:00Z",
    "stale": false
   }
  ]

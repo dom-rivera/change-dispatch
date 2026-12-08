@@ -6,13 +6,32 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:20:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:44:32 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Ringgit gains against dollar on weaker US jobs data ahead of Fed meeting</title>
+      <link>https://www.malaymail.com/news/money/2026/12/08/ringgit-gains-against-dollar-on-weaker-us-jobs-data-ahead-of-fed-meeting/246394</link>
+      <guid isPermaLink="false">529b0bd7c46857da</guid>
+      <pubDate>Tue, 08 Dec 2026 07:44:32 GMT</pubDate>
+      <description>News · Malay Mail (Money) · Published Dec 8, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Japan's October real wage growth slowest since January</title>
+      <link>https://www.channelnewsasia.com/business/japans-october-real-wage-growth-slowest-january-6618776</link>
+      <guid isPermaLink="false">b5039821a6f2bf2d</guid>
+      <pubDate>Tue, 08 Dec 2026 07:44:32 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 7, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+    </item>
     <item>
       <title>Elon Musk’s Tesla and SpaceX end merger talks</title>
       <link>https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks</link>
@@ -615,28 +634,6 @@
       <description>News · BusinessWorld · Published Dec 3, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
       <category>News</category>
       <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>DICT, in charge of PH cybersecurity, called out for lack of data breach reports</title>
-      <link>https://www.rappler.com/technology/dict-called-out-lack-data-breach-reports-npc/</link>
-      <guid isPermaLink="false">b591c0a9c810c41e</guid>
-      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
-      <description>News · Rappler · Published Dec 3, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Victor Barreiro Jr.</dc:creator>
-    </item>
-    <item>
-      <title>Philippine labor productivity dips in third quarter</title>
-      <link>https://bworldonline.com/infographics/2026/12/03/798644/philippine-labor-productivity-dips-in-third-quarter/</link>
-      <guid isPermaLink="false">8ab2cef1b6457b12</guid>
-      <pubDate>Thu, 03 Dec 2026 21:35:05 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 3, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>CEDTyClea</dc:creator>
     </item>
