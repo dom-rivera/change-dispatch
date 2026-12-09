@@ -6,13 +6,33 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:47:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:57:33 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>CA confirms 3 cabinet secretaries</title>
+      <link>https://newsinfo.inquirer.net/2354702/ca-confirms-3-cabinet-secretaries</link>
+      <guid isPermaLink="false">7696750f504c19a4</guid>
+      <pubDate>Wed, 09 Dec 2026 07:57:33 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>postie</dc:creator>
+    </item>
+    <item>
+      <title>Only half of euro zone workers find AI useful, ECB poll shows</title>
+      <link>https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451</link>
+      <guid isPermaLink="false">57fff6031580fd2a</guid>
+      <pubDate>Wed, 09 Dec 2026 07:57:33 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 9, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+    </item>
     <item>
       <title>INQToday: Jobless Filipinos hit 3.02M; NBI arrests recruiter</title>
       <link>https://newsinfo.inquirer.net/2354843/inqtoday-jobless-filipinos-hit-3-02m-nbi-arrests-recruiter</link>
@@ -617,26 +637,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Jelo Ritzhie Mantaring</dc:creator>
-    </item>
-    <item>
-      <title>‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike</title>
-      <link>https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia</link>
-      <guid isPermaLink="false">2b258c92e68304da</guid>
-      <pubDate>Fri, 04 Dec 2026 18:25:47 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 4, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Francisco Dominguez</dc:creator>
-    </item>
-    <item>
-      <title>US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions</title>
-      <link>https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november</link>
-      <guid isPermaLink="false">cc2a53070d20d9ef</guid>
-      <pubDate>Fri, 04 Dec 2026 18:25:47 GMT</pubDate>
-      <description>News · The Guardian (Business) · Published Dec 4, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Gaya Gupta</dc:creator>
     </item>
   </channel>
 </rss>

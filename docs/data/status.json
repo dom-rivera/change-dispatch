@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T06:47:56Z",
+ "generated": "2026-12-09T07:57:33Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -241,7 +241,7 @@
    "ok": false,
    "found": 0,
    "kept": 0,
-   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7b906f4f2f90>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
+   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7d30aaafbb00>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
   },
   {
    "id": "oecd-sem",
@@ -321,7 +321,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-09T06:50:54Z",
+   "newest_item": "2026-12-09T06:57:40Z",
    "stale": false
   },
   {
@@ -384,7 +384,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-09T06:38:04Z",
+   "newest_item": "2026-12-09T07:55:27Z",
    "stale": false
   },
   {
@@ -405,10 +405,10 @@
    "layer": "news",
    "ok": true,
    "found": 20,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-09T06:36:48Z",
+   "newest_item": "2026-12-09T07:31:00Z",
    "stale": false
   },
   {
@@ -447,7 +447,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-09T06:15:01Z",
+   "newest_item": "2026-12-09T08:02:15Z",
    "stale": false
   },
   {
@@ -462,7 +462,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-09T06:34:43Z",
+   "newest_item": "2026-12-09T08:01:03Z",
    "stale": false
   },
   {
@@ -471,10 +471,10 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 1,
+   "kept": 2,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-09T14:34:00Z",
+   "newest_item": "2026-12-09T16:02:13Z",
    "stale": false
   },
   {
@@ -482,11 +482,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 15,
+   "found": 14,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-09T06:34:17Z",
+   "newest_item": "2026-12-09T07:43:49Z",
    "stale": false
   },
   {
@@ -495,10 +495,10 @@
    "layer": "news",
    "ok": true,
    "found": 50,
-   "kept": 7,
+   "kept": 6,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-09T02:07:00Z",
+   "newest_item": "2026-12-09T07:06:00Z",
    "stale": false
   }
  ]
