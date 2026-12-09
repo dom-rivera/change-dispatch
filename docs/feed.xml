@@ -6,13 +6,78 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:35:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:47:56 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>INQToday: Jobless Filipinos hit 3.02M; NBI arrests recruiter</title>
+      <link>https://newsinfo.inquirer.net/2354843/inqtoday-jobless-filipinos-hit-3-02m-nbi-arrests-recruiter</link>
+      <guid isPermaLink="false">140fee60af065407</guid>
+      <pubDate>Wed, 09 Dec 2026 06:47:56 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>jbarrion</dc:creator>
+    </item>
+    <item>
+      <title>Jobless Filipinos hit 3.02M in October</title>
+      <link>https://business.inquirer.net/625523/jobless-filipinos-hit-3-02m-in-october</link>
+      <guid isPermaLink="false">6af44efd18bb01cf</guid>
+      <pubDate>Wed, 09 Dec 2026 06:47:56 GMT</pubDate>
+      <description>News · Inquirer Business · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>jbarrion</dc:creator>
+    </item>
+    <item>
+      <title>What would AI look like if it were built around the Filipino value of ‘pakikipagkapwa’?</title>
+      <link>https://www.rappler.com/brandrap/gcash-artificial-intelligence-framework-kapwa-by-design/</link>
+      <guid isPermaLink="false">a9001c2ab2682ef4</guid>
+      <pubDate>Wed, 09 Dec 2026 06:47:56 GMT</pubDate>
+      <description>News · Rappler · Published Dec 9, 2026 · Free to read. Topics: Organizational change, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Organizational change</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>BrandRap Team</dc:creator>
+    </item>
+    <item>
+      <title>Philippine jobless rate rises to 5.7% in October</title>
+      <link>https://bworldonline.com/top-stories/2026/12/09/799702/philippine-jobless-rate-rises-to-5-7-in-october/</link>
+      <guid isPermaLink="false">67479e8100989479</guid>
+      <pubDate>Wed, 09 Dec 2026 06:47:56 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>LockEnthwaIt4</dc:creator>
+    </item>
+    <item>
+      <title>Unemployment rises to 5.7% in October as agri, manufacturing shed jobs</title>
+      <link>https://www.rappler.com/business/unemployment-rate-philippines-october-2026/</link>
+      <guid isPermaLink="false">096c99809ab33c01</guid>
+      <pubDate>Wed, 09 Dec 2026 06:47:56 GMT</pubDate>
+      <description>News · Rappler · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Lance Spencer Yu</dc:creator>
+    </item>
+    <item>
+      <title>Jobless Filipinos rose to 3.02M in October 2026, unemployment rate at 5.7% --PSA</title>
+      <link>https://www.gmanetwork.com/news/money/economy/1012075/jobless-filipinos-rose-to-3-02m-in-october-2026-unemployment-rate-at-5-7/story/</link>
+      <guid isPermaLink="false">d3102d1f97f48491</guid>
+      <pubDate>Wed, 09 Dec 2026 06:47:56 GMT</pubDate>
+      <description>News · GMA News · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
     <item>
       <title>Nobel laureates urge AI lab employees to define limits of AI development</title>
       <link>https://www.channelnewsasia.com/business/nobel-laureates-urge-ai-lab-employees-define-limits-ai-development-6641816</link>
@@ -58,7 +123,7 @@
       <link>https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report</link>
       <guid isPermaLink="false">146937541112c246</guid>
       <pubDate>Tue, 08 Dec 2026 21:35:58 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 8, 2026 · Free to read. Topics: AI at work.</description>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 8, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Michael Sainato</dc:creator>
@@ -572,66 +637,6 @@
       <category>News</category>
       <category>Labor economics</category>
       <dc:creator>Gaya Gupta</dc:creator>
-    </item>
-    <item>
-      <title>Online travel agency AirAsia Move to cut up to 30% of staff, sources say</title>
-      <link>https://www.channelnewsasia.com/business/airasia-move-job-cuts-6604921</link>
-      <guid isPermaLink="false">ce12514a8aa2ec5f</guid>
-      <pubDate>Fri, 04 Dec 2026 18:25:47 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 4, 2026 · Free to read. Topics: Organizational change.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-    </item>
-    <item>
-      <title>Ringgit ends lower against US dollar as cautious sentiment persists ahead of FOMC meeting</title>
-      <link>https://www.malaymail.com/news/money/2026/12/04/ringgit-ends-lower-against-us-dollar-as-cautious-sentiment-persists-ahead-of-fomc-meeting/245977</link>
-      <guid isPermaLink="false">08d48dfa7d8d2a5c</guid>
-      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
-      <description>News · Malay Mail (Money) · Published Dec 4, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Cebu BPO workers get AI skills boost</title>
-      <link>https://www.sunstar.com.ph/cebu/cebu-bpo-workers-get-ai-skills-boost</link>
-      <guid isPermaLink="false">4faf8fa50275530b</guid>
-      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
-      <description>News · SunStar · Published Dec 4, 2026 · Free to read. Topics: Future of work, AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Future of work</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Katlene O. Cacho</dc:creator>
-    </item>
-    <item>
-      <title>AI adoption could boost euro zone productivity sharply, ECB's Vujcic says</title>
-      <link>https://www.channelnewsasia.com/business/ai-adoption-could-boost-euro-zone-productivity-sharply-ecbs-vujcic-says-6604621</link>
-      <guid isPermaLink="false">6b9671defe1a0657</guid>
-      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 4, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-    </item>
-    <item>
-      <title>Stocks struggle as cyber and AI fears hit sentiment ahead of payrolls data</title>
-      <link>https://www.channelnewsasia.com/business/stocks-struggle-cyber-and-ai-fears-hit-sentiment-ahead-payrolls-data-6603886</link>
-      <guid isPermaLink="false">be8d1dfa17c5b744</guid>
-      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 4, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-    </item>
-    <item>
-      <title>Acceptance of artificial intelligence techniques for evaluating mind maps by secondary and higher education teachers in the Moroccan context</title>
-      <link>https://link.springer.com/content/pdf/10.1007/s44217-026-02533-3.pdf</link>
-      <guid isPermaLink="false">192bf6a6e9281f92</guid>
-      <pubDate>Fri, 04 Dec 2026 11:04:53 GMT</pubDate>
-      <description>Peer-reviewed · Discover Education · Published Dec 3, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Openness to change</category>
-      <category>AI at work</category>
-      <dc:creator>Safa Boukhari, Mohamed Radid, Mounir Sadiq, Ghizlane Chemsi</dc:creator>
     </item>
   </channel>
 </rss>

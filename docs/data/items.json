@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T21:35:58Z",
- "count": 557,
+ "generated": "2026-12-09T06:47:56Z",
+ "count": 563,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,196 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "140fee60af065407",
+   "title": "INQToday: Jobless Filipinos hit 3.02M; NBI arrests recruiter",
+   "url": "https://newsinfo.inquirer.net/2354843/inqtoday-jobless-filipinos-hit-3-02m-nbi-arrests-recruiter",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T14:22:12Z",
+   "first_seen": "2026-12-09T06:47:56Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "jobless",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "jbarrion"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "6af44efd18bb01cf",
+   "title": "Jobless Filipinos hit 3.02M in October",
+   "url": "https://business.inquirer.net/625523/jobless-filipinos-hit-3-02m-in-october",
+   "source": "Inquirer Business",
+   "source_id": "inquirer-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T10:59:09Z",
+   "first_seen": "2026-12-09T06:47:56Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "jobless",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "jbarrion"
+    ],
+    "container": "Inquirer Business"
+   }
+  },
+  {
+   "id": "a9001c2ab2682ef4",
+   "title": "What would AI look like if it were built around the Filipino value of ‘pakikipagkapwa’?",
+   "url": "https://www.rappler.com/brandrap/gcash-artificial-intelligence-framework-kapwa-by-design/",
+   "source": "Rappler",
+   "source_id": "rappler",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T05:36:57Z",
+   "first_seen": "2026-12-09T06:47:56Z",
+   "window_days": 7,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "BrandRap Team"
+    ],
+    "container": "Rappler"
+   }
+  },
+  {
+   "id": "67479e8100989479",
+   "title": "Philippine jobless rate rises to 5.7% in October",
+   "url": "https://bworldonline.com/top-stories/2026/12/09/799702/philippine-jobless-rate-rises-to-5-7-in-october/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T03:07:30Z",
+   "first_seen": "2026-12-09T06:47:56Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "jobless",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "LockEnthwaIt4"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "096c99809ab33c01",
+   "title": "Unemployment rises to 5.7% in October as agri, manufacturing shed jobs",
+   "url": "https://www.rappler.com/business/unemployment-rate-philippines-october-2026/",
+   "source": "Rappler",
+   "source_id": "rappler",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T02:52:51Z",
+   "first_seen": "2026-12-09T06:47:56Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Lance Spencer Yu"
+    ],
+    "container": "Rappler"
+   }
+  },
+  {
+   "id": "d3102d1f97f48491",
+   "title": "Jobless Filipinos rose to 3.02M in October 2026, unemployment rate at 5.7% --PSA",
+   "url": "https://www.gmanetwork.com/news/money/economy/1012075/jobless-filipinos-rose-to-3-02m-in-october-2026-unemployment-rate-at-5-7/story/",
+   "source": "GMA News",
+   "source_id": "gma-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T01:26:22Z",
+   "first_seen": "2026-12-09T06:47:56Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "jobless",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "GMA News",
+    "authors": []
+   }
+  },
   {
    "id": "2d9feb82d71dbc90",
    "title": "Nobel laureates urge AI lab employees to define limits of AI development",
@@ -196,8 +386,8 @@
    "id": "146937541112c246",
    "title": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
    "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
-   "source": "The Guardian (Technology)",
-   "source_id": "guardian-technology",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
    "layer": "news",
    "type": "News",
    "published": "2026-12-08T14:00:41Z",
