@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T07:57:33Z",
- "count": 565,
+ "generated": "2026-12-09T14:52:51Z",
+ "count": 574,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,42 @@
  },
  "items": [
   {
+   "id": "910af939321c7720",
+   "title": "Digital transformation and maturity levels of Turkish container ports",
+   "url": "https://www.emerald.com/mabr/article-pdf/doi/10.1108/MABR-10-2025-0108/12031687/mabr-10-2025-0108en.pdf",
+   "source": "Maritime Business Review",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-09T14:52:51Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ömer CANBAZ",
+     "Murat YORULMAZ"
+    ],
+    "container": "Maritime Business Review",
+    "first_page": "1",
+    "last_page": "25",
+    "doi": "https://doi.org/10.1108/mabr-10-2025-0108"
+   }
+  },
+  {
    "id": "7696750f504c19a4",
    "title": "CA confirms 3 cabinet secretaries",
    "url": "https://newsinfo.inquirer.net/2354702/ca-confirms-3-cabinet-secretaries",
@@ -98,6 +134,38 @@
      "postie"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "c019b2654075fa03",
+   "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T14:30:17Z",
+   "first_seen": "2026-12-09T14:52:51Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Reuters"
+    ],
+    "container": "The Guardian"
    }
   },
   {
@@ -133,6 +201,164 @@
    }
   },
   {
+   "id": "2b2ae8bbceabd5c7",
+   "title": "Philippine jobless rate rises to 3-month high in October",
+   "url": "https://bworldonline.com/top-stories/2026/12/09/799879/philippine-jobless-rate-rises-to-3-month-high-in-october/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T13:24:30Z",
+   "first_seen": "2026-12-09T14:52:51Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "jobless",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "938834b619e580b1",
+   "title": "Unemployment climbs to 5.7%, nearing 4-year high",
+   "url": "https://www.philstar.com/business/2026/12/09/2575699/unemployment-climbs-57-nearing-4-year-high",
+   "source": "Philstar Business",
+   "source_id": "philstar-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T13:16:00Z",
+   "first_seen": "2026-12-09T14:52:51Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Alyana Uy"
+    ],
+    "container": "Philstar Business"
+   }
+  },
+  {
+   "id": "3e568c9f57c69bc3",
+   "title": "House panel conditionally approves proposed TESDA department",
+   "url": "https://bworldonline.com/the-nation/2026/12/09/799901/house-panel-conditionally-approves-proposed-tesda-department/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T12:58:34Z",
+   "first_seen": "2026-12-09T14:52:51Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "tesda",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "2feb8912eb838ada",
+   "title": "Philippine unemployment rises in October",
+   "url": "https://bworldonline.com/infographics/2026/12/09/799751/philippine-unemployment-rises-in-october/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T12:00:01Z",
+   "first_seen": "2026-12-09T14:52:51Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "33e0e2e652b78af5",
+   "title": "L&G confirms it will lose more than 300 staff",
+   "url": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News (Business)",
+   "source_id": "bbc-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T11:17:27Z",
+   "first_seen": "2026-12-09T14:52:51Z",
+   "window_days": 7,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "job cuts",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "BBC News",
+    "authors": []
+   }
+  },
+  {
    "id": "6af44efd18bb01cf",
    "title": "Jobless Filipinos hit 3.02M in October",
    "url": "https://business.inquirer.net/625523/jobless-filipinos-hit-3-02m-in-october",
@@ -162,6 +388,36 @@
      "jbarrion"
     ],
     "container": "Inquirer Business"
+   }
+  },
+  {
+   "id": "2c6fc00b1e34ea6f",
+   "title": "Not the kind of ‘Wrapped’ employees wanted: Spotify slashes 5pc of global staff",
+   "url": "https://www.malaymail.com/news/money/2026/12/09/not-the-kind-of-wrapped-employees-wanted-spotify-slashes-5pc-of-global-staff/246578",
+   "source": "Malay Mail (Money)",
+   "source_id": "malay-mail",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T08:06:00Z",
+   "first_seen": "2026-12-09T14:52:51Z",
+   "window_days": 7,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "slashes",
+     "kind": "news",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "Malay Mail",
+    "authors": []
    }
   },
   {
@@ -534,6 +790,53 @@
     "kind": "news",
     "container": "Malay Mail",
     "authors": []
+   }
+  },
+  {
+   "id": "9a755bea5f2048ef",
+   "title": "Beyond Compliance: How Transformational Leadership and Supervision Shape LPDP Awardees' Academic Performance through Satisfaction",
+   "url": "https://f1000research.com/articles/15-2032/pdf",
+   "source": "F1000Research",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-09T14:52:51Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Aulia Riski",
+     "Rino Rino",
+     "Novebri Novebri",
+     "Nia Kurnia",
+     "Zainuddin Latuconsina",
+     "Elna Marsye Pattinaja",
+     "Maria Regina Nansi",
+     "Jamaluddin Jamaluddin",
+     "Nurjannah Nurjannah",
+     "Yosefina Uge Lawe",
+     "Kasmalinda Kasmalinda",
+     "Sri Rahayu Retnowulan",
+     "Suci Indah Putri"
+    ],
+    "container": "F1000Research",
+    "volume": "15",
+    "first_page": "2032",
+    "doi": "https://doi.org/10.12688/f1000research.195418.1"
    }
   },
   {
@@ -1207,7 +1510,7 @@
   {
    "id": "14c44384f2a49c8f",
    "title": "Implementation of Outcome-Based Education (OBE): Analyzing Organizational Change Readiness in Islamic Higher Education Institutions",
-   "url": "https://doi.org/10.31538/ndhq.v11i3.460",
+   "url": "http://nidhomulhaq.uacmjk.ac.id/index.php/ndh/article/download/460/190",
    "source": "Nidhomul Haq Jurnal Manajemen Pendidikan Islam",
    "source_id": "core-search",
    "layer": "research",
@@ -1491,7 +1794,7 @@
   {
    "id": "8b06cb1874ffb6c3",
    "title": "Understanding AI Use at Work: Trust, User Experience, and Basic Psychological Needs in U.S. and Chinese Workers",
-   "url": "https://doi.org/10.3390/bs16122340",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2340/pdf",
    "source": "Behavioral Sciences",
    "source_id": "core-search",
    "layer": "research",
@@ -1756,8 +2059,8 @@
    "id": "2b258c92e68304da",
    "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
    "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
-   "source": "The Guardian (Work & careers)",
-   "source_id": "guardian-work",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
    "layer": "news",
    "type": "News",
    "published": "2026-12-04T14:00:56Z",
@@ -7843,6 +8146,7 @@
     "container": "Frontiers in Psychology",
     "volume": "17",
     "first_page": "1931597",
+    "last_page": "1931597",
     "doi": "https://doi.org/10.3389/fpsyg.2026.1931597"
    }
   },
@@ -10249,50 +10553,6 @@
    }
   },
   {
-   "id": "cdecbecbb0ec4399",
-   "title": "Effect of change management practices on organizational performance in the Ethiopian public sector: Employee engagement as mediator, E-governance as moderator",
-   "url": "https://doi.org/10.1016/j.ssaho.2026.103959",
-   "source": "Social Sciences & Humanities Open",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-16T00:00:00Z",
-   "first_seen": "2026-11-17T18:46:45Z",
-   "window_days": 60,
-   "topics": [
-    "change-management",
-    "well-being"
-   ],
-   "why": {
-    "change-management": {
-     "phrase": "change management",
-     "kind": "strong",
-     "in_title": true
-    },
-    "well-being": {
-     "phrase": "employee engagement",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Abraham Asaro Hante",
-     "Zerihun Kinde Alemu",
-     "Baymot Tadesse Naro"
-    ],
-    "container": "Social Sciences & Humanities Open",
-    "volume": "14",
-    "first_page": "103959",
-    "last_page": "103959",
-    "doi": "https://doi.org/10.1016/j.ssaho.2026.103959"
-   }
-  },
-  {
    "id": "679b879e078dec17",
    "title": "Workforce reskilling and training-finance optimization for Laem Chabang Port Phase 3: a scenario-based MILP framework",
    "url": "https://www.nature.com/articles/s41599-026-09549-y_reference.pdf",
@@ -10391,6 +10651,50 @@
     ],
     "container": "OECD social employment and migration working papers",
     "doi": "https://doi.org/10.1787/e3e6068f-en"
+   }
+  },
+  {
+   "id": "cdecbecbb0ec4399",
+   "title": "Effect of change management practices on organizational performance in the Ethiopian public sector: Employee engagement as mediator, E-governance as moderator",
+   "url": "https://doi.org/10.1016/j.ssaho.2026.103959",
+   "source": "Social Sciences & Humanities Open",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-16T00:00:00Z",
+   "first_seen": "2026-11-17T18:46:45Z",
+   "window_days": 60,
+   "topics": [
+    "change-management",
+    "well-being"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "change management",
+     "kind": "strong",
+     "in_title": true
+    },
+    "well-being": {
+     "phrase": "employee engagement",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Abraham Asaro Hante",
+     "Zerihun Kinde Alemu",
+     "Baymot Tadesse Naro"
+    ],
+    "container": "Social Sciences & Humanities Open",
+    "volume": "14",
+    "first_page": "103959",
+    "last_page": "103959",
+    "doi": "https://doi.org/10.1016/j.ssaho.2026.103959"
    }
   },
   {
@@ -15983,6 +16287,39 @@
    }
   },
   {
+   "id": "0d7e6c8a1ff1ad1b",
+   "title": "Quiet coping and mental health disclosure among university employees in the Philippines",
+   "url": "https://www.nature.com/articles/s41598-026-74347-0_reference.pdf",
+   "source": "Scientific Reports",
+   "source_id": "ph-research",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-10-28T00:00:00Z",
+   "first_seen": "2026-11-10T05:10:30Z",
+   "window_days": 90,
+   "topics": [
+    "well-being"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "mental health",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Brix Mirote"
+    ],
+    "container": "Scientific Reports",
+    "doi": "https://doi.org/10.1038/s41598-026-74347-0"
+   }
+  },
+  {
    "id": "7bf1284a0cfb032e",
    "title": "Telework Agreements, Spatial Autonomy and Decent Work in the Hospitality Workforce",
    "url": "https://doi.org/10.3390/socsci15110745",
@@ -16016,39 +16353,6 @@
     "issue": "11",
     "first_page": "745",
     "doi": "https://doi.org/10.3390/socsci15110745"
-   }
-  },
-  {
-   "id": "0d7e6c8a1ff1ad1b",
-   "title": "Quiet coping and mental health disclosure among university employees in the Philippines",
-   "url": "https://www.nature.com/articles/s41598-026-74347-0_reference.pdf",
-   "source": "Scientific Reports",
-   "source_id": "ph-research",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-10-28T00:00:00Z",
-   "first_seen": "2026-11-10T05:10:30Z",
-   "window_days": 90,
-   "topics": [
-    "well-being"
-   ],
-   "why": {
-    "well-being": {
-     "phrase": "mental health",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Brix Mirote"
-    ],
-    "container": "Scientific Reports",
-    "doi": "https://doi.org/10.1038/s41598-026-74347-0"
    }
   },
   {
@@ -16205,6 +16509,40 @@
    }
   },
   {
+   "id": "c43061d26f791434",
+   "title": "New Hybrid Work and Gendered Domestic Responsibilities in Sweden: Equalizer or Reinforcer?",
+   "url": "https://tidsskrift.dk/njwls/article/download/172211/212567",
+   "source": "Nordic Journal of Working Life Studies",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-10-27T00:00:00Z",
+   "first_seen": "2026-11-10T04:01:12Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "hybrid work",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Bertil Vilhelmson",
+     "Eva Thulin"
+    ],
+    "container": "Nordic Journal of Working Life Studies",
+    "doi": "https://doi.org/10.18291/njwls.172211"
+   }
+  },
+  {
    "id": "66c853f4f21454b1",
    "title": "Digital Fatigue, Workforce Readiness, and Medication Safety: A Systems Perspective for Pharmacy Education",
    "url": "https://doi.org/10.3390/pharmacy14080157",
@@ -16246,40 +16584,6 @@
     "issue": "8",
     "first_page": "157",
     "doi": "https://doi.org/10.3390/pharmacy14080157"
-   }
-  },
-  {
-   "id": "c43061d26f791434",
-   "title": "New Hybrid Work and Gendered Domestic Responsibilities in Sweden: Equalizer or Reinforcer?",
-   "url": "https://tidsskrift.dk/njwls/article/download/172211/212567",
-   "source": "Nordic Journal of Working Life Studies",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-10-27T00:00:00Z",
-   "first_seen": "2026-11-10T04:01:12Z",
-   "window_days": 60,
-   "topics": [
-    "future-of-work"
-   ],
-   "why": {
-    "future-of-work": {
-     "phrase": "hybrid work",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Bertil Vilhelmson",
-     "Eva Thulin"
-    ],
-    "container": "Nordic Journal of Working Life Studies",
-    "doi": "https://doi.org/10.18291/njwls.172211"
    }
   },
   {
@@ -17760,7 +18064,7 @@
   {
    "id": "be6273eebc038b44",
    "title": "The Logic of Appropriateness in OD: Perceived Publicness as an Institutional Change Mechanism",
-   "url": "https://doi.org/10.1177/00218863261498071",
+   "url": "https://journals.sagepub.com/doi/pdf/10.1177/00218863261498071",
    "source": "Journal of Applied Behavioral Science",
    "source_id": "jabs",
    "layer": "research",
