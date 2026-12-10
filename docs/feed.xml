@@ -6,13 +6,46 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:34:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:52:01 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Central Luzon minimum wage earners to get P45 hike on Dec. 30</title>
+      <link>https://newsinfo.inquirer.net/2355869/central-luzon-minimum-wage-earners-to-get-p45-hike-on-dec-30</link>
+      <guid isPermaLink="false">fa4d8d529a03301b</guid>
+      <pubDate>Thu, 10 Dec 2026 16:52:01 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 10, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>cbuban</dc:creator>
+    </item>
+    <item>
+      <title>Central Visayas jobless rate hits 6.3%</title>
+      <link>https://www.sunstar.com.ph/cebu/central-visayas-jobless-rate-hits-63</link>
+      <guid isPermaLink="false">b07d6e43f185d8fa</guid>
+      <pubDate>Thu, 10 Dec 2026 16:52:01 GMT</pubDate>
+      <description>News · SunStar · Published Dec 10, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Katlene O. Cacho</dc:creator>
+    </item>
+    <item>
+      <title>Wobbly legs</title>
+      <link>https://www.philstar.com/business/2026/12/10/2575944/wobbly-legs</link>
+      <guid isPermaLink="false">13750819c04b43cb</guid>
+      <pubDate>Thu, 10 Dec 2026 16:52:01 GMT</pubDate>
+      <description>News · Philstar Business · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Boo Chanco</dc:creator>
+    </item>
     <item>
       <title>Indian central bank issues guidelines on financial sector AI adoption</title>
       <link>https://www.channelnewsasia.com/business/indian-central-bank-issues-guidelines-financial-sector-ai-adoption-6694496</link>
@@ -595,38 +628,6 @@
       <category>Employee well-being</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Erika Mioten</dc:creator>
-    </item>
-    <item>
-      <title>Biggest UK employers warn of jobs market slowdown amid concerns over economy</title>
-      <link>https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy</link>
-      <guid isPermaLink="false">b910ff7777860ea8</guid>
-      <pubDate>Mon, 07 Dec 2026 11:33:57 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 7, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Richard Partington</dc:creator>
-    </item>
-    <item>
-      <title>Dole reminds employers of pay rules for Dec. 8 special non-working day</title>
-      <link>https://newsinfo.inquirer.net/2353218/dole-reminds-employers-of-pay-rules-for-dec-8-special-non-working-day</link>
-      <guid isPermaLink="false">86db39e6ca6e149e</guid>
-      <pubDate>Mon, 07 Dec 2026 03:32:48 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>postie</dc:creator>
-    </item>
-    <item>
-      <title>Dole: Workers to get 130% pay for work on Dec. 8 holiday</title>
-      <link>https://www.sunstar.com.ph/cebu/dole-workers-to-get-130-pay-for-work-on-dec-8-holiday</link>
-      <guid isPermaLink="false">29bfbc05f623f579</guid>
-      <pubDate>Mon, 07 Dec 2026 03:32:48 GMT</pubDate>
-      <description>News · SunStar · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Denise Mae P. Codis</dc:creator>
     </item>
   </channel>
 </rss>
