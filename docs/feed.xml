@@ -6,13 +6,101 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:23:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:27:44 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Employee behavioral responses to digital transformation in hospitality</title>
+      <link>https://www.emerald.com/ihr/article-pdf/doi/10.1108/IHR-06-2026-0056/12033097/ihr-06-2026-0056en.pdf</link>
+      <guid isPermaLink="false">7a9cf5e655950593</guid>
+      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
+      <description>Peer-reviewed · International Hospitality Review · Published Dec 11, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>Peer-reviewed</category>
+      <category>Organizational change</category>
+      <dc:creator>Evangelia Z. Mavraki, Irini Dimou</dc:creator>
+    </item>
+    <item>
+      <title>OWWA chief bats for new law against online, cross-border recruitment</title>
+      <link>https://newsinfo.inquirer.net/2355718/owwa-chief-bats-for-new-law-against-online-cross-border-recruitment</link>
+      <guid isPermaLink="false">87949d4c241f85bd</guid>
+      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 10, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>jvicente</dc:creator>
+    </item>
+    <item>
+      <title>Worried by AI data collectors, South Korean publishers team up to negotiate book deals</title>
+      <link>https://www.channelnewsasia.com/business/worried-ai-data-collectors-south-korean-publishers-team-up-negotiate-book-deals-6679706</link>
+      <guid isPermaLink="false">7cf8888941ac15f9</guid>
+      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 10, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+    </item>
+    <item>
+      <title>Unemployment insurance websites down in several US states after suspected cyberattack</title>
+      <link>https://www.channelnewsasia.com/business/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack-6671601</link>
+      <guid isPermaLink="false">fb518cc018c7cbab</guid>
+      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 10, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+    </item>
+    <item>
+      <title>AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves</title>
+      <link>https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711</link>
+      <guid isPermaLink="false">c115b4d5eb84526c</guid>
+      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
+      <description>Expert analysis · The Conversation · Published Dec 10, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Expert analysis</category>
+      <category>AI at work</category>
+      <dc:creator>Abu Barkat ullah (Barkat), Associate Professor of Cyber Security, University of Canberra, Mohiuddin Ahmed, Associate Professor, Adelaide University</dc:creator>
+    </item>
+    <item>
+      <title>AI attacks targeted at least 17 US states’ unemployment systems</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems</link>
+      <guid isPermaLink="false">cbc6a7c4c60fd33a</guid>
+      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 10, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Associated Press</dc:creator>
+    </item>
+    <item>
+      <title>Nscale to temporarily pause work at West Virginia AI campus over financing delays</title>
+      <link>https://www.channelnewsasia.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-6661581</link>
+      <guid isPermaLink="false">f3984d65a9b5bfdb</guid>
+      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 10, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+    </item>
+    <item>
+      <title>AI capabilities and digital transformation: the mediating role of learning from failures and the moderating role of cognitive style</title>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1999218/pdf</link>
+      <guid isPermaLink="false">ace310f2d7a7fb44</guid>
+      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 9, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>Peer-reviewed</category>
+      <category>Organizational change</category>
+      <dc:creator>Yongzhi Shi, Chaoyong Tang</dc:creator>
+    </item>
+    <item>
+      <title>A compartmental model of artificial intelligence-induced career anxiety dynamics among university students in Bangladesh</title>
+      <link>https://doi.org/10.1371/journal.pone.0356216</link>
+      <guid isPermaLink="false">a9b639d4e5c0362c</guid>
+      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
+      <description>Peer-reviewed · PLoS ONE · Published Dec 9, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <dc:creator>Haridas Kumar Das, Mili Saha, Goutam Saha</dc:creator>
+    </item>
     <item>
       <title>Jobless Filipinos breach 3M anew in October</title>
       <link>https://business.inquirer.net/625688/jobless-filipinos-breach-3m-anew-in-october</link>
@@ -540,103 +628,6 @@
       <category>News</category>
       <category>Labor economics</category>
       <dc:creator>Presented by Annie Kelly with Richard Adams; produced by Ruth Abrahams, Ivor Manley, May Robson, Ross Burns; executive producer Sami Kent</dc:creator>
-    </item>
-    <item>
-      <title>US NSA weighing restrictions on AI-powered cryptography work</title>
-      <link>https://bworldonline.com/technology/2026/12/07/799113/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/</link>
-      <guid isPermaLink="false">6e27247247f5491c</guid>
-      <pubDate>Mon, 07 Dec 2026 03:32:48 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 7, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>AgarWalEkwensi</dc:creator>
-    </item>
-    <item>
-      <title>Beyond tools: Strategic leaders must lead the full adoption of AI</title>
-      <link>https://business.inquirer.net/625080/beyond-tools-strategic-leaders-must-lead-the-full-adoption-of-ai</link>
-      <guid isPermaLink="false">76b23a561521e296</guid>
-      <pubDate>Sun, 06 Dec 2026 18:18:28 GMT</pubDate>
-      <description>News · Inquirer Business · Published Dec 7, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>NewsPublish</dc:creator>
-    </item>
-    <item>
-      <title>AI readiness held back by gaps in PHL employer guidance, access to training</title>
-      <link>https://bworldonline.com/economy/2026/12/06/798920/ai-readiness-held-back-by-gaps-in-phl-employer-guidance-access-to-training/</link>
-      <guid isPermaLink="false">06983c430b96f41f</guid>
-      <pubDate>Sun, 06 Dec 2026 18:18:28 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 6, 2026 · Free to read. Topics: Change readiness, AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Change readiness</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Artificial intelligence and workforce transformation in environmental management and sustainability sector in Africa</title>
-      <link>https://link.springer.com/content/pdf/10.1007/s44163-026-02934-1.pdf</link>
-      <guid isPermaLink="false">b2781be626251cb4</guid>
-      <pubDate>Sun, 06 Dec 2026 18:18:28 GMT</pubDate>
-      <description>Peer-reviewed · Discover Artificial Intelligence · Published Dec 5, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Richard Kwame Adom</dc:creator>
-    </item>
-    <item>
-      <title>Filipino values that inspire better ways of building and living</title>
-      <link>https://business.inquirer.net/624514/filipino-values-that-inspire-better-ways-of-building-and-living</link>
-      <guid isPermaLink="false">ba07b1ed18e368fe</guid>
-      <pubDate>Sun, 06 Dec 2026 10:23:29 GMT</pubDate>
-      <description>News · Inquirer Business · Published Dec 6, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>NewsPublish</dc:creator>
-    </item>
-    <item>
-      <title>As DepEd catches up with laptop distribution, teachers also seek AI training</title>
-      <link>https://www.rappler.com/philippines/deped-laptop-distribution-teachers-seek-artificial-intelligence-training/</link>
-      <guid isPermaLink="false">fb67fbccf697ac4d</guid>
-      <pubDate>Sun, 06 Dec 2026 10:23:29 GMT</pubDate>
-      <description>News · Rappler · Published Dec 6, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Jelo Ritzhie Mantaring</dc:creator>
-    </item>
-    <item>
-      <title>‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy</title>
-      <link>https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy</link>
-      <guid isPermaLink="false">0123339129903105</guid>
-      <pubDate>Sun, 06 Dec 2026 10:23:29 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 6, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Nicola Davis, Zoe Wood</dc:creator>
-    </item>
-    <item>
-      <title>As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris</title>
-      <link>https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence</link>
-      <guid isPermaLink="false">2bdd4de40c495561</guid>
-      <pubDate>Sun, 06 Dec 2026 10:23:29 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 6, 2026 · Free to read · Opinion. Topics: Behavioral economics.</description>
-      <category>News</category>
-      <category>Behavioral economics</category>
-      <dc:creator>John Harris</dc:creator>
-    </item>
-    <item>
-      <title>[Tech Thoughts] Stronger labor rights needed as AI upends work</title>
-      <link>https://www.rappler.com/technology/tech-thoughts-stronger-labor-rights-needed-ai-upends-work/</link>
-      <guid isPermaLink="false">27fb71471881ede8</guid>
-      <pubDate>Sun, 06 Dec 2026 10:23:29 GMT</pubDate>
-      <description>News · Rappler · Published Dec 6, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Victor Barreiro Jr.</dc:creator>
     </item>
   </channel>
 </rss>

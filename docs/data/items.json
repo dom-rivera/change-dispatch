@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T00:23:31Z",
- "count": 578,
+ "generated": "2026-12-10T10:27:44Z",
+ "count": 587,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,104 @@
  },
  "items": [
   {
+   "id": "7a9cf5e655950593",
+   "title": "Employee behavioral responses to digital transformation in hospitality",
+   "url": "https://www.emerald.com/ihr/article-pdf/doi/10.1108/IHR-06-2026-0056/12033097/ihr-06-2026-0056en.pdf",
+   "source": "International Hospitality Review",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-10T10:27:44Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Evangelia Z. Mavraki",
+     "Irini Dimou"
+    ],
+    "container": "International Hospitality Review",
+    "first_page": "1",
+    "last_page": "24",
+    "doi": "https://doi.org/10.1108/ihr-06-2026-0056"
+   }
+  },
+  {
+   "id": "87949d4c241f85bd",
+   "title": "OWWA chief bats for new law against online, cross-border recruitment",
+   "url": "https://newsinfo.inquirer.net/2355718/owwa-chief-bats-for-new-law-against-online-cross-border-recruitment",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-10T17:21:21Z",
+   "first_seen": "2026-12-10T10:27:44Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "ofws",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "jvicente"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "7cf8888941ac15f9",
+   "title": "Worried by AI data collectors, South Korean publishers team up to negotiate book deals",
+   "url": "https://www.channelnewsasia.com/business/worried-ai-data-collectors-south-korean-publishers-team-up-negotiate-book-deals-6679706",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-10T06:02:45Z",
+   "first_seen": "2026-12-10T10:27:44Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
+    "authors": []
+   }
+  },
+  {
    "id": "0e55f68014b58143",
    "title": "Jobless Filipinos breach 3M anew in October",
    "url": "https://business.inquirer.net/625688/jobless-filipinos-breach-3m-anew-in-october",
@@ -98,6 +196,135 @@
      "cbuban"
     ],
     "container": "Inquirer Business"
+   }
+  },
+  {
+   "id": "fb518cc018c7cbab",
+   "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+   "url": "https://www.channelnewsasia.com/business/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack-6671601",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-10T04:22:41Z",
+   "first_seen": "2026-12-10T10:27:44Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
+    "authors": []
+   }
+  },
+  {
+   "id": "c115b4d5eb84526c",
+   "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
+   "url": "https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711",
+   "source": "The Conversation",
+   "source_id": "the-conversation",
+   "layer": "analysis",
+   "type": "Expert analysis",
+   "published": "2026-12-10T02:18:32Z",
+   "first_seen": "2026-12-10T10:27:44Z",
+   "window_days": 30,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Abu Barkat ullah (Barkat)",
+     "Associate Professor of Cyber Security",
+     "University of Canberra",
+     "Mohiuddin Ahmed",
+     "Associate Professor",
+     "Adelaide University"
+    ],
+    "container": "The Conversation"
+   }
+  },
+  {
+   "id": "cbc6a7c4c60fd33a",
+   "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-10T02:11:31Z",
+   "first_seen": "2026-12-10T10:27:44Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Associated Press"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "f3984d65a9b5bfdb",
+   "title": "Nscale to temporarily pause work at West Virginia AI campus over financing delays",
+   "url": "https://www.channelnewsasia.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-6661581",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-10T01:23:11Z",
+   "first_seen": "2026-12-10T10:27:44Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
+    "authors": []
    }
   },
   {
@@ -705,6 +932,81 @@
     "kind": "news",
     "container": "GMA News",
     "authors": []
+   }
+  },
+  {
+   "id": "ace310f2d7a7fb44",
+   "title": "AI capabilities and digital transformation: the mediating role of learning from failures and the moderating role of cognitive style",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1999218/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-10T10:27:44Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Yongzhi Shi",
+     "Chaoyong Tang"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "1999218",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1999218"
+   }
+  },
+  {
+   "id": "a9b639d4e5c0362c",
+   "title": "A compartmental model of artificial intelligence-induced career anxiety dynamics among university students in Bangladesh",
+   "url": "https://doi.org/10.1371/journal.pone.0356216",
+   "source": "PLoS ONE",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-10T10:27:44Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Haridas Kumar Das",
+     "Mili Saha",
+     "Goutam Saha"
+    ],
+    "container": "PLoS ONE",
+    "volume": "21",
+    "issue": "12",
+    "first_page": "e0356216",
+    "last_page": "e0356216",
+    "doi": "https://doi.org/10.1371/journal.pone.0356216"
    }
   },
   {
@@ -8971,7 +9273,7 @@
   {
    "id": "fedf31fe4cc388fc",
    "title": "The Missing Five Minutes: Practitioner Lessons from Building Code Calm as Postcrisis Recovery Infrastructure",
-   "url": "https://doi.org/10.1177/00218863261508897",
+   "url": "https://journals.sagepub.com/doi/pdf/10.1177/00218863261508897",
    "source": "Journal of Applied Behavioral Science",
    "source_id": "jabs",
    "layer": "research",
