@@ -6,13 +6,22 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:27:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:34:29 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Indian central bank issues guidelines on financial sector AI adoption</title>
+      <link>https://www.channelnewsasia.com/business/indian-central-bank-issues-guidelines-financial-sector-ai-adoption-6694496</link>
+      <guid isPermaLink="false">4249f318dbed4e07</guid>
+      <pubDate>Thu, 10 Dec 2026 11:34:29 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 10, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+    </item>
     <item>
       <title>Employee behavioral responses to digital transformation in hospitality</title>
       <link>https://www.emerald.com/ihr/article-pdf/doi/10.1108/IHR-06-2026-0056/12033097/ihr-06-2026-0056en.pdf</link>
@@ -618,16 +627,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Denise Mae P. Codis</dc:creator>
-    </item>
-    <item>
-      <title>French out, AI in? What to teach kids in 2026 – podcast</title>
-      <link>https://www.theguardian.com/news/audio/2026/dec/07/french-out-ai-in-what-to-teach-kids-in-2026-podcast</link>
-      <guid isPermaLink="false">07c17a74d7e1e2df</guid>
-      <pubDate>Mon, 07 Dec 2026 03:32:48 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 7, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Presented by Annie Kelly with Richard Adams; produced by Ruth Abrahams, Ivor Manley, May Robson, Ross Burns; executive producer Sami Kent</dc:creator>
     </item>
   </channel>
 </rss>
