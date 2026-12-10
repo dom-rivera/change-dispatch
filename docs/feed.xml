@@ -6,13 +6,55 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:52:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:23:31 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Jobless Filipinos breach 3M anew in October</title>
+      <link>https://business.inquirer.net/625688/jobless-filipinos-breach-3m-anew-in-october</link>
+      <guid isPermaLink="false">0e55f68014b58143</guid>
+      <pubDate>Thu, 10 Dec 2026 00:23:31 GMT</pubDate>
+      <description>News · Inquirer Business · Published Dec 10, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>cbuban</dc:creator>
+    </item>
+    <item>
+      <title>More than half of Gen Z front-line workers say they plan to quit over AI frustrations</title>
+      <link>https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/</link>
+      <guid isPermaLink="false">cabf8043cd9bb6ca</guid>
+      <pubDate>Thu, 10 Dec 2026 00:23:31 GMT</pubDate>
+      <description>News · HR Dive · Published Dec 9, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Lara Ewen</dc:creator>
+    </item>
+    <item>
+      <title>About The Conversation U.S.’s new AI usage policy</title>
+      <link>https://theconversation.com/about-the-conversation-u-s-s-new-ai-usage-policy-298708</link>
+      <guid isPermaLink="false">44cce519c633896e</guid>
+      <pubDate>Thu, 10 Dec 2026 00:23:31 GMT</pubDate>
+      <description>Expert analysis · The Conversation · Published Dec 9, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Expert analysis</category>
+      <category>AI at work</category>
+      <dc:creator>Beth Daley, Executive, General Manager, The Conversation</dc:creator>
+    </item>
+    <item>
+      <title>Unemployment rate rises to 5.7% in October</title>
+      <link>https://www.philstar.com/business/2026/12/10/2575739/unemployment-rate-rises-57-october</link>
+      <guid isPermaLink="false">7ba14d1c3e4a7ed4</guid>
+      <pubDate>Thu, 10 Dec 2026 00:23:31 GMT</pubDate>
+      <description>News · Philstar Business · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Louella Desiderio</dc:creator>
+    </item>
     <item>
       <title>Digital transformation and maturity levels of Turkish container ports</title>
       <link>https://www.emerald.com/mabr/article-pdf/doi/10.1108/MABR-10-2025-0108/12031687/mabr-10-2025-0108en.pdf</link>
@@ -595,51 +637,6 @@
       <category>AI at work</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Victor Barreiro Jr.</dc:creator>
-    </item>
-    <item>
-      <title>Zamboanga Peninsula wage hike under review – DOLE</title>
-      <link>https://newsinfo.inquirer.net/2352710/zamboanga-peninsula-wage-hike-under-review-dole</link>
-      <guid isPermaLink="false">2b08eeaeef3e9b5b</guid>
-      <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 5, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>ggaviola</dc:creator>
-    </item>
-    <item>
-      <title>AI-Driven HRM Digitization, Compassionate Leadership, and Change Fatigue: The Mediating Role of Digital Well-Being</title>
-      <link>https://www.mdpi.com/2076-3387/16/12/609/pdf</link>
-      <guid isPermaLink="false">9ec981e8991369b2</guid>
-      <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
-      <description>Peer-reviewed · Administrative Sciences · Published Dec 4, 2026 · Free to read. Topics: Change management, Employee well-being, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Change management</category>
-      <category>Employee well-being</category>
-      <category>AI at work</category>
-      <dc:creator>Mohammad Bataineh</dc:creator>
-    </item>
-    <item>
-      <title>AI as a New Voice in the Multidisciplinary Team: An Interpretative Phenomenological Study of Interprofessional Collaboration in Mental Health Practice</title>
-      <link>https://www.mdpi.com/2039-4403/16/12/449/pdf</link>
-      <guid isPermaLink="false">39a3c476bb592b9a</guid>
-      <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
-      <description>Peer-reviewed · Nursing Reports · Published Dec 4, 2026 · Free to read. Topics: Employee well-being, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <category>AI at work</category>
-      <dc:creator>Hani Mohammed Alghamdi, Seham Mansour Alyousef, Sami Abdulrahman Alhamidi</dc:creator>
-    </item>
-    <item>
-      <title>Remote work practices and employee engagement in Jordanian telecommunications organizations: the moderating role of isolation level</title>
-      <link>https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2762435?needAccess=true</link>
-      <guid isPermaLink="false">7cb5791548bf98db</guid>
-      <pubDate>Sat, 05 Dec 2026 18:26:35 GMT</pubDate>
-      <description>Peer-reviewed · Cogent Business &amp; Management · Published Dec 4, 2026 · Free to read. Topics: Employee well-being, Future of work.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <category>Future of work</category>
-      <dc:creator>Ruba Kutieshat</dc:creator>
     </item>
   </channel>
 </rss>

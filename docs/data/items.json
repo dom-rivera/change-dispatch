@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T14:52:51Z",
- "count": 574,
+ "generated": "2026-12-10T00:23:31Z",
+ "count": 578,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,38 @@
  },
  "items": [
   {
+   "id": "0e55f68014b58143",
+   "title": "Jobless Filipinos breach 3M anew in October",
+   "url": "https://business.inquirer.net/625688/jobless-filipinos-breach-3m-anew-in-october",
+   "source": "Inquirer Business",
+   "source_id": "inquirer-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-10T05:40:00Z",
+   "first_seen": "2026-12-10T00:23:31Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "jobless",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "cbuban"
+    ],
+    "container": "Inquirer Business"
+   }
+  },
+  {
    "id": "910af939321c7720",
    "title": "Digital transformation and maturity levels of Turkish container ports",
    "url": "https://www.emerald.com/mabr/article-pdf/doi/10.1108/MABR-10-2025-0108/12031687/mabr-10-2025-0108en.pdf",
@@ -102,6 +134,105 @@
     "first_page": "1",
     "last_page": "25",
     "doi": "https://doi.org/10.1108/mabr-10-2025-0108"
+   }
+  },
+  {
+   "id": "cabf8043cd9bb6ca",
+   "title": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
+   "url": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/",
+   "source": "HR Dive",
+   "source_id": "hr-dive",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T19:02:00Z",
+   "first_seen": "2026-12-10T00:23:31Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Lara Ewen"
+    ],
+    "container": "HR Dive"
+   }
+  },
+  {
+   "id": "44cce519c633896e",
+   "title": "About The Conversation U.S.’s new AI usage policy",
+   "url": "https://theconversation.com/about-the-conversation-u-s-s-new-ai-usage-policy-298708",
+   "source": "The Conversation",
+   "source_id": "the-conversation",
+   "layer": "analysis",
+   "type": "Expert analysis",
+   "published": "2026-12-09T17:52:46Z",
+   "first_seen": "2026-12-10T00:23:31Z",
+   "window_days": 30,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai policy",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Beth Daley",
+     "Executive",
+     "General Manager",
+     "The Conversation"
+    ],
+    "container": "The Conversation"
+   }
+  },
+  {
+   "id": "7ba14d1c3e4a7ed4",
+   "title": "Unemployment rate rises to 5.7% in October",
+   "url": "https://www.philstar.com/business/2026/12/10/2575739/unemployment-rate-rises-57-october",
+   "source": "Philstar Business",
+   "source_id": "philstar-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T16:00:00Z",
+   "first_seen": "2026-12-10T00:23:31Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Louella Desiderio"
+    ],
+    "container": "Philstar Business"
    }
   },
   {
