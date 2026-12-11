@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T11:35:56Z",
+ "generated": "2026-12-11T12:20:28Z",
  "count": 600,
  "topics": [
   {
@@ -72,8 +72,8 @@
    "id": "43cc46385e1857f0",
    "title": "AI is about to bestow income inequality we’ve never seen before",
    "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-   "source": "The Guardian (Work & careers)",
-   "source_id": "guardian-work",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
    "layer": "news",
    "type": "News",
    "published": "2026-12-11T11:00:04Z",
