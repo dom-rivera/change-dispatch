@@ -6,13 +6,56 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:52:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:55:30 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Bill seeks triple pay for employees on Christmas, New Year duties</title>
+      <link>https://newsinfo.inquirer.net/2355966/bill-seeks-triple-pay-for-employees-working-on-christmas-new-year-duties</link>
+      <guid isPermaLink="false">5cb07eb6f3b09534</guid>
+      <pubDate>Fri, 11 Dec 2026 02:55:30 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 11, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>postie</dc:creator>
+    </item>
+    <item>
+      <title>Why AI rollouts stall before they scale: The 3Cs leaders often overlook</title>
+      <link>https://business.inquirer.net/625794/why-ai-rollouts-stall-before-they-scale-the-3cs-leaders-often-overlook</link>
+      <guid isPermaLink="false">bce3ba14d61b6777</guid>
+      <pubDate>Fri, 11 Dec 2026 02:55:30 GMT</pubDate>
+      <description>News · Inquirer Business · Published Dec 11, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>NewsPublish</dc:creator>
+    </item>
+    <item>
+      <title>El Niño, slowing industries likely factors in unemployment rise --DOLE</title>
+      <link>https://www.gmanetwork.com/news/money/economy/1012284/el-ni-o-slowing-industries-likely-factors-in-unemployment-rise-dole/story/</link>
+      <guid isPermaLink="false">f713d65b72b356ef</guid>
+      <pubDate>Fri, 11 Dec 2026 02:55:30 GMT</pubDate>
+      <description>News · GMA News · Published Dec 10, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Wobbly legs</title>
+      <link>https://www.philstar.com/business/2026/12/11/2575944/wobbly-legs</link>
+      <guid isPermaLink="false">4379b1ac0a5e564d</guid>
+      <pubDate>Fri, 11 Dec 2026 02:55:30 GMT</pubDate>
+      <description>News · Philstar Business · Published Dec 10, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Boo Chanco</dc:creator>
+    </item>
     <item>
       <title>Central Luzon minimum wage earners to get P45 hike on Dec. 30</title>
       <link>https://newsinfo.inquirer.net/2355869/central-luzon-minimum-wage-earners-to-get-p45-hike-on-dec-30</link>
@@ -34,17 +77,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Katlene O. Cacho</dc:creator>
-    </item>
-    <item>
-      <title>Wobbly legs</title>
-      <link>https://www.philstar.com/business/2026/12/10/2575944/wobbly-legs</link>
-      <guid isPermaLink="false">13750819c04b43cb</guid>
-      <pubDate>Thu, 10 Dec 2026 16:52:01 GMT</pubDate>
-      <description>News · Philstar Business · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Boo Chanco</dc:creator>
     </item>
     <item>
       <title>Indian central bank issues guidelines on financial sector AI adoption</title>
@@ -597,37 +629,6 @@
       <category>News</category>
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>‘No work, no pay’ policy for Dec. 8 – DOLE</title>
-      <link>https://www.sunstar.com.ph/manila/no-work-no-pay-policy-for-dec-8-dole</link>
-      <guid isPermaLink="false">f9c5ca888bc33a6f</guid>
-      <pubDate>Mon, 07 Dec 2026 11:33:57 GMT</pubDate>
-      <description>News · SunStar · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Philippine News Agency</dc:creator>
-    </item>
-    <item>
-      <title>CD Projekt RED plans to boost developer workforce to over 1,300 by end-2027</title>
-      <link>https://www.channelnewsasia.com/business/cd-projekt-red-plans-boost-developer-workforce-over-1300-end-2027-6612316</link>
-      <guid isPermaLink="false">2bc6f24a6a1ceb8b</guid>
-      <pubDate>Mon, 07 Dec 2026 11:33:57 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 7, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-    </item>
-    <item>
-      <title>BPI introduces Employee Banking Program to enhance employee financial well-being</title>
-      <link>https://bworldonline.com/spotlight/2026/12/07/799198/bpi-introduces-employee-banking-program-to-enhance-employee-financial-well-being/</link>
-      <guid isPermaLink="false">44117bb3118174fd</guid>
-      <pubDate>Mon, 07 Dec 2026 11:33:57 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 7, 2026 · Free to read. Topics: Employee well-being, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Employee well-being</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Erika Mioten</dc:creator>
     </item>
   </channel>
 </rss>
