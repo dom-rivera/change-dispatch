@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T12:20:28Z",
- "count": 600,
+ "generated": "2026-12-11T18:11:39Z",
+ "count": 604,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,11 +69,139 @@
  },
  "items": [
   {
+   "id": "210dcb06e04fff3b",
+   "title": "Waiting for a Christmas padala? Here’s how families can prepare to receive remittances through Metrobank",
+   "url": "https://business.inquirer.net/626014/waiting-for-a-christmas-padala-heres-how-families-can-prepare-to-receive-remittances-through-metrobank",
+   "source": "Inquirer Business",
+   "source_id": "inquirer-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-11T21:07:18Z",
+   "first_seen": "2026-12-11T18:11:39Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "overseas filipino workers",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "nstamaria"
+    ],
+    "container": "Inquirer Business"
+   }
+  },
+  {
+   "id": "c0fb019666013c11",
+   "title": "Davao City Peso targets more firms to hire senior citizens next year",
+   "url": "https://www.sunstar.com.ph/davao/local-news/davao-city-peso-targets-more-firms-to-hire-senior-citizens-next-year",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-11T18:05:34Z",
+   "first_seen": "2026-12-11T18:11:39Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "job fairs",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Sun Star Davao Digital"
+    ],
+    "container": "SunStar"
+   }
+  },
+  {
+   "id": "e1131b183556fd20",
+   "title": "AI cyberattacks have quickly become the norm – how they work and what can be done about them",
+   "url": "https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585",
+   "source": "The Conversation",
+   "source_id": "the-conversation",
+   "layer": "analysis",
+   "type": "Expert analysis",
+   "published": "2026-12-11T13:15:01Z",
+   "first_seen": "2026-12-11T18:11:39Z",
+   "window_days": 30,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Ahmed M. Hamza",
+     "Associate Teaching Professor of Computer Science",
+     "University of Colorado Boulder"
+    ],
+    "container": "The Conversation"
+   }
+  },
+  {
+   "id": "f572fa876c48986b",
+   "title": "OECD: Workplace AI use remains ‘shallow’ despite widespread personal adoption amid privacy concerns",
+   "url": "https://www.malaymail.com/news/money/2026/12/11/oecd-workplace-ai-use-remains-shallow-despite-widespread-personal-adoption-amid-privacy-concerns/246888",
+   "source": "Malay Mail (Money)",
+   "source_id": "malay-mail",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-11T13:00:00Z",
+   "first_seen": "2026-12-11T18:11:39Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "workplace ai",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "Malay Mail",
+    "authors": []
+   }
+  },
+  {
    "id": "43cc46385e1857f0",
    "title": "AI is about to bestow income inequality we’ve never seen before",
    "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-   "source": "The Guardian (Technology)",
-   "source_id": "guardian-technology",
+   "source": "The Guardian (Business)",
+   "source_id": "guardian-business",
    "layer": "news",
    "type": "News",
    "published": "2026-12-11T11:00:04Z",

@@ -6,7 +6,7 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:20:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:11:39 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
@@ -14,11 +14,53 @@
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
     <item>
+      <title>Waiting for a Christmas padala? Here’s how families can prepare to receive remittances through Metrobank</title>
+      <link>https://business.inquirer.net/626014/waiting-for-a-christmas-padala-heres-how-families-can-prepare-to-receive-remittances-through-metrobank</link>
+      <guid isPermaLink="false">210dcb06e04fff3b</guid>
+      <pubDate>Fri, 11 Dec 2026 18:11:39 GMT</pubDate>
+      <description>News · Inquirer Business · Published Dec 11, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>nstamaria</dc:creator>
+    </item>
+    <item>
+      <title>Davao City Peso targets more firms to hire senior citizens next year</title>
+      <link>https://www.sunstar.com.ph/davao/local-news/davao-city-peso-targets-more-firms-to-hire-senior-citizens-next-year</link>
+      <guid isPermaLink="false">c0fb019666013c11</guid>
+      <pubDate>Fri, 11 Dec 2026 18:11:39 GMT</pubDate>
+      <description>News · SunStar · Published Dec 11, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Sun Star Davao Digital</dc:creator>
+    </item>
+    <item>
+      <title>AI cyberattacks have quickly become the norm – how they work and what can be done about them</title>
+      <link>https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585</link>
+      <guid isPermaLink="false">e1131b183556fd20</guid>
+      <pubDate>Fri, 11 Dec 2026 18:11:39 GMT</pubDate>
+      <description>Expert analysis · The Conversation · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Expert analysis</category>
+      <category>AI at work</category>
+      <dc:creator>Ahmed M. Hamza, Associate Teaching Professor of Computer Science, University of Colorado Boulder</dc:creator>
+    </item>
+    <item>
+      <title>OECD: Workplace AI use remains ‘shallow’ despite widespread personal adoption amid privacy concerns</title>
+      <link>https://www.malaymail.com/news/money/2026/12/11/oecd-workplace-ai-use-remains-shallow-despite-widespread-personal-adoption-amid-privacy-concerns/246888</link>
+      <guid isPermaLink="false">f572fa876c48986b</guid>
+      <pubDate>Fri, 11 Dec 2026 18:11:39 GMT</pubDate>
+      <description>News · Malay Mail (Money) · Published Dec 11, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
       <title>AI is about to bestow income inequality we’ve never seen before</title>
       <link>https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy</link>
       <guid isPermaLink="false">43cc46385e1857f0</guid>
       <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 11, 2026 · Free to read. Topics: Labor economics.</description>
+      <description>News · The Guardian (Business) · Published Dec 11, 2026 · Free to read. Topics: Labor economics.</description>
       <category>News</category>
       <category>Labor economics</category>
       <dc:creator>Eduardo Porter</dc:creator>
@@ -587,47 +629,6 @@
       <category>News</category>
       <category>Organizational change</category>
       <dc:creator>Alex Daniel</dc:creator>
-    </item>
-    <item>
-      <title>Mexico hikes minimum wage for 2027 despite inflation concerns</title>
-      <link>https://www.gmanetwork.com/news/topstories/world/1011962/mexico-hikes-minimum-wage-for-2027-despite-inflation-concerns/story/</link>
-      <guid isPermaLink="false">2cf58ab5f16d0c1b</guid>
-      <pubDate>Mon, 07 Dec 2026 23:20:52 GMT</pubDate>
-      <description>News · GMA News · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Labor Department issues pay rules for December 8, 2026, a special non-working day</title>
-      <link>https://www.gmanetwork.com/news/money/companies/1011954/labor-department-issues-pay-rules-for-for-december-8-2026-a-special-non-working-day/story/</link>
-      <guid isPermaLink="false">e286d79b1d938625</guid>
-      <pubDate>Mon, 07 Dec 2026 23:20:52 GMT</pubDate>
-      <description>News · GMA News · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Over 100 OFWs back from Saudi</title>
-      <link>https://bworldonline.com/the-nation/2026/12/07/799387/over-100-ofws-back-from-saudi/</link>
-      <guid isPermaLink="false">3c4293612d7d94af</guid>
-      <pubDate>Mon, 07 Dec 2026 23:20:52 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>RGEntRibirthFURD</dc:creator>
-    </item>
-    <item>
-      <title>Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation</title>
-      <link>https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation</link>
-      <guid isPermaLink="false">881f30e41e27408f</guid>
-      <pubDate>Mon, 07 Dec 2026 23:20:52 GMT</pubDate>
-      <description>News · The Guardian (Business) · Published Dec 7, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Jenna Zaza</dc:creator>
     </item>
   </channel>
 </rss>

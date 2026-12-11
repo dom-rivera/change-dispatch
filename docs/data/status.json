@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:20:28Z",
+ "generated": "2026-12-11T18:11:39Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -241,7 +241,7 @@
    "ok": false,
    "found": 0,
    "kept": 0,
-   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x797cc03ba0c0>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
+   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7d60c8cc9a30>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
   },
   {
    "id": "oecd-sem",
@@ -274,7 +274,7 @@
    "name": "Asian Development Bank",
    "layer": "institutional",
    "ok": true,
-   "found": 7,
+   "found": 8,
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.feedburner.com/adb_news",
@@ -286,8 +286,8 @@
    "name": "The Conversation",
    "layer": "analysis",
    "ok": true,
-   "found": 167,
-   "kept": 3,
+   "found": 168,
+   "kept": 4,
    "error": null,
    "feed_used": [
     "https://theconversation.com/global/articles.atom",
@@ -297,7 +297,7 @@
     "https://theconversation.com/topics/automation-4443/articles.atom",
     "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"
    ],
-   "newest_item": "2026-12-10T23:00:59Z",
+   "newest_item": "2026-12-11T13:16:21Z",
    "stale": false
   },
   {
@@ -309,7 +309,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-11T07:50:00Z",
+   "newest_item": "2026-12-11T16:00:00Z",
    "stale": false
   },
   {
@@ -333,7 +333,7 @@
    "kept": 2,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-12-11T16:56:08Z",
+   "newest_item": "2026-12-12T02:14:00Z",
    "stale": false
   },
   {
@@ -345,7 +345,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/business/rss",
-   "newest_item": "2026-12-10T22:02:47Z",
+   "newest_item": "2026-12-11T11:00:04Z",
    "stale": false
   },
   {
@@ -354,10 +354,10 @@
    "layer": "news",
    "ok": true,
    "found": 36,
-   "kept": 3,
+   "kept": 2,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-11T12:00:06Z",
+   "newest_item": "2026-12-11T16:07:57Z",
    "stale": false
   },
   {
@@ -365,14 +365,14 @@
    "name": "The Guardian (Work & careers)",
    "layer": "news",
    "ok": true,
-   "found": 38,
+   "found": 39,
    "kept": 4,
    "error": null,
    "feed_used": [
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-11T12:00:06Z",
+   "newest_item": "2026-12-11T17:23:54Z",
    "stale": false
   },
   {
@@ -380,11 +380,11 @@
    "name": "BBC News (Business)",
    "layer": "news",
    "ok": true,
-   "found": 49,
+   "found": 52,
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-11T11:15:53Z",
+   "newest_item": "2026-12-11T13:53:36Z",
    "stale": false
   },
   {
@@ -405,10 +405,10 @@
    "layer": "news",
    "ok": true,
    "found": 20,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-11T12:15:57Z",
+   "newest_item": "2026-12-11T16:33:31Z",
    "stale": false
   },
   {
@@ -447,7 +447,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-11T11:25:39Z",
+   "newest_item": "2026-12-11T14:00:00Z",
    "stale": false
   },
   {
@@ -462,7 +462,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-11T11:23:01Z",
+   "newest_item": "2026-12-11T17:41:23Z",
    "stale": false
   },
   {
@@ -474,7 +474,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-11T20:25:37Z",
+   "newest_item": "2026-12-12T01:56:30Z",
    "stale": false
   },
   {
@@ -482,11 +482,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 26,
-   "kept": 0,
+   "found": 7,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-11T11:42:02Z",
+   "newest_item": "2026-12-11T18:05:34Z",
    "stale": false
   },
   {
@@ -495,10 +495,10 @@
    "layer": "news",
    "ok": true,
    "found": 50,
-   "kept": 4,
+   "kept": 5,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-11T10:41:00Z",
+   "newest_item": "2026-12-11T13:00:00Z",
    "stale": false
   }
  ]
