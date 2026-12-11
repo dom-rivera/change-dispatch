@@ -6,13 +6,74 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:55:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:35:56 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>AI is about to bestow income inequality we’ve never seen before</title>
+      <link>https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy</link>
+      <guid isPermaLink="false">43cc46385e1857f0</guid>
+      <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 11, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Eduardo Porter</dc:creator>
+    </item>
+    <item>
+      <title>TESDA caravan offers over 1,200 TVET scholarships</title>
+      <link>https://bworldonline.com/labor-and-management/2026/12/11/800407/tesda-caravan-offers-over-1200-tvet-scholarships/</link>
+      <guid isPermaLink="false">2f3de23da02c8fdb</guid>
+      <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 11, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>RGEntRibirthFURD</dc:creator>
+    </item>
+    <item>
+      <title>DOLE: Central Luzon minimum wage earners get P45 daily increase</title>
+      <link>https://www.gmanetwork.com/news/money/economy/1012328/dole-central-luzon-minimum-wage-earners-get-p45-daily-increase/story/</link>
+      <guid isPermaLink="false">4698fca0f01d217d</guid>
+      <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
+      <description>News · GMA News · Published Dec 11, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Anthropic raises catastrophic AI risk assessment, CEO criticises tech leaders</title>
+      <link>https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191</link>
+      <guid isPermaLink="false">3bc7949495c64aa0</guid>
+      <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+    </item>
+    <item>
+      <title>AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI</title>
+      <link>https://doi.org/10.1787/ab2795bf-en</link>
+      <guid isPermaLink="false">1aa8c75bcdb332ae</guid>
+      <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
+      <description>Institutional · OECD (Artificial Intelligence) · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Institutional</category>
+      <category>AI at work</category>
+      <dc:creator>Francesco Filippucci, Péter Gál, Tomasz J. Kozluk, Matthias Schief, D. Filiz Unsal, Andrea Cancellieri</dc:creator>
+    </item>
+    <item>
+      <title>Governing Artificial Intelligence at Speed: Keeping Judgment and Accountability Ahead of Automation</title>
+      <link>https://doi.org/10.1177/00218863261514804</link>
+      <guid isPermaLink="false">437a0358eff52061</guid>
+      <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
+      <description>Peer-reviewed · Journal of Applied Behavioral Science · Published Dec 10, 2026 · Free to read. Topics: Change management, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Change management</category>
+      <category>AI at work</category>
+      <dc:creator>Yudhvir Seetharam</dc:creator>
+    </item>
     <item>
       <title>Bill seeks triple pay for employees on Christmas, New Year duties</title>
       <link>https://newsinfo.inquirer.net/2355966/bill-seeks-triple-pay-for-employees-working-on-christmas-new-year-duties</link>
@@ -167,7 +228,7 @@
     </item>
     <item>
       <title>A compartmental model of artificial intelligence-induced career anxiety dynamics among university students in Bangladesh</title>
-      <link>https://doi.org/10.1371/journal.pone.0356216</link>
+      <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0356216&amp;type=printable</link>
       <guid isPermaLink="false">a9b639d4e5c0362c</guid>
       <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
       <description>Peer-reviewed · PLoS ONE · Published Dec 9, 2026 · Free to read. Topics: AI at work.</description>
@@ -567,68 +628,6 @@
       <category>News</category>
       <category>Labor economics</category>
       <dc:creator>Jenna Zaza</dc:creator>
-    </item>
-    <item>
-      <title>Tesda seeks child development workers for Leyte’s 1,478 barangays</title>
-      <link>https://newsinfo.inquirer.net/2353518/tesda-seeks-child-development-workers-for-leytes-1478-barangays</link>
-      <guid isPermaLink="false">e9de4d61daa48eb4</guid>
-      <pubDate>Mon, 07 Dec 2026 11:33:57 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cavendano</dc:creator>
-    </item>
-    <item>
-      <title>Labor group Sentro rejects wage restraint as way to curb inflation</title>
-      <link>https://newsinfo.inquirer.net/2353493/labor-group-sentro-rejects-wage-restraint-as-way-to-curb-inflation</link>
-      <guid isPermaLink="false">853580d696591e34</guid>
-      <pubDate>Mon, 07 Dec 2026 11:33:57 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>mmercado</dc:creator>
-    </item>
-    <item>
-      <title>Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI</title>
-      <link>https://www.nber.org/papers/w36094</link>
-      <guid isPermaLink="false">6488cb5693e79945</guid>
-      <pubDate>Mon, 07 Dec 2026 11:33:57 GMT</pubDate>
-      <description>Preprint · NBER Working Papers · Added Dec 7, 2026 · Free to read · Not yet peer-reviewed. Topics: AI at work.</description>
-      <category>Preprint</category>
-      <category>AI at work</category>
-      <dc:creator>Joshua S. Gans, Peter Landry</dc:creator>
-    </item>
-    <item>
-      <title>Syngenta to cut global workforce by 2% in response to farming downturn, source says</title>
-      <link>https://www.channelnewsasia.com/business/syngenta-cut-global-workforce-2-in-response-farming-downturn-source-says-6616756</link>
-      <guid isPermaLink="false">b918707766bd63bc</guid>
-      <pubDate>Mon, 07 Dec 2026 11:33:57 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 7, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-    </item>
-    <item>
-      <title>WEF: 128M jobs lost to global workforce shifts</title>
-      <link>https://www.sunstar.com.ph/cebu/wef-128m-jobs-lost-to-global-workforce-shifts</link>
-      <guid isPermaLink="false">7570f4f1099c995c</guid>
-      <pubDate>Mon, 07 Dec 2026 11:33:57 GMT</pubDate>
-      <description>News · SunStar · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Katlene O. Cacho-Laurejas</dc:creator>
-    </item>
-    <item>
-      <title>Ringgit ends stronger against major currencies, buoyed by Fitch’s positive outlook on Malaysia</title>
-      <link>https://www.malaymail.com/news/money/2026/12/07/ringgit-ends-stronger-against-major-currencies-buoyed-by-fitchs-positive-outlook-on-malaysia/246361</link>
-      <guid isPermaLink="false">356f41027da48b04</guid>
-      <pubDate>Mon, 07 Dec 2026 11:33:57 GMT</pubDate>
-      <description>News · Malay Mail (Money) · Published Dec 7, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
     </item>
   </channel>
 </rss>

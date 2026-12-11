@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T02:55:30Z",
- "count": 594,
+ "generated": "2026-12-11T11:35:56Z",
+ "count": 600,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,70 @@
  },
  "items": [
   {
+   "id": "43cc46385e1857f0",
+   "title": "AI is about to bestow income inequality we’ve never seen before",
+   "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-11T11:00:04Z",
+   "first_seen": "2026-12-11T11:35:56Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "labor market",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Eduardo Porter"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "2f3de23da02c8fdb",
+   "title": "TESDA caravan offers over 1,200 TVET scholarships",
+   "url": "https://bworldonline.com/labor-and-management/2026/12/11/800407/tesda-caravan-offers-over-1200-tvet-scholarships/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-11T10:01:22Z",
+   "first_seen": "2026-12-11T11:35:56Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "tesda",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "RGEntRibirthFURD"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
    "id": "5cb07eb6f3b09534",
    "title": "Bill seeks triple pay for employees on Christmas, New Year duties",
    "url": "https://newsinfo.inquirer.net/2355966/bill-seeks-triple-pay-for-employees-working-on-christmas-new-year-duties",
@@ -101,6 +165,36 @@
    }
   },
   {
+   "id": "4698fca0f01d217d",
+   "title": "DOLE: Central Luzon minimum wage earners get P45 daily increase",
+   "url": "https://www.gmanetwork.com/news/money/economy/1012328/dole-central-luzon-minimum-wage-earners-get-p45-daily-increase/story/",
+   "source": "GMA News",
+   "source_id": "gma-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-11T04:45:15Z",
+   "first_seen": "2026-12-11T11:35:56Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "minimum wage",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "GMA News",
+    "authors": []
+   }
+  },
+  {
    "id": "bce3ba14d61b6777",
    "title": "Why AI rollouts stall before they scale: The 3Cs leaders often overlook",
    "url": "https://business.inquirer.net/625794/why-ai-rollouts-stall-before-they-scale-the-3cs-leaders-often-overlook",
@@ -130,6 +224,36 @@
      "NewsPublish"
     ],
     "container": "Inquirer Business"
+   }
+  },
+  {
+   "id": "3bc7949495c64aa0",
+   "title": "Anthropic raises catastrophic AI risk assessment, CEO criticises tech leaders",
+   "url": "https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-11T01:09:00Z",
+   "first_seen": "2026-12-11T11:35:56Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
+    "authors": []
    }
   },
   {
@@ -166,6 +290,44 @@
     "first_page": "1",
     "last_page": "24",
     "doi": "https://doi.org/10.1108/ihr-06-2026-0056"
+   }
+  },
+  {
+   "id": "1aa8c75bcdb332ae",
+   "title": "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI",
+   "url": "https://doi.org/10.1787/ab2795bf-en",
+   "source": "OECD (Artificial Intelligence)",
+   "source_id": "oecd-ai",
+   "layer": "institutional",
+   "type": "Institutional",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-11T11:35:56Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai adoption",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "report",
+    "authors": [
+     "Francesco Filippucci",
+     "Péter Gál",
+     "Tomasz J. Kozluk",
+     "Matthias Schief",
+     "D. Filiz Unsal",
+     "Andrea Cancellieri"
+    ],
+    "container": "OECD artificial intelligence papers",
+    "doi": "https://doi.org/10.1787/ab2795bf-en"
    }
   },
   {
@@ -545,6 +707,45 @@
     "kind": "news",
     "container": "CNA",
     "authors": []
+   }
+  },
+  {
+   "id": "437a0358eff52061",
+   "title": "Governing Artificial Intelligence at Speed: Keeping Judgment and Accountability Ahead of Automation",
+   "url": "https://doi.org/10.1177/00218863261514804",
+   "source": "Journal of Applied Behavioral Science",
+   "source_id": "jabs",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-11T11:35:56Z",
+   "window_days": 60,
+   "topics": [
+    "change-management",
+    "ai-at-work"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "change management",
+     "kind": "strong",
+     "in_title": false
+    },
+    "ai-at-work": {
+     "phrase": "ai governance",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Yudhvir Seetharam"
+    ],
+    "container": "The Journal of Applied Behavioral Science",
+    "doi": "https://doi.org/10.1177/00218863261514804"
    }
   },
   {
@@ -1193,7 +1394,7 @@
   {
    "id": "a9b639d4e5c0362c",
    "title": "A compartmental model of artificial intelligence-induced career anxiety dynamics among university students in Bangladesh",
-   "url": "https://doi.org/10.1371/journal.pone.0356216",
+   "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0356216&type=printable",
    "source": "PLoS ONE",
    "source_id": "core-search",
    "layer": "research",
@@ -7690,6 +7891,7 @@
     "container": "Frontiers in Psychiatry",
     "volume": "17",
     "first_page": "1997260",
+    "last_page": "1997260",
     "doi": "https://doi.org/10.3389/fpsyt.2026.1997260"
    }
   },
@@ -7734,8 +7936,8 @@
     ],
     "container": "RAUSP Management Journal",
     "volume": "61",
-    "first_page": "253",
-    "last_page": "269",
+    "first_page": "254",
+    "last_page": "270",
     "doi": "https://doi.org/10.1108/rausp-12-2025-0285"
    }
   },
