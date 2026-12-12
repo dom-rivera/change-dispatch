@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T18:11:39Z",
- "count": 604,
+ "generated": "2026-12-12T02:54:40Z",
+ "count": 606,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,69 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "3071d364cad4cde2",
+   "title": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
+   "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-11T23:41:48Z",
+   "first_seen": "2026-12-12T02:54:40Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
+    "authors": []
+   }
+  },
+  {
+   "id": "485471e41fc548fa",
+   "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-11T22:48:21Z",
+   "first_seen": "2026-12-12T02:54:40Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Marina Dunbar",
+     "agencies"
+    ],
+    "container": "The Guardian"
+   }
+  },
   {
    "id": "210dcb06e04fff3b",
    "title": "Waiting for a Christmas padala? Here’s how families can prepare to receive remittances through Metrobank",

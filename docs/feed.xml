@@ -6,13 +6,32 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:11:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:54:40 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system</title>
+      <link>https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551</link>
+      <guid isPermaLink="false">3071d364cad4cde2</guid>
+      <pubDate>Sat, 12 Dec 2026 02:54:40 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 11, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+    </item>
+    <item>
+      <title>Maryland declares state of emergency as cyber-attacks affect government websites across US</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore</link>
+      <guid isPermaLink="false">485471e41fc548fa</guid>
+      <pubDate>Sat, 12 Dec 2026 02:54:40 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 11, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Marina Dunbar, agencies</dc:creator>
+    </item>
     <item>
       <title>Waiting for a Christmas padala? Here’s how families can prepare to receive remittances through Metrobank</title>
       <link>https://business.inquirer.net/626014/waiting-for-a-christmas-padala-heres-how-families-can-prepare-to-receive-remittances-through-metrobank</link>
@@ -610,25 +629,6 @@
       <category>News</category>
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Japan's October real wage growth slowest since January</title>
-      <link>https://www.channelnewsasia.com/business/japans-october-real-wage-growth-slowest-january-6618776</link>
-      <guid isPermaLink="false">b5039821a6f2bf2d</guid>
-      <pubDate>Tue, 08 Dec 2026 07:44:32 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 7, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-    </item>
-    <item>
-      <title>Elon Musk’s Tesla and SpaceX end merger talks</title>
-      <link>https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks</link>
-      <guid isPermaLink="false">2b670a08f7cc20f6</guid>
-      <pubDate>Mon, 07 Dec 2026 23:20:52 GMT</pubDate>
-      <description>News · The Guardian (Business) · Published Dec 7, 2026 · Free to read. Topics: Organizational change.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-      <dc:creator>Alex Daniel</dc:creator>
     </item>
   </channel>
 </rss>
