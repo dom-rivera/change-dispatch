@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T12:29:20Z",
+ "generated": "2026-12-12T16:54:55Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -241,7 +241,7 @@
    "ok": false,
    "found": 0,
    "kept": 0,
-   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7c4f18dffbc0>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
+   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7aaab65dc260>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
   },
   {
    "id": "oecd-sem",
@@ -309,7 +309,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-12T09:39:00Z",
+   "newest_item": "2026-12-12T16:00:00Z",
    "stale": false
   },
   {
@@ -345,7 +345,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/business/rss",
-   "newest_item": "2026-12-11T11:00:04Z",
+   "newest_item": "2026-12-12T12:00:33Z",
    "stale": false
   },
   {
@@ -357,7 +357,7 @@
    "kept": 2,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-12T11:22:22Z",
+   "newest_item": "2026-12-12T12:00:35Z",
    "stale": false
   },
   {
@@ -408,7 +408,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-12T11:03:05Z",
+   "newest_item": "2026-12-12T14:32:47Z",
    "stale": false
   },
   {
@@ -462,7 +462,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-12T11:51:46Z",
+   "newest_item": "2026-12-12T16:29:22Z",
    "stale": false
   },
   {
@@ -474,7 +474,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-12T20:20:08Z",
+   "newest_item": "2026-12-13T00:58:20Z",
    "stale": false
   },
   {
@@ -482,11 +482,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 1,
+   "found": 37,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-12T12:15:22Z",
+   "newest_item": "2026-12-12T15:45:00Z",
    "stale": false
   },
   {
