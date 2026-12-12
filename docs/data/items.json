@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T02:54:40Z",
- "count": 606,
+ "generated": "2026-12-12T11:52:07Z",
+ "count": 620,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,39 @@
  },
  "items": [
   {
+   "id": "485471e41fc548fa",
+   "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-12T03:13:27Z",
+   "first_seen": "2026-12-12T02:54:40Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Marina Dunbar",
+     "agencies"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
    "id": "3071d364cad4cde2",
    "title": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
    "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551",
@@ -96,39 +129,6 @@
     "kind": "news",
     "container": "CNA",
     "authors": []
-   }
-  },
-  {
-   "id": "485471e41fc548fa",
-   "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-   "source": "The Guardian (Work & careers)",
-   "source_id": "guardian-work",
-   "layer": "news",
-   "type": "News",
-   "published": "2026-12-11T22:48:21Z",
-   "first_seen": "2026-12-12T02:54:40Z",
-   "window_days": 7,
-   "topics": [
-    "labor-economics"
-   ],
-   "why": {
-    "labor-economics": {
-     "phrase": "unemployment",
-     "kind": "strong",
-     "in_title": false
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "news",
-    "authors": [
-     "Marina Dunbar",
-     "agencies"
-    ],
-    "container": "The Guardian"
    }
   },
   {
@@ -481,6 +481,395 @@
     "first_page": "1",
     "last_page": "24",
     "doi": "https://doi.org/10.1108/ihr-06-2026-0056"
+   }
+  },
+  {
+   "id": "13547ec4e9b14302",
+   "title": "The impact of cognitive outsourcing to generative AI on teachers’ professional identity and teaching innovation behavior: evidence from technology anxiety and occupational self-efficacy",
+   "url": "https://doi.org/10.3389/fpsyg.2026.2029702",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "self-efficacy",
+    "ai-at-work"
+   ],
+   "why": {
+    "self-efficacy": {
+     "phrase": "occupational self-efficacy",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "generative ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Qingjiang Yu",
+     "Kai Ma"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "2029702",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.2029702"
+   }
+  },
+  {
+   "id": "17afd148f0f9e72c",
+   "title": "Doomscrolling as a digital boundary condition: a three-wave moderated mediation study of psychological safety, innovative behavior, and organizational commitment among academics",
+   "url": "https://doi.org/10.3389/fpsyg.2026.2060005",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "psych-safety"
+   ],
+   "why": {
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ertan DİNÇ"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "2060005",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.2060005"
+   }
+  },
+  {
+   "id": "593ac9b589bc284f",
+   "title": "Leading with humor: examining the role of psychological safety in job satisfaction and work engagement in the Greek banking sector",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2010114/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "well-being",
+    "psych-safety"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "work engagement",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Kleanthis Konstantinos Katsaros",
+     "Evdokia Tsoni",
+     "Vera Lazanaki",
+     "Παναγιώτα Ξένου"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "2010114",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.2010114"
+   }
+  },
+  {
+   "id": "10e6d8b998c0378c",
+   "title": "Bodily and Psychological Correlates of Patients’ Felt Psychological Safety in Clinical Settings and Their Associations with Therapeutic Alliance and Treatment Adherence: A Systematic Review with Exploratory Meta-Analysis",
+   "url": "https://doi.org/10.3390/ejihpe16120189",
+   "source": "European Journal of Investigation in Health Psychology and Education",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "psych-safety"
+   ],
+   "why": {
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Wilson Alexander Zambrano Vélez",
+     "Saltos Atiencia Dayana",
+     "Karla Belduma Cabrera",
+     "Gioryi Augusto Sornoza Zavala",
+     "Alcivar Ponce Johanna Lilibeth",
+     "Eduardo Fabio Henríquez Mendoza"
+    ],
+    "container": "European Journal of Investigation in Health Psychology and Education",
+    "volume": "16",
+    "issue": "12",
+    "first_page": "189",
+    "doi": "https://doi.org/10.3390/ejihpe16120189"
+   }
+  },
+  {
+   "id": "0dad590afeeb9b3f",
+   "title": "The invisible psychological burden of AI-assisted work: cognitive vigilance, responsibility, and digital fatigue",
+   "url": "https://doi.org/10.3389/fhumd.2026.2056109",
+   "source": "Frontiers in Human Dynamics",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "V.A. Ajitha",
+     "Akshaya Dinarajan C",
+     "Alex George",
+     "F. Vincent Rajasekar",
+     "Martin Babu Panackal",
+     "Jobi Babu",
+     "Jobin Jose"
+    ],
+    "container": "Frontiers in Human Dynamics",
+    "volume": "8",
+    "first_page": "2056109",
+    "doi": "https://doi.org/10.3389/fhumd.2026.2056109"
+   }
+  },
+  {
+   "id": "92ecfc52200521f6",
+   "title": "Artificial intelligence, technostress, and educator well-being: a systematic review of emerging evidence",
+   "url": "https://doi.org/10.3389/feduc.2026.1967767",
+   "source": "Frontiers in Education",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "technostress",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Marina Traikou"
+    ],
+    "container": "Frontiers in Education",
+    "volume": "11",
+    "first_page": "1967767",
+    "doi": "https://doi.org/10.3389/feduc.2026.1967767"
+   }
+  },
+  {
+   "id": "22619f795afaa091",
+   "title": "Generative AI acceptance and apprehension about using AI at work: a cross-level study of technology insecurity and organizational ambidexterity",
+   "url": "https://doi.org/10.3389/fpsyt.2026.1999176",
+   "source": "Frontiers in Psychiatry",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change",
+    "ai-at-work"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "ai acceptance",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "generative ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Xiaokai Li",
+     "Yinghe Wang",
+     "徐治"
+    ],
+    "container": "Frontiers in Psychiatry",
+    "volume": "17",
+    "first_page": "1999176",
+    "doi": "https://doi.org/10.3389/fpsyt.2026.1999176"
+   }
+  },
+  {
+   "id": "f197f64f8873049d",
+   "title": "When generative AI challenges teachers’ professional judgment: AI suggestion conflict and teaching decision deliberation through cognitive arousal and perceived risk",
+   "url": "https://doi.org/10.3389/fpsyg.2026.2032816",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "generative ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Wen Ban",
+     "Yiling Chen"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "2032816",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.2032816"
+   }
+  },
+  {
+   "id": "6e11b7af968208ed",
+   "title": "Nursing leadership styles and staff outcomes in low- and middle-income countries: the roles of job satisfaction and organizational support: a mixed-methods systematic review",
+   "url": "https://doi.org/10.3389/frhs.2026.1967424",
+   "source": "Frontiers in Health Services",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "well-being"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "job satisfaction",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Jonas Annor Yeboah",
+     "Salomey Brown",
+     "Ephraim Kumi Senkyire"
+    ],
+    "container": "Frontiers in Health Services",
+    "volume": "6",
+    "first_page": "1967424",
+    "doi": "https://doi.org/10.3389/frhs.2026.1967424"
+   }
+  },
+  {
+   "id": "af6a364942d79cfa",
+   "title": "Advancing human–AI workforce transformation in higher education",
+   "url": "https://doi.org/10.3389/feduc.2026.1967559",
+   "source": "Frontiers in Education",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Jessica Geraldine Borger"
+    ],
+    "container": "Frontiers in Education",
+    "volume": "11",
+    "first_page": "1967559",
+    "doi": "https://doi.org/10.3389/feduc.2026.1967559"
    }
   },
   {
@@ -842,8 +1231,8 @@
    "id": "cbc6a7c4c60fd33a",
    "title": "AI attacks targeted at least 17 US states’ unemployment systems",
    "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
-   "source": "The Guardian (Technology)",
-   "source_id": "guardian-technology",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
    "layer": "news",
    "type": "News",
    "published": "2026-12-10T02:11:31Z",
@@ -973,6 +1362,49 @@
     "first_page": "1",
     "last_page": "25",
     "doi": "https://doi.org/10.1108/mabr-10-2025-0108"
+   }
+  },
+  {
+   "id": "05b92345c87d7fca",
+   "title": "Attitudes toward artificial intelligence among nursing students: Associations with psychological distress and perceptions of the educational environment",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0001691826021050/pdf",
+   "source": "Acta Psychologica",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "attitudes toward artificial intelligence",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Manal Hassan Baqeas",
+     "Fathia Ahmed Mersal",
+     "Ahmed Ali Hafez",
+     "Shimaa Ramadan Ahmed",
+     "Abdulhamid Gharib Alrwili",
+     "Safaa Ibrahim Ahmed",
+     "Sultan Mohammed Alanazi",
+     "Amal Ahmed Elbilgahy"
+    ],
+    "container": "Acta Psychologica",
+    "volume": "272",
+    "first_page": "108303",
+    "last_page": "108303",
+    "doi": "https://doi.org/10.1016/j.actpsy.2026.108303"
    }
   },
   {
@@ -5000,6 +5432,51 @@
    }
   },
   {
+   "id": "8ded40cb233ac2f6",
+   "title": "Implementing Hospital-Level Digital Transformation: A Scoping Review Using the i-PARIHS Framework",
+   "url": "https://doi.org/10.2147/jhl.s656141",
+   "source": "Journal of Healthcare Leadership",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Qin Xiang Ng",
+     "Asher Yu Han Ang",
+     "Jolene Sze Wei Ang",
+     "Ansel Shao Pin Tang",
+     "Ee Shyan Ang",
+     "Sivaharun Kumar",
+     "Joel Chan",
+     "Jing Cheng Toh",
+     "Kevin Xiang Zhou",
+     "Hiang Khoon Tan"
+    ],
+    "container": "Journal of Healthcare Leadership",
+    "volume": "Volume 18",
+    "first_page": "1",
+    "last_page": "22",
+    "doi": "https://doi.org/10.2147/jhl.s656141"
+   }
+  },
+  {
    "id": "b041963805746796",
    "title": "Exploring the voices and experiences of online leaders as change agents of online programs in higher education: Perspectives and challenges",
    "url": "https://olj.onlinelearningconsortium.org/index.php/olj/article/download/5953/1661",
@@ -5112,6 +5589,43 @@
     ],
     "container": "BMC Nursing",
     "doi": "https://doi.org/10.1186/s12912-026-05725-2"
+   }
+  },
+  {
+   "id": "bfa21163e6cfb655",
+   "title": "Digital Leadership, Competencies, and Technology Acceptance in Ghanaian SMEs",
+   "url": "https://doi.org/10.1016/j.sciaf.2026.e03831",
+   "source": "Scientific African",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "technology acceptance",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Andrea Emese Matkó",
+     "Peter Akpamah",
+     "Domícián Máté"
+    ],
+    "container": "Scientific African",
+    "first_page": "e03831",
+    "last_page": "e03831",
+    "doi": "https://doi.org/10.1016/j.sciaf.2026.e03831"
    }
   },
   {
@@ -5532,6 +6046,49 @@
      "postie"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "90990ba025a92c77",
+   "title": "Readiness for change as a mediator between telenursing implementation and nursing performance: A cross-sectional study",
+   "url": "https://e-journal.unair.ac.id/JNERS/article/download/91694/42553",
+   "source": "Jurnal NERS",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "readiness for change",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Reni Asmara Ariga",
+     "Selviani Ariga",
+     "Fajar Amanah Ariga",
+     "Tiki Anugraini Pasaribu",
+     "Sri Budi Astuti",
+     "Dian Maya Sari",
+     "Hijrah Purnama Sari Ariga"
+    ],
+    "container": "Jurnal NERS",
+    "volume": "21",
+    "issue": "4",
+    "first_page": "510",
+    "last_page": "520",
+    "doi": "https://doi.org/10.20473/jn.v21i4.91694"
    }
   },
   {
@@ -10796,7 +11353,7 @@
   {
    "id": "0ec5da32fcbcb5ed",
    "title": "From technostress to team resilience: Artificial intelligence, health information technology, and clinician burnout",
-   "url": "https://doi.org/10.1016/j.ssmqr.2026.100902",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2667321526002064/pdf",
    "source": "SSM - Qualitative Research in Health",
    "source_id": "core-search",
    "layer": "research",
@@ -16470,6 +17027,43 @@
    }
   },
   {
+   "id": "e7e4e9d4e0e888fc",
+   "title": "Hybrid work and employee performance of generation Z: A moderated mediated investigation",
+   "url": "https://journals.sagepub.com/doi/pdf/10.1177/18479790261506567",
+   "source": "International Journal of Engineering Business Management",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-01T00:00:00Z",
+   "first_seen": "2026-11-11T17:28:55Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "hybrid work",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Dung Viet Mai",
+     "Thang Nguyen Ngoc",
+     "Hakile Resulbegoviq",
+     "Mirjana Pejić Bach"
+    ],
+    "container": "International Journal of Engineering Business Management",
+    "volume": "18",
+    "doi": "https://doi.org/10.1177/18479790261506567"
+   }
+  },
+  {
    "id": "f55aaf217b60aac2",
    "title": "Knowledge management challenges in remote work: The threat of organizational supervision to knowledge sharing",
    "url": "https://www.sciencedirect.com/science/article/pii/S2444569X2600257X/pdf",
@@ -16504,43 +17098,6 @@
     "first_page": "101193",
     "last_page": "101193",
     "doi": "https://doi.org/10.1016/j.jik.2026.101193"
-   }
-  },
-  {
-   "id": "e7e4e9d4e0e888fc",
-   "title": "Hybrid work and employee performance of generation Z: A moderated mediated investigation",
-   "url": "https://doi.org/10.1177/18479790261506567",
-   "source": "International Journal of Engineering Business Management",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-01T00:00:00Z",
-   "first_seen": "2026-11-11T17:28:55Z",
-   "window_days": 60,
-   "topics": [
-    "future-of-work"
-   ],
-   "why": {
-    "future-of-work": {
-     "phrase": "hybrid work",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Dung Viet Mai",
-     "Thang Nguyen Ngoc",
-     "Hakile Resulbegoviq",
-     "Mirjana Pejić Bach"
-    ],
-    "container": "International Journal of Engineering Business Management",
-    "volume": "18",
-    "doi": "https://doi.org/10.1177/18479790261506567"
    }
   },
   {

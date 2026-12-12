@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T02:54:40Z",
+ "generated": "2026-12-12T11:52:07Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -104,12 +104,12 @@
    "name": "Frontiers in Organizational Psychology",
    "layer": "research",
    "ok": true,
-   "found": 19,
+   "found": 20,
    "kept": 6,
    "error": null,
    "openalex_source": "https://openalex.org/S4387291118",
    "journal_matched": "Frontiers in Organizational Psychology",
-   "newest_item": "2026-12-02T00:00:00Z",
+   "newest_item": "2026-12-11T00:00:00Z",
    "stale": false
   },
   {
@@ -156,43 +156,43 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 286,
-   "kept": 90,
+   "found": 300,
+   "kept": 99,
    "error": null,
    "results_per_phrase": {
-    "readiness for change": 19,
+    "readiness for change": 20,
     "change readiness": 3,
     "organizational readiness": 25,
     "commitment to change": 1,
     "change self-efficacy": 3,
     "change efficacy": 3,
-    "occupational self-efficacy": 5,
+    "occupational self-efficacy": 6,
     "openness to change": 13,
     "resistance to change": 25,
     "attitudes toward change": 3,
     "change cynicism": 0,
     "organizational change": 25,
     "change management": 25,
-    "change fatigue": 8,
+    "change fatigue": 9,
     "psychological safety": 25,
     "technostress": 25,
     "AI adoption employees": 0,
     "attitudes toward AI": 25,
-    "AI acceptance": 22,
+    "AI acceptance": 25,
     "technology acceptance employees": 0,
     "change leadership": 9,
     "transformational leadership": 25,
     "leadership development": 25,
     "remote work": 25,
-    "hybrid work": 17,
+    "hybrid work": 18,
     "reskilling": 18,
     "upskilling": 25,
     "job redesign": 0,
     "nudge": 25,
-    "status quo bias": 0,
-    "loss aversion": 20
+    "status quo bias": 1,
+    "loss aversion": 21
    },
-   "dropped_low_h_index": 129,
+   "dropped_low_h_index": 123,
    "min_h_index": 30,
    "newest_item": "2027-01-01T00:00:00Z",
    "stale": false
@@ -202,25 +202,25 @@
    "name": "Philippine research search",
    "layer": "research",
    "ok": true,
-   "found": 59,
+   "found": 65,
    "kept": 5,
    "error": null,
    "results_per_phrase": {
     "employees": 17,
-    "workplace": 9,
+    "workplace": 10,
     "organizational": 25,
     "work engagement": 0,
     "burnout": 1,
     "leadership": 25,
     "job satisfaction": 2,
     "teachers": 25,
-    "nurses": 11,
-    "self-efficacy": 12,
+    "nurses": 15,
+    "self-efficacy": 13,
     "change": 25
    },
-   "dropped_low_h_index": 64,
+   "dropped_low_h_index": 59,
    "min_h_index": 30,
-   "newest_item": "2026-12-08T00:00:00Z",
+   "newest_item": "2026-12-14T00:00:00Z",
    "stale": false
   },
   {
@@ -241,7 +241,7 @@
    "ok": false,
    "found": 0,
    "kept": 0,
-   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x771d226a32c0>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
+   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7ea40c0c45c0>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
   },
   {
    "id": "oecd-sem",
@@ -306,10 +306,10 @@
    "layer": "news",
    "ok": true,
    "found": 20,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-11T16:00:00Z",
+   "newest_item": "2026-12-12T09:39:00Z",
    "stale": false
   },
   {
@@ -357,7 +357,7 @@
    "kept": 2,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-11T16:07:57Z",
+   "newest_item": "2026-12-12T03:13:27Z",
    "stale": false
   },
   {
@@ -372,7 +372,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-11T22:48:21Z",
+   "newest_item": "2026-12-12T11:22:22Z",
    "stale": false
   },
   {
@@ -380,11 +380,11 @@
    "name": "BBC News (Business)",
    "layer": "news",
    "ok": true,
-   "found": 52,
+   "found": 53,
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-12T00:28:04Z",
+   "newest_item": "2026-12-12T11:14:55Z",
    "stale": false
   },
   {
@@ -408,7 +408,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-12T02:23:10Z",
+   "newest_item": "2026-12-12T11:03:05Z",
    "stale": false
   },
   {
@@ -440,14 +440,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 19,
+   "found": 20,
    "kept": 0,
    "error": null,
    "feed_used": [
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-12T02:00:00Z",
+   "newest_item": "2026-12-12T10:24:40Z",
    "stale": false
   },
   {
@@ -462,7 +462,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-12T02:56:03Z",
+   "newest_item": "2026-12-12T11:51:46Z",
    "stale": false
   },
   {
@@ -474,17 +474,20 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-12T10:47:54Z",
+   "newest_item": "2026-12-12T19:08:28Z",
    "stale": false
   },
   {
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 5,
    "kept": 0,
-   "error": "no entries found (not a valid feed?)"
+   "error": null,
+   "feed_used": "https://www.sunstar.com.ph/feed",
+   "newest_item": "2026-12-12T08:22:35Z",
+   "stale": false
   },
   {
    "id": "malay-mail",
@@ -495,7 +498,7 @@
    "kept": 5,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-12T01:28:00Z",
+   "newest_item": "2026-12-12T09:19:00Z",
    "stale": false
   }
  ]
