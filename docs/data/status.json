@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T01:36:46Z",
+ "generated": "2026-12-13T09:41:12Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -156,8 +156,8 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 298,
-   "kept": 98,
+   "found": 300,
+   "kept": 99,
    "error": null,
    "results_per_phrase": {
     "readiness for change": 20,
@@ -178,7 +178,7 @@
     "technostress": 25,
     "AI adoption employees": 0,
     "attitudes toward AI": 25,
-    "AI acceptance": 24,
+    "AI acceptance": 25,
     "technology acceptance employees": 0,
     "change leadership": 9,
     "transformational leadership": 25,
@@ -192,7 +192,7 @@
     "status quo bias": 1,
     "loss aversion": 21
    },
-   "dropped_low_h_index": 122,
+   "dropped_low_h_index": 120,
    "min_h_index": 30,
    "newest_item": "2027-01-01T00:00:00Z",
    "stale": false
@@ -206,7 +206,7 @@
    "kept": 5,
    "error": null,
    "results_per_phrase": {
-    "employees": 17,
+    "employees": 18,
     "workplace": 10,
     "organizational": 25,
     "work engagement": 0,
@@ -241,7 +241,7 @@
    "ok": false,
    "found": 0,
    "kept": 0,
-   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x70876d1f7200>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
+   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7233f70f99a0>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
   },
   {
    "id": "oecd-sem",
@@ -261,12 +261,12 @@
    "name": "OECD (Artificial Intelligence)",
    "layer": "institutional",
    "ok": true,
-   "found": 4,
+   "found": 5,
    "kept": 2,
    "error": null,
    "openalex_source": "https://openalex.org/S4393920202",
    "journal_matched": "OECD artificial intelligence papers",
-   "newest_item": "2026-12-11T00:00:00Z",
+   "newest_item": "2026-12-17T00:00:00Z",
    "stale": false
   },
   {
@@ -309,7 +309,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-12T16:00:00Z",
+   "newest_item": "2026-12-13T04:15:00Z",
    "stale": false
   },
   {
@@ -333,7 +333,7 @@
    "kept": 2,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-12-13T02:04:00Z",
+   "newest_item": "2026-12-13T10:37:27Z",
    "stale": false
   },
   {
@@ -354,10 +354,10 @@
    "layer": "news",
    "ok": true,
    "found": 36,
-   "kept": 2,
+   "kept": 3,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-12T17:00:40Z",
+   "newest_item": "2026-12-13T07:00:01Z",
    "stale": false
   },
   {
@@ -366,13 +366,13 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 5,
+   "kept": 6,
    "error": null,
    "feed_used": [
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-12T19:00:44Z",
+   "newest_item": "2026-12-13T03:46:04Z",
    "stale": false
   },
   {
@@ -380,11 +380,11 @@
    "name": "BBC News (Business)",
    "layer": "news",
    "ok": true,
-   "found": 53,
+   "found": 54,
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-12T11:14:55Z",
+   "newest_item": "2026-12-13T07:12:23Z",
    "stale": false
   },
   {
@@ -447,7 +447,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-13T01:00:00Z",
+   "newest_item": "2026-12-13T07:42:30Z",
    "stale": false
   },
   {
@@ -456,13 +456,13 @@
    "layer": "news",
    "ok": true,
    "found": 30,
-   "kept": 2,
+   "kept": 1,
    "error": null,
    "feed_used": [
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-12T23:43:01Z",
+   "newest_item": "2026-12-13T08:34:08Z",
    "stale": false
   },
   {
@@ -474,17 +474,20 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-13T09:42:01Z",
+   "newest_item": "2026-12-13T17:44:34Z",
    "stale": false
   },
   {
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 3,
    "kept": 0,
-   "error": "no entries found (not a valid feed?)"
+   "error": null,
+   "feed_used": "https://www.sunstar.com.ph/feed",
+   "newest_item": "2026-12-13T07:53:18Z",
+   "stale": false
   },
   {
    "id": "malay-mail",

@@ -6,13 +6,33 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:36:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:41:12 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’</title>
+      <link>https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant</link>
+      <guid isPermaLink="false">564005f230ad7667</guid>
+      <pubDate>Sun, 13 Dec 2026 09:41:12 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 13, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Ben Doherty, and Tom McIlroy</dc:creator>
+    </item>
+    <item>
+      <title>Determinants and impacts of information technology adoption among private sector firms in Mogadishu Somalia</title>
+      <link>https://doi.org/10.1007/s43621-026-05231-0</link>
+      <guid isPermaLink="false">f3f15641c6fad3a2</guid>
+      <pubDate>Sun, 13 Dec 2026 09:41:12 GMT</pubDate>
+      <description>Peer-reviewed · Discover Sustainability · Published Dec 12, 2026 · Free to read. Topics: Openness to change.</description>
+      <category>Peer-reviewed</category>
+      <category>Openness to change</category>
+      <dc:creator>Sayidcali Abubakar Sheikh Ahmed, Abdullahi Mohamud Omar</dc:creator>
+    </item>
     <item>
       <title>The impact of cognitive outsourcing to generative AI on teachers’ professional identity and teaching innovation behavior: evidence from technology anxiety and occupational self-efficacy</title>
       <link>https://doi.org/10.3389/fpsyg.2026.2029702</link>
@@ -58,7 +78,7 @@
     </item>
     <item>
       <title>The invisible psychological burden of AI-assisted work: cognitive vigilance, responsibility, and digital fatigue</title>
-      <link>https://doi.org/10.3389/fhumd.2026.2056109</link>
+      <link>https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2026.2056109/pdf</link>
       <guid isPermaLink="false">0dad590afeeb9b3f</guid>
       <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
       <description>Peer-reviewed · Frontiers in Human Dynamics · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
@@ -89,7 +109,7 @@
     </item>
     <item>
       <title>When generative AI challenges teachers’ professional judgment: AI suggestion conflict and teaching decision deliberation through cognitive arousal and perceived risk</title>
-      <link>https://doi.org/10.3389/fpsyg.2026.2032816</link>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2032816/pdf</link>
       <guid isPermaLink="false">f197f64f8873049d</guid>
       <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
       <description>Peer-reviewed · Frontiers in Psychology · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
@@ -99,7 +119,7 @@
     </item>
     <item>
       <title>Nursing leadership styles and staff outcomes in low- and middle-income countries: the roles of job satisfaction and organizational support: a mixed-methods systematic review</title>
-      <link>https://doi.org/10.3389/frhs.2026.1967424</link>
+      <link>https://www.frontiersin.org/journals/health-services/articles/10.3389/frhs.2026.1967424/pdf</link>
       <guid isPermaLink="false">6e11b7af968208ed</guid>
       <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
       <description>Peer-reviewed · Frontiers in Health Services · Published Dec 11, 2026 · Free to read. Topics: Employee well-being.</description>
@@ -109,7 +129,7 @@
     </item>
     <item>
       <title>Advancing human–AI workforce transformation in higher education</title>
-      <link>https://doi.org/10.3389/feduc.2026.1967559</link>
+      <link>https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1967559/pdf</link>
       <guid isPermaLink="false">af6a364942d79cfa</guid>
       <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
       <description>Peer-reviewed · Frontiers in Education · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
@@ -609,28 +629,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>jbarrion</dc:creator>
-    </item>
-    <item>
-      <title>Jobless Filipinos hit 3.02M in October</title>
-      <link>https://business.inquirer.net/625523/jobless-filipinos-hit-3-02m-in-october</link>
-      <guid isPermaLink="false">6af44efd18bb01cf</guid>
-      <pubDate>Wed, 09 Dec 2026 06:47:56 GMT</pubDate>
-      <description>News · Inquirer Business · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>jbarrion</dc:creator>
-    </item>
-    <item>
-      <title>What would AI look like if it were built around the Filipino value of ‘pakikipagkapwa’?</title>
-      <link>https://www.rappler.com/brandrap/gcash-artificial-intelligence-framework-kapwa-by-design/</link>
-      <guid isPermaLink="false">a9001c2ab2682ef4</guid>
-      <pubDate>Wed, 09 Dec 2026 06:47:56 GMT</pubDate>
-      <description>News · Rappler · Published Dec 9, 2026 · Free to read. Topics: Organizational change, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>BrandRap Team</dc:creator>
     </item>
   </channel>
 </rss>
