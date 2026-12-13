@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T09:41:12Z",
+ "generated": "2026-12-13T10:18:24Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -156,8 +156,8 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 300,
-   "kept": 99,
+   "found": 298,
+   "kept": 97,
    "error": null,
    "results_per_phrase": {
     "readiness for change": 20,
@@ -192,7 +192,7 @@
     "status quo bias": 1,
     "loss aversion": 21
    },
-   "dropped_low_h_index": 120,
+   "dropped_low_h_index": 123,
    "min_h_index": 30,
    "newest_item": "2027-01-01T00:00:00Z",
    "stale": false
@@ -202,7 +202,7 @@
    "name": "Philippine research search",
    "layer": "research",
    "ok": true,
-   "found": 65,
+   "found": 64,
    "kept": 5,
    "error": null,
    "results_per_phrase": {
@@ -214,8 +214,8 @@
     "leadership": 25,
     "job satisfaction": 2,
     "teachers": 25,
-    "nurses": 15,
-    "self-efficacy": 13,
+    "nurses": 14,
+    "self-efficacy": 12,
     "change": 25
    },
    "dropped_low_h_index": 59,
@@ -241,7 +241,7 @@
    "ok": false,
    "found": 0,
    "kept": 0,
-   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7233f70f99a0>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
+   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7e1830215220>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
   },
   {
    "id": "oecd-sem",
@@ -316,13 +316,10 @@
    "id": "businessworld",
    "name": "BusinessWorld",
    "layer": "news",
-   "ok": true,
-   "found": 30,
-   "kept": 1,
-   "error": null,
-   "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-11T10:15:02Z",
-   "stale": false
+   "ok": false,
+   "found": 0,
+   "kept": 0,
+   "error": "https://www.bworldonline.com/feed/: HTTPSConnectionPool(host='www.bworldonline.com', port=443): Read timed out. (read timeout=40)"
   },
   {
    "id": "inquirer-business",
@@ -330,7 +327,7 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 2,
+   "kept": 1,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
    "newest_item": "2026-12-13T10:37:27Z",
@@ -447,7 +444,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-13T07:42:30Z",
+   "newest_item": "2026-12-13T10:00:00Z",
    "stale": false
   },
   {
@@ -462,7 +459,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-13T08:34:08Z",
+   "newest_item": "2026-12-13T10:17:45Z",
    "stale": false
   },
   {
@@ -474,7 +471,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-13T17:44:34Z",
+   "newest_item": "2026-12-13T18:09:26Z",
    "stale": false
   },
   {
@@ -482,7 +479,7 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 3,
+   "found": 1,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",

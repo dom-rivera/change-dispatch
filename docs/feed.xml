@@ -6,13 +6,23 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:41:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:18:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Occupational Technostress in Healthcare Workers: Magnitude, Dimensions, and Associated Outcomes. A Systematic Review and Meta-Analysis</title>
+      <link>https://doi.org/10.1177/24705470261510935</link>
+      <guid isPermaLink="false">478345d80c6a1437</guid>
+      <pubDate>Sun, 13 Dec 2026 10:18:24 GMT</pubDate>
+      <description>Peer-reviewed · Chronic Stress · Published Dec 1, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <dc:creator>Rodrigo Flores-Palacios, Sandra Pajares-Centeno, Víctor Chara-Saenz, Jorge Lopez-Arce, Gustavo Martin Vera Mamani, Yessenia Danidtza Gomez-Aguilar</dc:creator>
+    </item>
     <item>
       <title>Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’</title>
       <link>https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant</link>
@@ -35,7 +45,7 @@
     </item>
     <item>
       <title>The impact of cognitive outsourcing to generative AI on teachers’ professional identity and teaching innovation behavior: evidence from technology anxiety and occupational self-efficacy</title>
-      <link>https://doi.org/10.3389/fpsyg.2026.2029702</link>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2029702/pdf</link>
       <guid isPermaLink="false">13547ec4e9b14302</guid>
       <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
       <description>Peer-reviewed · Frontiers in Psychology · Published Dec 11, 2026 · Free to read. Topics: Self-efficacy, AI at work, Philippines &amp; Southeast Asia.</description>
@@ -47,7 +57,7 @@
     </item>
     <item>
       <title>Doomscrolling as a digital boundary condition: a three-wave moderated mediation study of psychological safety, innovative behavior, and organizational commitment among academics</title>
-      <link>https://doi.org/10.3389/fpsyg.2026.2060005</link>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2060005/pdf</link>
       <guid isPermaLink="false">17afd148f0f9e72c</guid>
       <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
       <description>Peer-reviewed · Frontiers in Psychology · Published Dec 11, 2026 · Free to read. Topics: Psychological safety and culture.</description>
@@ -88,7 +98,7 @@
     </item>
     <item>
       <title>Artificial intelligence, technostress, and educator well-being: a systematic review of emerging evidence</title>
-      <link>https://doi.org/10.3389/feduc.2026.1967767</link>
+      <link>https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1967767/pdf</link>
       <guid isPermaLink="false">92ecfc52200521f6</guid>
       <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
       <description>Peer-reviewed · Frontiers in Education · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
@@ -98,7 +108,7 @@
     </item>
     <item>
       <title>Generative AI acceptance and apprehension about using AI at work: a cross-level study of technology insecurity and organizational ambidexterity</title>
-      <link>https://doi.org/10.3389/fpsyt.2026.1999176</link>
+      <link>https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1999176/pdf</link>
       <guid isPermaLink="false">22619f795afaa091</guid>
       <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
       <description>Peer-reviewed · Frontiers in Psychiatry · Published Dec 11, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
@@ -149,7 +159,7 @@
     </item>
     <item>
       <title>Implementing Hospital-Level Digital Transformation: A Scoping Review Using the i-PARIHS Framework</title>
-      <link>https://doi.org/10.2147/jhl.s656141</link>
+      <link>https://www.dovepress.com/article/download/123552</link>
       <guid isPermaLink="false">8ded40cb233ac2f6</guid>
       <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
       <description>Peer-reviewed · Journal of Healthcare Leadership · Published Dec 1, 2026 · Free to read. Topics: Organizational change, Philippines &amp; Southeast Asia.</description>
@@ -618,17 +628,6 @@
       <description>News · CNA (Business) · Published Dec 9, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
-    </item>
-    <item>
-      <title>INQToday: Jobless Filipinos hit 3.02M; NBI arrests recruiter</title>
-      <link>https://newsinfo.inquirer.net/2354843/inqtoday-jobless-filipinos-hit-3-02m-nbi-arrests-recruiter</link>
-      <guid isPermaLink="false">140fee60af065407</guid>
-      <pubDate>Wed, 09 Dec 2026 06:47:56 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>jbarrion</dc:creator>
     </item>
   </channel>
 </rss>

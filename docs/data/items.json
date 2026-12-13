@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T09:41:12Z",
- "count": 622,
+ "generated": "2026-12-13T10:18:24Z",
+ "count": 623,
  "topics": [
   {
    "id": "change-readiness",
@@ -553,7 +553,7 @@
   {
    "id": "13547ec4e9b14302",
    "title": "The impact of cognitive outsourcing to generative AI on teachers’ professional identity and teaching innovation behavior: evidence from technology anxiety and occupational self-efficacy",
-   "url": "https://doi.org/10.3389/fpsyg.2026.2029702",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2029702/pdf",
    "source": "Frontiers in Psychology",
    "source_id": "core-search",
    "layer": "research",
@@ -595,7 +595,7 @@
   {
    "id": "17afd148f0f9e72c",
    "title": "Doomscrolling as a digital boundary condition: a three-wave moderated mediation study of psychological safety, innovative behavior, and organizational commitment among academics",
-   "url": "https://doi.org/10.3389/fpsyg.2026.2060005",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2060005/pdf",
    "source": "Frontiers in Psychology",
    "source_id": "core-search",
    "layer": "research",
@@ -756,7 +756,7 @@
   {
    "id": "92ecfc52200521f6",
    "title": "Artificial intelligence, technostress, and educator well-being: a systematic review of emerging evidence",
-   "url": "https://doi.org/10.3389/feduc.2026.1967767",
+   "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1967767/pdf",
    "source": "Frontiers in Education",
    "source_id": "core-search",
    "layer": "research",
@@ -791,7 +791,7 @@
   {
    "id": "22619f795afaa091",
    "title": "Generative AI acceptance and apprehension about using AI at work: a cross-level study of technology insecurity and organizational ambidexterity",
-   "url": "https://doi.org/10.3389/fpsyt.2026.1999176",
+   "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1999176/pdf",
    "source": "Frontiers in Psychiatry",
    "source_id": "core-search",
    "layer": "research",
@@ -4881,47 +4881,6 @@
    }
   },
   {
-   "id": "12011e1ed694a85a",
-   "title": "Internal Organizational Communication in the Digital Transformation of Academic Libraries: Evidence from Kazakhstan",
-   "url": "https://www.mdpi.com/2304-6775/14/4/87/pdf",
-   "source": "Publications",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-02T00:00:00Z",
-   "first_seen": "2026-12-04T11:04:53Z",
-   "window_days": 60,
-   "topics": [
-    "organizational-change"
-   ],
-   "why": {
-    "organizational-change": {
-     "phrase": "digital transformation",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Kalima Tuyenbayeva",
-     "Darukhan Karzhaubayeva",
-     "Danakul Seitimbetova",
-     "Аманжол Калыш",
-     "Отарбаева Гульжан Кобеевна",
-     "S. Mussayeva"
-    ],
-    "container": "Publications",
-    "volume": "14",
-    "issue": "4",
-    "first_page": "87",
-    "doi": "https://doi.org/10.3390/publications14040087"
-   }
-  },
-  {
    "id": "68f64e5620457c20",
    "title": "Transformational Leadership in Open-Source Software Projects: An Exploratory Two-Case Study",
    "url": "https://www.mdpi.com/2078-2489/17/12/1242/pdf",
@@ -4994,6 +4953,47 @@
     "issue": "1",
     "first_page": "2764431",
     "doi": "https://doi.org/10.1080/23311932.2026.2764431"
+   }
+  },
+  {
+   "id": "12011e1ed694a85a",
+   "title": "Internal Organizational Communication in the Digital Transformation of Academic Libraries: Evidence from Kazakhstan",
+   "url": "https://www.mdpi.com/2304-6775/14/4/87/pdf",
+   "source": "Publications",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-02T00:00:00Z",
+   "first_seen": "2026-12-04T11:04:53Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Kalima Tuyenbayeva",
+     "Darukhan Karzhaubayeva",
+     "Danakul Seitimbetova",
+     "Аманжол Калыш",
+     "Отарбаева Гульжан Кобеевна",
+     "S. Mussayeva"
+    ],
+    "container": "Publications",
+    "volume": "14",
+    "issue": "4",
+    "first_page": "87",
+    "doi": "https://doi.org/10.3390/publications14040087"
    }
   },
   {
@@ -5501,7 +5501,7 @@
   {
    "id": "8ded40cb233ac2f6",
    "title": "Implementing Hospital-Level Digital Transformation: A Scoping Review Using the i-PARIHS Framework",
-   "url": "https://doi.org/10.2147/jhl.s656141",
+   "url": "https://www.dovepress.com/article/download/123552",
    "source": "Journal of Healthcare Leadership",
    "source_id": "core-search",
    "layer": "research",
@@ -5584,6 +5584,48 @@
    }
   },
   {
+   "id": "478345d80c6a1437",
+   "title": "Occupational Technostress in Healthcare Workers: Magnitude, Dimensions, and Associated Outcomes. A Systematic Review and Meta-Analysis",
+   "url": "https://doi.org/10.1177/24705470261510935",
+   "source": "Chronic Stress",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-13T10:18:24Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "technostress",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Rodrigo Flores-Palacios",
+     "Sandra Pajares-Centeno",
+     "Víctor Chara-Saenz",
+     "Jorge Lopez-Arce",
+     "Gustavo Martin Vera Mamani",
+     "Yessenia Danidtza Gomez-Aguilar",
+     "Silvana Beatriz Cabana-Yupanqui",
+     "Israel N. Chaparro-Cruz",
+     "Andy Williams Chamoli Falcón"
+    ],
+    "container": "Chronic Stress",
+    "volume": "10",
+    "doi": "https://doi.org/10.1177/24705470261510935"
+   }
+  },
+  {
    "id": "7eaa0f84c0b063ad",
    "title": "Enhancing Employee Loyalty through Motivation: The Role of Spiritual-Based Transformational Leadership",
    "url": "https://doi.org/10.21776/ub.jam.2026.024.1.05",
@@ -5656,43 +5698,6 @@
     ],
     "container": "BMC Nursing",
     "doi": "https://doi.org/10.1186/s12912-026-05725-2"
-   }
-  },
-  {
-   "id": "bfa21163e6cfb655",
-   "title": "Digital Leadership, Competencies, and Technology Acceptance in Ghanaian SMEs",
-   "url": "https://doi.org/10.1016/j.sciaf.2026.e03831",
-   "source": "Scientific African",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-01T00:00:00Z",
-   "first_seen": "2026-12-12T11:52:07Z",
-   "window_days": 60,
-   "topics": [
-    "openness-to-change"
-   ],
-   "why": {
-    "openness-to-change": {
-     "phrase": "technology acceptance",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Andrea Emese Matkó",
-     "Peter Akpamah",
-     "Domícián Máté"
-    ],
-    "container": "Scientific African",
-    "first_page": "e03831",
-    "last_page": "e03831",
-    "doi": "https://doi.org/10.1016/j.sciaf.2026.e03831"
    }
   },
   {
@@ -5770,6 +5775,43 @@
     "first_page": "100899",
     "last_page": "100899",
     "doi": "https://doi.org/10.1016/j.puhip.2026.100899"
+   }
+  },
+  {
+   "id": "bfa21163e6cfb655",
+   "title": "Digital Leadership, Competencies, and Technology Acceptance in Ghanaian SMEs",
+   "url": "https://doi.org/10.1016/j.sciaf.2026.e03831",
+   "source": "Scientific African",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "technology acceptance",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Andrea Emese Matkó",
+     "Peter Akpamah",
+     "Domícián Máté"
+    ],
+    "container": "Scientific African",
+    "first_page": "e03831",
+    "last_page": "e03831",
+    "doi": "https://doi.org/10.1016/j.sciaf.2026.e03831"
    }
   },
   {
@@ -9744,42 +9786,6 @@
    }
   },
   {
-   "id": "fc7d1c94118ab94d",
-   "title": "Nurses’ attitudes and organizational readiness for barcode medication administration in intensive care units: an analytical cross-sectional study",
-   "url": "https://www.nature.com/articles/s41598-026-81169-7_reference.pdf",
-   "source": "Scientific Reports",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-23T00:00:00Z",
-   "first_seen": "2026-11-23T21:43:00Z",
-   "window_days": 60,
-   "topics": [
-    "change-readiness"
-   ],
-   "why": {
-    "change-readiness": {
-     "phrase": "organizational readiness",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Maryam Mohammadi-Loushani",
-     "Rasoul Tabari-Khomeiran",
-     "Asieh Sedighi",
-     "Zahra Atrkar Roushan"
-    ],
-    "container": "Scientific Reports",
-    "doi": "https://doi.org/10.1038/s41598-026-81169-7"
-   }
-  },
-  {
    "id": "2478593e00f9d2ec",
    "title": "Artificial intelligence adoption and occupational well-being in higher education management: evidence from universities in Guangzhou",
    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1931597/pdf",
@@ -9856,7 +9862,45 @@
     "container": "Pendas Jurnal Ilmiah Pendidikan Dasar",
     "volume": "11",
     "issue": "4",
+    "first_page": "533",
+    "last_page": "542",
     "doi": "https://doi.org/10.23969/jp.v11i04.74204"
+   }
+  },
+  {
+   "id": "fc7d1c94118ab94d",
+   "title": "Nurses’ attitudes and organizational readiness for barcode medication administration in intensive care units: an analytical cross-sectional study",
+   "url": "https://www.nature.com/articles/s41598-026-81169-7_reference.pdf",
+   "source": "Scientific Reports",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-23T00:00:00Z",
+   "first_seen": "2026-11-23T21:43:00Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "organizational readiness",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Maryam Mohammadi-Loushani",
+     "Rasoul Tabari-Khomeiran",
+     "Asieh Sedighi",
+     "Zahra Atrkar Roushan"
+    ],
+    "container": "Scientific Reports",
+    "doi": "https://doi.org/10.1038/s41598-026-81169-7"
    }
   },
   {
@@ -13278,7 +13322,7 @@
   {
    "id": "db2e204e65dbc94d",
    "title": "Servant Leadership and Employee Openness to Change: Examining the Roles of Psychological Safety and Psychological Well-Being",
-   "url": "https://doi.org/10.3390/admsci16110571",
+   "url": "https://www.mdpi.com/2076-3387/16/11/571/pdf",
    "source": "Administrative Sciences",
    "source_id": "core-search",
    "layer": "research",
@@ -15448,7 +15492,9 @@
     ],
     "container": "Tadbir Jurnal Manajemen Pendidikan Islam",
     "volume": "14",
-    "issue": "3"
+    "issue": "3",
+    "first_page": "1068",
+    "last_page": "1079"
    }
   },
   {
