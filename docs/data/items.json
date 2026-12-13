@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T10:18:24Z",
- "count": 623,
+ "generated": "2026-12-13T15:59:23Z",
+ "count": 624,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,38 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "ee5c01a927e74293",
+   "title": "Reversing farm job losses to require billions, DA says",
+   "url": "https://bworldonline.com/agribusiness/2026/12/13/800681/reversing-farm-job-losses-to-require-billions-da-says/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-13T12:55:19Z",
+   "first_seen": "2026-12-13T15:59:23Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "job losses",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
   {
    "id": "564005f230ad7667",
    "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
