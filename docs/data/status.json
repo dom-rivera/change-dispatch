@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T16:54:55Z",
+ "generated": "2026-12-13T01:36:46Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -21,7 +21,7 @@
    "layer": "research",
    "ok": true,
    "found": 3,
-   "kept": 3,
+   "kept": 2,
    "error": null,
    "openalex_source": "https://openalex.org/S197145128",
    "journal_matched": "Journal of Organizational Change Management",
@@ -34,7 +34,7 @@
    "layer": "research",
    "ok": true,
    "found": 4,
-   "kept": 4,
+   "kept": 3,
    "error": null,
    "openalex_source": "https://openalex.org/S168717511",
    "journal_matched": "The Journal of Applied Behavioral Science",
@@ -104,7 +104,7 @@
    "name": "Frontiers in Organizational Psychology",
    "layer": "research",
    "ok": true,
-   "found": 20,
+   "found": 19,
    "kept": 6,
    "error": null,
    "openalex_source": "https://openalex.org/S4387291118",
@@ -156,8 +156,8 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 300,
-   "kept": 99,
+   "found": 298,
+   "kept": 98,
    "error": null,
    "results_per_phrase": {
     "readiness for change": 20,
@@ -169,7 +169,7 @@
     "occupational self-efficacy": 6,
     "openness to change": 13,
     "resistance to change": 25,
-    "attitudes toward change": 3,
+    "attitudes toward change": 1,
     "change cynicism": 0,
     "organizational change": 25,
     "change management": 25,
@@ -178,7 +178,7 @@
     "technostress": 25,
     "AI adoption employees": 0,
     "attitudes toward AI": 25,
-    "AI acceptance": 25,
+    "AI acceptance": 24,
     "technology acceptance employees": 0,
     "change leadership": 9,
     "transformational leadership": 25,
@@ -192,7 +192,7 @@
     "status quo bias": 1,
     "loss aversion": 21
    },
-   "dropped_low_h_index": 123,
+   "dropped_low_h_index": 122,
    "min_h_index": 30,
    "newest_item": "2027-01-01T00:00:00Z",
    "stale": false
@@ -228,7 +228,7 @@
    "name": "PsyArXiv",
    "layer": "preprint",
    "ok": true,
-   "found": 892,
+   "found": 863,
    "kept": 8,
    "error": null,
    "newest_item": "2026-12-03T16:46:28Z",
@@ -241,7 +241,7 @@
    "ok": false,
    "found": 0,
    "kept": 0,
-   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7aaab65dc260>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
+   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x70876d1f7200>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
   },
   {
    "id": "oecd-sem",
@@ -333,7 +333,7 @@
    "kept": 2,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-12-12T10:44:20Z",
+   "newest_item": "2026-12-13T02:04:00Z",
    "stale": false
   },
   {
@@ -357,7 +357,7 @@
    "kept": 2,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-12T12:00:35Z",
+   "newest_item": "2026-12-12T17:00:40Z",
    "stale": false
   },
   {
@@ -372,7 +372,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-12T12:00:35Z",
+   "newest_item": "2026-12-12T19:00:44Z",
    "stale": false
   },
   {
@@ -396,7 +396,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.npr.org/1006/rss.xml",
-   "newest_item": "2026-12-12T12:00:00Z",
+   "newest_item": "2026-12-12T22:35:43Z",
    "stale": false
   },
   {
@@ -447,7 +447,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-12T10:24:40Z",
+   "newest_item": "2026-12-13T01:00:00Z",
    "stale": false
   },
   {
@@ -462,7 +462,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-12T16:29:22Z",
+   "newest_item": "2026-12-12T23:43:01Z",
    "stale": false
   },
   {
@@ -474,20 +474,17 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-13T00:58:20Z",
+   "newest_item": "2026-12-13T09:42:01Z",
    "stale": false
   },
   {
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": true,
-   "found": 37,
+   "ok": false,
+   "found": 0,
    "kept": 0,
-   "error": null,
-   "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-12T15:45:00Z",
-   "stale": false
+   "error": "no entries found (not a valid feed?)"
   },
   {
    "id": "malay-mail",
