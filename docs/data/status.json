@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T01:23:37Z",
+ "generated": "2026-12-14T10:00:32Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -156,24 +156,35 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 192,
-   "kept": 60,
+   "found": 293,
+   "kept": 97,
    "error": null,
    "results_per_phrase": {
+    "readiness for change": 19,
+    "change readiness": 3,
     "organizational readiness": 25,
+    "commitment to change": 1,
     "change self-efficacy": 3,
     "change efficacy": 3,
+    "occupational self-efficacy": 6,
     "openness to change": 12,
     "resistance to change": 25,
+    "attitudes toward change": 1,
     "change cynicism": 0,
+    "organizational change": 25,
+    "change management": 25,
     "change fatigue": 8,
+    "psychological safety": 25,
+    "technostress": 25,
+    "AI adoption employees": 0,
+    "attitudes toward AI": 25,
     "AI acceptance": 24,
     "technology acceptance employees": 0,
     "change leadership": 9,
     "transformational leadership": 25,
     "leadership development": 25,
     "remote work": 25,
-    "hybrid work": 18,
+    "hybrid work": 19,
     "reskilling": 18,
     "upskilling": 25,
     "job redesign": 0,
@@ -181,21 +192,8 @@
     "status quo bias": 1,
     "loss aversion": 21
    },
-   "dropped_low_h_index": 90,
+   "dropped_low_h_index": 125,
    "min_h_index": 30,
-   "phrase_errors": [
-    "readiness for change: HTTP 504",
-    "change readiness: HTTP 504",
-    "commitment to change: HTTP 504",
-    "occupational self-efficacy: HTTP 504",
-    "attitudes toward change: HTTP 504",
-    "organizational change: HTTP 504",
-    "change management: HTTP 504",
-    "psychological safety: HTTP 504",
-    "technostress: HTTP 504",
-    "AI adoption employees: HTTP 504",
-    "attitudes toward AI: HTTP 504"
-   ],
    "newest_item": "2027-01-01T00:00:00Z",
    "stale": false
   },
@@ -243,7 +241,7 @@
    "ok": false,
    "found": 0,
    "kept": 0,
-   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x722822ae3980>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
+   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x729b8dc2a570>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
   },
   {
    "id": "oecd-sem",
@@ -276,11 +274,11 @@
    "name": "Asian Development Bank",
    "layer": "institutional",
    "ok": true,
-   "found": 8,
+   "found": 9,
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.feedburner.com/adb_news",
-   "newest_item": "2026-12-11T00:00:00Z",
+   "newest_item": "2026-12-14T00:00:00Z",
    "stale": false
   },
   {
@@ -299,7 +297,7 @@
     "https://theconversation.com/topics/automation-4443/articles.atom",
     "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"
    ],
-   "newest_item": "2026-12-13T20:45:08Z",
+   "newest_item": "2026-12-14T02:27:59Z",
    "stale": false
   },
   {
@@ -308,10 +306,10 @@
    "layer": "news",
    "ok": true,
    "found": 20,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-13T16:00:00Z",
+   "newest_item": "2026-12-14T09:26:00Z",
    "stale": false
   },
   {
@@ -323,7 +321,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-14T01:19:03Z",
+   "newest_item": "2026-12-14T10:05:37Z",
    "stale": false
   },
   {
@@ -335,7 +333,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-12-14T08:37:13Z",
+   "newest_item": "2026-12-14T17:06:39Z",
    "stale": false
   },
   {
@@ -343,7 +341,7 @@
    "name": "The Guardian (Business)",
    "layer": "news",
    "ok": true,
-   "found": 20,
+   "found": 19,
    "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/business/rss",
@@ -359,7 +357,7 @@
    "kept": 4,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-13T22:15:47Z",
+   "newest_item": "2026-12-14T09:35:13Z",
    "stale": false
   },
   {
@@ -374,7 +372,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-14T00:49:41Z",
+   "newest_item": "2026-12-14T05:10:05Z",
    "stale": false
   },
   {
@@ -382,11 +380,11 @@
    "name": "BBC News (Business)",
    "layer": "news",
    "ok": true,
-   "found": 54,
-   "kept": 0,
+   "found": 52,
+   "kept": 1,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-14T00:01:45Z",
+   "newest_item": "2026-12-14T10:01:31Z",
    "stale": false
   },
   {
@@ -406,11 +404,11 @@
    "name": "CNA (Business)",
    "layer": "news",
    "ok": true,
-   "found": 13,
+   "found": 20,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-14T00:42:46Z",
+   "newest_item": "2026-12-14T09:15:59Z",
    "stale": false
   },
   {
@@ -430,8 +428,8 @@
    "name": "HR Dive",
    "layer": "news",
    "ok": true,
-   "found": 10,
-   "kept": 1,
+   "found": 7,
+   "kept": 0,
    "error": null,
    "feed_used": "https://www.hrdive.com/feeds/news/",
    "newest_item": "2026-12-11T21:02:00Z",
@@ -442,14 +440,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 19,
+   "found": 10,
    "kept": 0,
    "error": null,
-   "feed_used": [
-    "https://www.rappler.com/feed/",
-    "https://www.rappler.com/business/feed/"
+   "feed_used": "https://www.rappler.com/feed/",
+   "feeds_failed": [
+    "https://www.rappler.com/business/feed/: 403 Client Error: Forbidden for url: https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-14T01:22:53Z",
+   "newest_item": "2026-12-14T10:05:19Z",
    "stale": false
   },
   {
@@ -458,37 +456,34 @@
    "layer": "news",
    "ok": true,
    "found": 30,
-   "kept": 2,
+   "kept": 0,
    "error": null,
    "feed_used": [
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-13T23:13:55Z",
+   "newest_item": "2026-12-14T09:57:53Z",
    "stale": false
   },
   {
    "id": "inquirer-news",
    "name": "Inquirer News",
    "layer": "news",
-   "ok": true,
-   "found": 40,
-   "kept": 1,
-   "error": null,
-   "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-14T09:30:18Z",
-   "stale": false
+   "ok": false,
+   "found": 0,
+   "kept": 0,
+   "error": "https://newsinfo.inquirer.net/feed: 403 Client Error: Forbidden for url: https://newsinfo.inquirer.net/feed"
   },
   {
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 1,
-   "kept": 0,
+   "found": 17,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-13T22:00:00Z",
+   "newest_item": "2026-12-14T09:23:01Z",
    "stale": false
   },
   {
@@ -500,7 +495,7 @@
    "kept": 3,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-14T01:24:00Z",
+   "newest_item": "2026-12-14T02:11:00Z",
    "stale": false
   }
  ]
