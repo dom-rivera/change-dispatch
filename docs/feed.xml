@@ -6,13 +6,44 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:59:23 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:23:37 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>BARMM education ministry flags ‘anomalies’ in hiring of teachers</title>
+      <link>https://newsinfo.inquirer.net/2357128/barmm-education-ministry-flags-anomalies-in-hiring-of-teachers</link>
+      <guid isPermaLink="false">bc6197386f561447</guid>
+      <pubDate>Mon, 14 Dec 2026 01:23:37 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 14, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>cbuban</dc:creator>
+    </item>
+    <item>
+      <title>AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks</link>
+      <guid isPermaLink="false">064e9515f2d56f62</guid>
+      <pubDate>Mon, 14 Dec 2026 01:23:37 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Ben Doherty</dc:creator>
+    </item>
+    <item>
+      <title>Bicam agrees to increase DOLE's 2027 budget to P60.4 billion</title>
+      <link>https://www.gmanetwork.com/news/topstories/nation/1012528/bicam-agrees-to-increase-dole-s-2027-budget-to-p60-4-billion/story/</link>
+      <guid isPermaLink="false">94258ad85de1404a</guid>
+      <pubDate>Mon, 14 Dec 2026 01:23:37 GMT</pubDate>
+      <description>News · GMA News · Published Dec 13, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
     <item>
       <title>Reversing farm job losses to require billions, DA says</title>
       <link>https://bworldonline.com/agribusiness/2026/12/13/800681/reversing-farm-job-losses-to-require-billions-da-says/</link>
@@ -55,6 +86,17 @@
       <dc:creator>Sayidcali Abubakar Sheikh Ahmed, Abdullahi Mohamud Omar</dc:creator>
     </item>
     <item>
+      <title>Generative AI acceptance and apprehension about using AI at work: a cross-level study of technology insecurity and organizational ambidexterity</title>
+      <link>https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1999176/pdf</link>
+      <guid isPermaLink="false">22619f795afaa091</guid>
+      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Psychiatry · Published Dec 11, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Openness to change</category>
+      <category>AI at work</category>
+      <dc:creator>Xiaokai Li, Yinghe Wang, 徐治</dc:creator>
+    </item>
+    <item>
       <title>The impact of cognitive outsourcing to generative AI on teachers’ professional identity and teaching innovation behavior: evidence from technology anxiety and occupational self-efficacy</title>
       <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2029702/pdf</link>
       <guid isPermaLink="false">13547ec4e9b14302</guid>
@@ -65,6 +107,36 @@
       <category>AI at work</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Qingjiang Yu, Kai Ma</dc:creator>
+    </item>
+    <item>
+      <title>When generative AI challenges teachers’ professional judgment: AI suggestion conflict and teaching decision deliberation through cognitive arousal and perceived risk</title>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2032816/pdf</link>
+      <guid isPermaLink="false">f197f64f8873049d</guid>
+      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <dc:creator>Wen Ban, Yiling Chen</dc:creator>
+    </item>
+    <item>
+      <title>Nursing leadership styles and staff outcomes in low- and middle-income countries: the roles of job satisfaction and organizational support: a mixed-methods systematic review</title>
+      <link>https://www.frontiersin.org/journals/health-services/articles/10.3389/frhs.2026.1967424/pdf</link>
+      <guid isPermaLink="false">6e11b7af968208ed</guid>
+      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Health Services · Published Dec 11, 2026 · Free to read. Topics: Employee well-being.</description>
+      <category>Peer-reviewed</category>
+      <category>Employee well-being</category>
+      <dc:creator>Jonas Annor Yeboah, Salomey Brown, Ephraim Kumi Senkyire</dc:creator>
+    </item>
+    <item>
+      <title>Advancing human–AI workforce transformation in higher education</title>
+      <link>https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1967559/pdf</link>
+      <guid isPermaLink="false">af6a364942d79cfa</guid>
+      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Education · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <dc:creator>Jessica Geraldine Borger</dc:creator>
     </item>
     <item>
       <title>Doomscrolling as a digital boundary condition: a three-wave moderated mediation study of psychological safety, innovative behavior, and organizational commitment among academics</title>
@@ -116,47 +188,6 @@
       <category>Peer-reviewed</category>
       <category>AI at work</category>
       <dc:creator>Marina Traikou</dc:creator>
-    </item>
-    <item>
-      <title>Generative AI acceptance and apprehension about using AI at work: a cross-level study of technology insecurity and organizational ambidexterity</title>
-      <link>https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1999176/pdf</link>
-      <guid isPermaLink="false">22619f795afaa091</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychiatry · Published Dec 11, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Openness to change</category>
-      <category>AI at work</category>
-      <dc:creator>Xiaokai Li, Yinghe Wang, 徐治</dc:creator>
-    </item>
-    <item>
-      <title>When generative AI challenges teachers’ professional judgment: AI suggestion conflict and teaching decision deliberation through cognitive arousal and perceived risk</title>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2032816/pdf</link>
-      <guid isPermaLink="false">f197f64f8873049d</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Wen Ban, Yiling Chen</dc:creator>
-    </item>
-    <item>
-      <title>Nursing leadership styles and staff outcomes in low- and middle-income countries: the roles of job satisfaction and organizational support: a mixed-methods systematic review</title>
-      <link>https://www.frontiersin.org/journals/health-services/articles/10.3389/frhs.2026.1967424/pdf</link>
-      <guid isPermaLink="false">6e11b7af968208ed</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Health Services · Published Dec 11, 2026 · Free to read. Topics: Employee well-being.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <dc:creator>Jonas Annor Yeboah, Salomey Brown, Ephraim Kumi Senkyire</dc:creator>
-    </item>
-    <item>
-      <title>Advancing human–AI workforce transformation in higher education</title>
-      <link>https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1967559/pdf</link>
-      <guid isPermaLink="false">af6a364942d79cfa</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Education · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Jessica Geraldine Borger</dc:creator>
     </item>
     <item>
       <title>Attitudes toward artificial intelligence among nursing students: Associations with psychological distress and perceptions of the educational environment</title>
@@ -465,16 +496,6 @@
       <category>AI at work</category>
     </item>
     <item>
-      <title>AI capabilities and digital transformation: the mediating role of learning from failures and the moderating role of cognitive style</title>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1999218/pdf</link>
-      <guid isPermaLink="false">ace310f2d7a7fb44</guid>
-      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 9, 2026 · Free to read. Topics: Organizational change.</description>
-      <category>Peer-reviewed</category>
-      <category>Organizational change</category>
-      <dc:creator>Yongzhi Shi, Chaoyong Tang</dc:creator>
-    </item>
-    <item>
       <title>A compartmental model of artificial intelligence-induced career anxiety dynamics among university students in Bangladesh</title>
       <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0356216&amp;type=printable</link>
       <guid isPermaLink="false">a9b639d4e5c0362c</guid>
@@ -483,6 +504,16 @@
       <category>Peer-reviewed</category>
       <category>AI at work</category>
       <dc:creator>Haridas Kumar Das, Mili Saha, Goutam Saha</dc:creator>
+    </item>
+    <item>
+      <title>AI capabilities and digital transformation: the mediating role of learning from failures and the moderating role of cognitive style</title>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1999218/pdf</link>
+      <guid isPermaLink="false">ace310f2d7a7fb44</guid>
+      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 9, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>Peer-reviewed</category>
+      <category>Organizational change</category>
+      <dc:creator>Yongzhi Shi, Chaoyong Tang</dc:creator>
     </item>
     <item>
       <title>Jobless Filipinos breach 3M anew in October</title>
@@ -598,38 +629,6 @@
       <description>News · BBC News (Business) · Published Dec 9, 2026 · Free to read. Topics: Organizational change.</description>
       <category>News</category>
       <category>Organizational change</category>
-    </item>
-    <item>
-      <title>Not the kind of ‘Wrapped’ employees wanted: Spotify slashes 5pc of global staff</title>
-      <link>https://www.malaymail.com/news/money/2026/12/09/not-the-kind-of-wrapped-employees-wanted-spotify-slashes-5pc-of-global-staff/246578</link>
-      <guid isPermaLink="false">2c6fc00b1e34ea6f</guid>
-      <pubDate>Wed, 09 Dec 2026 14:52:51 GMT</pubDate>
-      <description>News · Malay Mail (Money) · Published Dec 9, 2026 · Free to read. Topics: Organizational change, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Beyond Compliance: How Transformational Leadership and Supervision Shape LPDP Awardees' Academic Performance through Satisfaction</title>
-      <link>https://f1000research.com/articles/15-2032/pdf</link>
-      <guid isPermaLink="false">9a755bea5f2048ef</guid>
-      <pubDate>Wed, 09 Dec 2026 14:52:51 GMT</pubDate>
-      <description>Peer-reviewed · F1000Research · Published Dec 8, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Aulia Riski, Rino Rino, Novebri Novebri, Nia Kurnia, Zainuddin Latuconsina, Elna Marsye Pattinaja</dc:creator>
-    </item>
-    <item>
-      <title>CA confirms 3 cabinet secretaries</title>
-      <link>https://newsinfo.inquirer.net/2354702/ca-confirms-3-cabinet-secretaries</link>
-      <guid isPermaLink="false">7696750f504c19a4</guid>
-      <pubDate>Wed, 09 Dec 2026 07:57:33 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>postie</dc:creator>
     </item>
   </channel>
 </rss>
