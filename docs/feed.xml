@@ -6,13 +6,34 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:59:37 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:26:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Aboitiz Foundation expands digital training with AIDA Plus</title>
+      <link>https://www.sunstar.com.ph/davao/aboitiz-foundation-expands-digital-training-with-aida-plus</link>
+      <guid isPermaLink="false">df6b28c6e5c493a8</guid>
+      <pubDate>Mon, 14 Dec 2026 17:26:43 GMT</pubDate>
+      <description>News · SunStar · Published Dec 14, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Future of work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Sun Star Davao Digital</dc:creator>
+    </item>
+    <item>
+      <title>Digital transformation crucial to border security, says IT group</title>
+      <link>https://www.philstar.com/technology/2026/12/15/2576836/digital-transformation-crucial-border-security-says-it-group</link>
+      <guid isPermaLink="false">fe933daf4a8acdbb</guid>
+      <pubDate>Mon, 14 Dec 2026 17:26:43 GMT</pubDate>
+      <description>News · Philstar Business · Published Dec 14, 2026 · Free to read. Topics: Organizational change, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Organizational change</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
     <item>
       <title>Late bargain hunting nudges PSEi above 5,500</title>
       <link>https://business.inquirer.net/626504/late-bargain-hunting-nudges-psei-above-5500</link>
@@ -66,6 +87,16 @@
       <dc:creator>Alan Finkel</dc:creator>
     </item>
     <item>
+      <title>AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks</link>
+      <guid isPermaLink="false">064e9515f2d56f62</guid>
+      <pubDate>Mon, 14 Dec 2026 01:23:37 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Ben Doherty, Patrick Commins</dc:creator>
+    </item>
+    <item>
       <title>BARMM education ministry flags ‘anomalies’ in hiring of teachers</title>
       <link>https://newsinfo.inquirer.net/2357128/barmm-education-ministry-flags-anomalies-in-hiring-of-teachers</link>
       <guid isPermaLink="false">bc6197386f561447</guid>
@@ -75,16 +106,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>cbuban</dc:creator>
-    </item>
-    <item>
-      <title>AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks</link>
-      <guid isPermaLink="false">064e9515f2d56f62</guid>
-      <pubDate>Mon, 14 Dec 2026 01:23:37 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Ben Doherty</dc:creator>
     </item>
     <item>
       <title>Bicam agrees to increase DOLE's 2027 budget to P60.4 billion</title>
@@ -288,7 +309,7 @@
       <link>https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore</link>
       <guid isPermaLink="false">485471e41fc548fa</guid>
       <pubDate>Sat, 12 Dec 2026 02:54:40 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 12, 2026 · Free to read. Topics: Labor economics.</description>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 12, 2026 · Free to read. Topics: Labor economics.</description>
       <category>News</category>
       <category>Labor economics</category>
       <dc:creator>Marina Dunbar, agencies</dc:creator>
@@ -608,26 +629,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Louella Desiderio</dc:creator>
-    </item>
-    <item>
-      <title>Digital transformation and maturity levels of Turkish container ports</title>
-      <link>https://www.emerald.com/mabr/article-pdf/doi/10.1108/MABR-10-2025-0108/12031687/mabr-10-2025-0108en.pdf</link>
-      <guid isPermaLink="false">910af939321c7720</guid>
-      <pubDate>Wed, 09 Dec 2026 14:52:51 GMT</pubDate>
-      <description>Peer-reviewed · Maritime Business Review · Published Dec 10, 2026 · Free to read. Topics: Organizational change.</description>
-      <category>Peer-reviewed</category>
-      <category>Organizational change</category>
-      <dc:creator>Ömer CANBAZ, Murat YORULMAZ</dc:creator>
-    </item>
-    <item>
-      <title>Spotify cuts hundreds of jobs as it reshapes operations amid AI push</title>
-      <link>https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy</link>
-      <guid isPermaLink="false">c019b2654075fa03</guid>
-      <pubDate>Wed, 09 Dec 2026 14:52:51 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 9, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Reuters</dc:creator>
     </item>
   </channel>
 </rss>

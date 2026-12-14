@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T10:59:37Z",
- "count": 632,
+ "generated": "2026-12-14T17:26:43Z",
+ "count": 634,
  "topics": [
   {
    "id": "change-readiness",
@@ -98,6 +98,101 @@
      "jbarrion"
     ],
     "container": "Inquirer Business"
+   }
+  },
+  {
+   "id": "df6b28c6e5c493a8",
+   "title": "Aboitiz Foundation expands digital training with AIDA Plus",
+   "url": "https://www.sunstar.com.ph/davao/aboitiz-foundation-expands-digital-training-with-aida-plus",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-14T16:38:25Z",
+   "first_seen": "2026-12-14T17:26:43Z",
+   "window_days": 7,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "workforce training",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Sun Star Davao Digital"
+    ],
+    "container": "SunStar"
+   }
+  },
+  {
+   "id": "fe933daf4a8acdbb",
+   "title": "Digital transformation crucial to border security, says IT group",
+   "url": "https://www.philstar.com/technology/2026/12/15/2576836/digital-transformation-crucial-border-security-says-it-group",
+   "source": "Philstar Business",
+   "source_id": "philstar-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-14T16:00:00Z",
+   "first_seen": "2026-12-14T17:26:43Z",
+   "window_days": 7,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "Philstar Business",
+    "authors": []
+   }
+  },
+  {
+   "id": "064e9515f2d56f62",
+   "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-14T12:00:22Z",
+   "first_seen": "2026-12-14T01:23:37Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Ben Doherty",
+     "Patrick Commins"
+    ],
+    "container": "The Guardian"
    }
   },
   {
@@ -265,38 +360,6 @@
    }
   },
   {
-   "id": "064e9515f2d56f62",
-   "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-   "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-   "source": "The Guardian (Work & careers)",
-   "source_id": "guardian-work",
-   "layer": "news",
-   "type": "News",
-   "published": "2026-12-14T00:49:41Z",
-   "first_seen": "2026-12-14T01:23:37Z",
-   "window_days": 7,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "news",
-    "authors": [
-     "Ben Doherty"
-    ],
-    "container": "The Guardian"
-   }
-  },
-  {
    "id": "af72f9870d1f5ea7",
    "title": "We’ve tried everything to get off our phones. These 15 things work (and make great gifts)",
    "url": "https://www.theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas",
@@ -427,8 +490,8 @@
    "id": "485471e41fc548fa",
    "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
    "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-   "source": "The Guardian (Technology)",
-   "source_id": "guardian-technology",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
    "layer": "news",
    "type": "News",
    "published": "2026-12-12T03:13:27Z",

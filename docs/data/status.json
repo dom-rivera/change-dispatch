@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:59:37Z",
+ "generated": "2026-12-14T17:26:43Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -229,7 +229,7 @@
    "layer": "preprint",
    "ok": true,
    "found": 826,
-   "kept": 8,
+   "kept": 7,
    "error": null,
    "newest_item": "2026-12-03T16:46:28Z",
    "stale": false
@@ -241,7 +241,7 @@
    "ok": false,
    "found": 0,
    "kept": 0,
-   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x77422b019bb0>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
+   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7673270d9280>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
   },
   {
    "id": "oecd-sem",
@@ -297,7 +297,7 @@
     "https://theconversation.com/topics/automation-4443/articles.atom",
     "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"
    ],
-   "newest_item": "2026-12-14T02:27:59Z",
+   "newest_item": "2026-12-14T16:41:55Z",
    "stale": false
   },
   {
@@ -309,7 +309,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-14T09:26:00Z",
+   "newest_item": "2026-12-14T16:00:00Z",
    "stale": false
   },
   {
@@ -321,7 +321,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-14T10:59:00Z",
+   "newest_item": "2026-12-14T14:55:53Z",
    "stale": false
   },
   {
@@ -333,7 +333,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-12-14T17:06:39Z",
+   "newest_item": "2026-12-14T19:23:56Z",
    "stale": false
   },
   {
@@ -345,7 +345,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/business/rss",
-   "newest_item": "2026-12-13T12:00:05Z",
+   "newest_item": "2026-12-14T11:00:21Z",
    "stale": false
   },
   {
@@ -357,7 +357,7 @@
    "kept": 4,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-14T10:03:54Z",
+   "newest_item": "2026-12-14T14:41:21Z",
    "stale": false
   },
   {
@@ -366,13 +366,13 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 6,
+   "kept": 5,
    "error": null,
    "feed_used": [
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-14T11:00:21Z",
+   "newest_item": "2026-12-14T17:14:51Z",
    "stale": false
   },
   {
@@ -380,11 +380,11 @@
    "name": "BBC News (Business)",
    "layer": "news",
    "ok": true,
-   "found": 52,
+   "found": 51,
    "kept": 1,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-14T10:01:31Z",
+   "newest_item": "2026-12-14T15:57:33Z",
    "stale": false
   },
   {
@@ -408,7 +408,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-14T09:58:47Z",
+   "newest_item": "2026-12-14T17:20:24Z",
    "stale": false
   },
   {
@@ -432,7 +432,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.hrdive.com/feeds/news/",
-   "newest_item": "2026-12-11T21:02:00Z",
+   "newest_item": "2026-12-14T17:22:00Z",
    "stale": false
   },
   {
@@ -447,7 +447,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-14T10:17:09Z",
+   "newest_item": "2026-12-14T14:56:44Z",
    "stale": false
   },
   {
@@ -462,7 +462,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-14T11:00:17Z",
+   "newest_item": "2026-12-14T17:15:00Z",
    "stale": false
   },
   {
@@ -479,11 +479,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 15,
+   "found": 27,
    "kept": 1,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-14T10:13:27Z",
+   "newest_item": "2026-12-14T17:08:08Z",
    "stale": false
   },
   {
