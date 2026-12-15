@@ -6,13 +6,110 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:06:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:02:45 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Marcos approves P20,000 year-end bonus for workers</title>
+      <link>https://bworldonline.com/the-nation/2026/12/15/801403/marcos-approves-p20000-year-end-bonus-for-workers/</link>
+      <guid isPermaLink="false">55f0af6edf5e0dfe</guid>
+      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 15, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>IT-BPM sector banks on GCC growth to hit $50-billion target</title>
+      <link>https://bworldonline.com/corporate/2026/12/15/801380/it-bpm-sector-banks-on-gcc-growth-to-hit-50-billion-target/</link>
+      <guid isPermaLink="false">eb698665a8cc0f85</guid>
+      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 15, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Future of work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>Electronic Human Resource Management: Artificial Intelligence Adoption in Recruitment Processes of Slovak Enterprises</title>
+      <link>https://doi.org/10.3390/systems14121618</link>
+      <guid isPermaLink="false">e28bbe4b10f0cd6d</guid>
+      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
+      <description>Peer-reviewed · Systems · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <dc:creator>Michal Urbanovič, Martin Holubčík, Gabriel Koman, Patrik Boršoš</dc:creator>
+    </item>
+    <item>
+      <title>Digital Leadership and FinTech Adoption in SMEs: The Roles of Technological Readiness, Digital Mindset, and Resistance to Change</title>
+      <link>https://doi.org/10.3390/jtaer21120475</link>
+      <guid isPermaLink="false">c9e30dc5b56ba018</guid>
+      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
+      <description>Peer-reviewed · Journal of theoretical and applied electronic commerce research · Published Dec 14, 2026 · Free to read. Topics: Change readiness, Openness to change, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Change readiness</category>
+      <category>Openness to change</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Aklilu Alemu Wolde, Jiafei Jin, Qaiser Mohi Ud Din</dc:creator>
+    </item>
+    <item>
+      <title>AI literacy, attitudes, and confidence toward healthcare AI among college students: Implications for digital health readiness and workforce preparedness</title>
+      <link>https://doi.org/10.1371/journal.pdig.0001880</link>
+      <guid isPermaLink="false">a24f6ef250f61f9a</guid>
+      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
+      <description>Peer-reviewed · PLOS Digital Health · Published Dec 14, 2026 · Free to read. Topics: Change readiness, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Change readiness</category>
+      <category>AI at work</category>
+      <dc:creator>Keren Dopelt, Rok Hrzic</dc:creator>
+    </item>
+    <item>
+      <title>Measuring AI-Related Ability, Motivation, and Opportunity Among Health Care Professionals: Scoping Review of Instruments and Scales</title>
+      <link>https://doi.org/10.2196/105085</link>
+      <guid isPermaLink="false">d6240aa5ed3968b9</guid>
+      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
+      <description>Peer-reviewed · JMIR AI · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <dc:creator>Anke van Treek, Simone J. W. Verhagen, Lilian Lechner, Joris Van Ruysseveldt, Maitta Spronken</dc:creator>
+    </item>
+    <item>
+      <title>Associations of digital leadership and AI acceptance with innovative work behaviour, organisational digital transformation, and job performance among teachers</title>
+      <link>https://doi.org/10.1371/journal.pone.0364520</link>
+      <guid isPermaLink="false">c9c52ad08abf6a19</guid>
+      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
+      <description>Peer-reviewed · PLoS ONE · Published Dec 14, 2026 · Free to read. Topics: Openness to change, Organizational change, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Openness to change</category>
+      <category>Organizational change</category>
+      <category>AI at work</category>
+      <dc:creator>Önder Dölen, Mehmet Yaşar KILIÇ</dc:creator>
+    </item>
+    <item>
+      <title>Empowering leadership for decent work and knowledge management in the air force: An exploratory study</title>
+      <link>https://doi.org/10.14195/1647-8606_69_5</link>
+      <guid isPermaLink="false">ea901811ff30afde</guid>
+      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
+      <description>Peer-reviewed · Psychologica · Published Dec 14, 2026 · Free to read. Topics: Leadership and change communication.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <dc:creator>João Victor Costa Leite Teixeira, Leonor Pais, Nuno Rebelo dos Santos, Bruno C. de Sousa</dc:creator>
+    </item>
+    <item>
+      <title>The Impact of Transformational Leadership, Work Thriving, and Organizational Tenure on Turnover Intention: A Moderated Mediation Model</title>
+      <link>https://journals.copmadrid.org/jwop/files/1576-5962-jwop-42-e260779.pdf</link>
+      <guid isPermaLink="false">fcf5564b50dbb2ab</guid>
+      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
+      <description>Peer-reviewed · Journal of Work and Organizational Psychology · Published Dec 1, 2026 · Free to read. Topics: Leadership and change communication.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <dc:creator>Nuno Miguel Vieira Rodrigues, Teresa Rebelo, Naira Delgado</dc:creator>
+    </item>
     <item>
       <title>Women and AI in European workplaces</title>
       <link>https://doi.org/10.1787/bebbf316-en</link>
@@ -172,7 +269,7 @@
       <link>https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks</link>
       <guid isPermaLink="false">064e9515f2d56f62</guid>
       <pubDate>Mon, 14 Dec 2026 01:23:37 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Ben Doherty, Patrick Commins</dc:creator>
@@ -538,97 +635,6 @@
       <category>News</category>
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Wobbly legs</title>
-      <link>https://www.philstar.com/business/2026/12/11/2575944/wobbly-legs</link>
-      <guid isPermaLink="false">4379b1ac0a5e564d</guid>
-      <pubDate>Fri, 11 Dec 2026 02:55:30 GMT</pubDate>
-      <description>News · Philstar Business · Published Dec 10, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Boo Chanco</dc:creator>
-    </item>
-    <item>
-      <title>Central Luzon minimum wage earners to get P45 hike on Dec. 30</title>
-      <link>https://newsinfo.inquirer.net/2355869/central-luzon-minimum-wage-earners-to-get-p45-hike-on-dec-30</link>
-      <guid isPermaLink="false">fa4d8d529a03301b</guid>
-      <pubDate>Thu, 10 Dec 2026 16:52:01 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 10, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cbuban</dc:creator>
-    </item>
-    <item>
-      <title>Central Visayas jobless rate hits 6.3%</title>
-      <link>https://www.sunstar.com.ph/cebu/central-visayas-jobless-rate-hits-63</link>
-      <guid isPermaLink="false">b07d6e43f185d8fa</guid>
-      <pubDate>Thu, 10 Dec 2026 16:52:01 GMT</pubDate>
-      <description>News · SunStar · Published Dec 10, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Katlene O. Cacho</dc:creator>
-    </item>
-    <item>
-      <title>Indian central bank issues guidelines on financial sector AI adoption</title>
-      <link>https://www.channelnewsasia.com/business/indian-central-bank-issues-guidelines-financial-sector-ai-adoption-6694496</link>
-      <guid isPermaLink="false">4249f318dbed4e07</guid>
-      <pubDate>Thu, 10 Dec 2026 11:34:29 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 10, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-    </item>
-    <item>
-      <title>Employee behavioral responses to digital transformation in hospitality</title>
-      <link>https://www.emerald.com/ihr/article-pdf/doi/10.1108/IHR-06-2026-0056/12033097/ihr-06-2026-0056en.pdf</link>
-      <guid isPermaLink="false">7a9cf5e655950593</guid>
-      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
-      <description>Peer-reviewed · International Hospitality Review · Published Dec 11, 2026 · Free to read. Topics: Organizational change.</description>
-      <category>Peer-reviewed</category>
-      <category>Organizational change</category>
-      <dc:creator>Evangelia Z. Mavraki, Irini Dimou</dc:creator>
-    </item>
-    <item>
-      <title>OWWA chief bats for new law against online, cross-border recruitment</title>
-      <link>https://newsinfo.inquirer.net/2355718/owwa-chief-bats-for-new-law-against-online-cross-border-recruitment</link>
-      <guid isPermaLink="false">87949d4c241f85bd</guid>
-      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 10, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>jvicente</dc:creator>
-    </item>
-    <item>
-      <title>Worried by AI data collectors, South Korean publishers team up to negotiate book deals</title>
-      <link>https://www.channelnewsasia.com/business/worried-ai-data-collectors-south-korean-publishers-team-up-negotiate-book-deals-6679706</link>
-      <guid isPermaLink="false">7cf8888941ac15f9</guid>
-      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 10, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-    </item>
-    <item>
-      <title>Unemployment insurance websites down in several US states after suspected cyberattack</title>
-      <link>https://www.channelnewsasia.com/business/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack-6671601</link>
-      <guid isPermaLink="false">fb518cc018c7cbab</guid>
-      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 10, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-    </item>
-    <item>
-      <title>AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves</title>
-      <link>https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711</link>
-      <guid isPermaLink="false">c115b4d5eb84526c</guid>
-      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
-      <description>Expert analysis · The Conversation · Published Dec 10, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Expert analysis</category>
-      <category>AI at work</category>
-      <dc:creator>Abu Barkat ullah (Barkat), Associate Professor of Cyber Security, University of Canberra, Mohiuddin Ahmed, Associate Professor, Adelaide University</dc:creator>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T07:06:43Z",
+ "generated": "2026-12-15T16:02:45Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -59,12 +59,12 @@
    "name": "Journal of Applied Psychology",
    "layer": "research",
    "ok": true,
-   "found": 11,
+   "found": 12,
    "kept": 0,
    "error": null,
    "openalex_source": "https://openalex.org/S166002381",
    "journal_matched": "Journal of Applied Psychology",
-   "newest_item": "2026-12-03T00:00:00Z",
+   "newest_item": "2026-12-14T00:00:00Z",
    "stale": false
   },
   {
@@ -78,7 +78,7 @@
    "openalex_source": "https://openalex.org/S174197836",
    "journal_matched": "Asian Journal Of Social Psychology",
    "diagnostic": {
-    "recent_any_type": 5,
+    "recent_any_type": 6,
     "recent_free": 0,
     "latest_in_openalex": "2026-12-01"
    }
@@ -104,12 +104,12 @@
    "name": "Frontiers in Organizational Psychology",
    "layer": "research",
    "ok": true,
-   "found": 18,
+   "found": 19,
    "kept": 6,
    "error": null,
    "openalex_source": "https://openalex.org/S4387291118",
    "journal_matched": "Frontiers in Organizational Psychology",
-   "newest_item": "2026-12-11T00:00:00Z",
+   "newest_item": "2026-12-14T00:00:00Z",
    "stale": false
   },
   {
@@ -117,8 +117,8 @@
    "name": "Journal of Work and Organizational Psychology",
    "layer": "research",
    "ok": true,
-   "found": 2,
-   "kept": 1,
+   "found": 3,
+   "kept": 2,
    "error": null,
    "openalex_source": "https://openalex.org/S2898581472",
    "journal_matched": "Journal of Work and Organizational Psychology",
@@ -130,12 +130,12 @@
    "name": "Judgment and Decision Making",
    "layer": "research",
    "ok": true,
-   "found": 9,
+   "found": 10,
    "kept": 0,
    "error": null,
    "openalex_source": "https://openalex.org/S179575189",
    "journal_matched": "Judgment and Decision Making",
-   "newest_item": "2026-11-24T00:00:00Z",
+   "newest_item": "2026-12-14T00:00:00Z",
    "stale": false
   },
   {
@@ -156,7 +156,7 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 292,
+   "found": 291,
    "kept": 94,
    "error": null,
    "results_per_phrase": {
@@ -178,21 +178,21 @@
     "technostress": 25,
     "AI adoption employees": 0,
     "attitudes toward AI": 25,
-    "AI acceptance": 24,
+    "AI acceptance": 25,
     "technology acceptance employees": 0,
     "change leadership": 9,
     "transformational leadership": 25,
     "leadership development": 25,
     "remote work": 25,
     "hybrid work": 19,
-    "reskilling": 17,
+    "reskilling": 19,
     "upskilling": 25,
     "job redesign": 0,
     "nudge": 25,
-    "status quo bias": 1,
+    "status quo bias": 2,
     "loss aversion": 20
    },
-   "dropped_low_h_index": 124,
+   "dropped_low_h_index": 126,
    "min_h_index": 30,
    "newest_item": "2027-01-01T00:00:00Z",
    "stale": false
@@ -202,7 +202,7 @@
    "name": "Philippine research search",
    "layer": "research",
    "ok": true,
-   "found": 63,
+   "found": 62,
    "kept": 5,
    "error": null,
    "results_per_phrase": {
@@ -218,7 +218,7 @@
     "self-efficacy": 12,
     "change": 25
    },
-   "dropped_low_h_index": 59,
+   "dropped_low_h_index": 60,
    "min_h_index": 30,
    "newest_item": "2026-12-14T00:00:00Z",
    "stale": false
@@ -241,7 +241,7 @@
    "ok": false,
    "found": 0,
    "kept": 0,
-   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x75be93565910>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
+   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7f55d030e9c0>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
   },
   {
    "id": "oecd-sem",
@@ -309,7 +309,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-15T05:30:00Z",
+   "newest_item": "2026-12-15T08:45:00Z",
    "stale": false
   },
   {
@@ -318,10 +318,10 @@
    "layer": "news",
    "ok": true,
    "found": 30,
-   "kept": 0,
+   "kept": 2,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-15T06:26:51Z",
+   "newest_item": "2026-12-15T16:02:20Z",
    "stale": false
   },
   {
@@ -333,7 +333,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-12-15T10:32:08Z",
+   "newest_item": "2026-12-15T23:24:48Z",
    "stale": false
   },
   {
@@ -341,11 +341,11 @@
    "name": "The Guardian (Business)",
    "layer": "news",
    "ok": true,
-   "found": 19,
+   "found": 18,
    "kept": 2,
    "error": null,
    "feed_used": "https://www.theguardian.com/business/rss",
-   "newest_item": "2026-12-14T17:21:14Z",
+   "newest_item": "2026-12-15T13:55:23Z",
    "stale": false
   },
   {
@@ -354,10 +354,10 @@
    "layer": "news",
    "ok": true,
    "found": 36,
-   "kept": 3,
+   "kept": 2,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-14T22:54:36Z",
+   "newest_item": "2026-12-15T14:00:03Z",
    "stale": false
   },
   {
@@ -366,13 +366,13 @@
    "layer": "news",
    "ok": true,
    "found": 39,
-   "kept": 6,
+   "kept": 4,
    "error": null,
    "feed_used": [
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-15T07:00:15Z",
+   "newest_item": "2026-12-15T16:07:07Z",
    "stale": false
   },
   {
@@ -380,11 +380,11 @@
    "name": "BBC News (Business)",
    "layer": "news",
    "ok": true,
-   "found": 52,
+   "found": 48,
    "kept": 1,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-15T04:05:57Z",
+   "newest_item": "2026-12-15T15:59:28Z",
    "stale": false
   },
   {
@@ -396,7 +396,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.npr.org/1006/rss.xml",
-   "newest_item": "2026-12-14T23:25:08Z",
+   "newest_item": "2026-12-15T11:30:00Z",
    "stale": false
   },
   {
@@ -408,7 +408,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-15T06:45:35Z",
+   "newest_item": "2026-12-15T14:56:53Z",
    "stale": false
   },
   {
@@ -440,14 +440,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 18,
+   "found": 19,
    "kept": 1,
    "error": null,
    "feed_used": [
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-15T06:20:43Z",
+   "newest_item": "2026-12-15T15:21:41Z",
    "stale": false
   },
   {
@@ -462,7 +462,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-15T06:55:14Z",
+   "newest_item": "2026-12-15T15:34:58Z",
    "stale": false
   },
   {
@@ -479,11 +479,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 9,
+   "found": 31,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-15T06:28:08Z",
+   "newest_item": "2026-12-15T14:53:43Z",
    "stale": false
   },
   {
@@ -495,7 +495,7 @@
    "kept": 3,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-15T06:00:00Z",
+   "newest_item": "2026-12-15T10:59:00Z",
    "stale": false
   }
  ]

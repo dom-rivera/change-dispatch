@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T07:06:43Z",
- "count": 642,
+ "generated": "2026-12-15T16:02:45Z",
+ "count": 651,
  "topics": [
   {
    "id": "change-readiness",
@@ -99,6 +99,70 @@
     ],
     "container": "OECD artificial intelligence papers",
     "doi": "https://doi.org/10.1787/bebbf316-en"
+   }
+  },
+  {
+   "id": "55f0af6edf5e0dfe",
+   "title": "Marcos approves P20,000 year-end bonus for workers",
+   "url": "https://bworldonline.com/the-nation/2026/12/15/801403/marcos-approves-p20000-year-end-bonus-for-workers/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-15T13:22:11Z",
+   "first_seen": "2026-12-15T16:02:45Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "year-end bonus",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "eb698665a8cc0f85",
+   "title": "IT-BPM sector banks on GCC growth to hit $50-billion target",
+   "url": "https://bworldonline.com/corporate/2026/12/15/801380/it-bpm-sector-banks-on-gcc-growth-to-hit-50-billion-target/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-15T12:34:48Z",
+   "first_seen": "2026-12-15T16:02:45Z",
+   "window_days": 7,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "it-bpm",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
    }
   },
   {
@@ -397,8 +461,8 @@
    "id": "064e9515f2d56f62",
    "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
    "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-   "source": "The Guardian (Technology)",
-   "source_id": "guardian-technology",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
    "layer": "news",
    "type": "News",
    "published": "2026-12-14T12:00:22Z",
@@ -588,6 +652,262 @@
      "Alan Finkel"
     ],
     "container": "The Guardian"
+   }
+  },
+  {
+   "id": "e28bbe4b10f0cd6d",
+   "title": "Electronic Human Resource Management: Artificial Intelligence Adoption in Recruitment Processes of Slovak Enterprises",
+   "url": "https://doi.org/10.3390/systems14121618",
+   "source": "Systems",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-15T16:02:45Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "artificial intelligence adoption",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Michal Urbanovič",
+     "Martin Holubčík",
+     "Gabriel Koman",
+     "Patrik Boršoš"
+    ],
+    "container": "Systems",
+    "volume": "14",
+    "issue": "12",
+    "first_page": "1618",
+    "doi": "https://doi.org/10.3390/systems14121618"
+   }
+  },
+  {
+   "id": "c9e30dc5b56ba018",
+   "title": "Digital Leadership and FinTech Adoption in SMEs: The Roles of Technological Readiness, Digital Mindset, and Resistance to Change",
+   "url": "https://doi.org/10.3390/jtaer21120475",
+   "source": "Journal of theoretical and applied electronic commerce research",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-15T16:02:45Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness",
+    "openness-to-change"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "readiness",
+     "kind": "weak",
+     "in_title": true
+    },
+    "openness-to-change": {
+     "phrase": "resistance to change",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Aklilu Alemu Wolde",
+     "Jiafei Jin",
+     "Qaiser Mohi Ud Din"
+    ],
+    "container": "Journal of theoretical and applied electronic commerce research",
+    "volume": "21",
+    "issue": "12",
+    "first_page": "475",
+    "doi": "https://doi.org/10.3390/jtaer21120475"
+   }
+  },
+  {
+   "id": "a24f6ef250f61f9a",
+   "title": "AI literacy, attitudes, and confidence toward healthcare AI among college students: Implications for digital health readiness and workforce preparedness",
+   "url": "https://doi.org/10.1371/journal.pdig.0001880",
+   "source": "PLOS Digital Health",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-15T16:02:45Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness",
+    "ai-at-work"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "readiness",
+     "kind": "weak",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai literacy",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Keren Dopelt",
+     "Rok Hrzic"
+    ],
+    "container": "PLOS Digital Health",
+    "volume": "5",
+    "issue": "12",
+    "first_page": "e0001880",
+    "last_page": "e0001880",
+    "doi": "https://doi.org/10.1371/journal.pdig.0001880"
+   }
+  },
+  {
+   "id": "d6240aa5ed3968b9",
+   "title": "Measuring AI-Related Ability, Motivation, and Opportunity Among Health Care Professionals: Scoping Review of Instruments and Scales",
+   "url": "https://doi.org/10.2196/105085",
+   "source": "JMIR AI",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-15T16:02:45Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Anke van Treek",
+     "Simone J. W. Verhagen",
+     "Lilian Lechner",
+     "Joris Van Ruysseveldt",
+     "Maitta Spronken"
+    ],
+    "container": "JMIR AI",
+    "volume": "5",
+    "first_page": "e105085",
+    "last_page": "e105085",
+    "doi": "https://doi.org/10.2196/105085"
+   }
+  },
+  {
+   "id": "c9c52ad08abf6a19",
+   "title": "Associations of digital leadership and AI acceptance with innovative work behaviour, organisational digital transformation, and job performance among teachers",
+   "url": "https://doi.org/10.1371/journal.pone.0364520",
+   "source": "PLoS ONE",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-15T16:02:45Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change",
+    "organizational-change",
+    "ai-at-work"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "ai acceptance",
+     "kind": "strong",
+     "in_title": true
+    },
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Önder Dölen",
+     "Mehmet Yaşar KILIÇ"
+    ],
+    "container": "PLoS ONE",
+    "volume": "21",
+    "issue": "12",
+    "first_page": "e0364520",
+    "last_page": "e0364520",
+    "doi": "https://doi.org/10.1371/journal.pone.0364520"
+   }
+  },
+  {
+   "id": "ea901811ff30afde",
+   "title": "Empowering leadership for decent work and knowledge management in the air force: An exploratory study",
+   "url": "https://doi.org/10.14195/1647-8606_69_5",
+   "source": "Psychologica",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-15T16:02:45Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "empowering leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "João Victor Costa Leite Teixeira",
+     "Leonor Pais",
+     "Nuno Rebelo dos Santos",
+     "Bruno C. de Sousa"
+    ],
+    "container": "Psychologica",
+    "volume": "69",
+    "first_page": "e069005",
+    "last_page": "e069005",
+    "doi": "https://doi.org/10.14195/1647-8606_69_5"
    }
   },
   {
@@ -4650,50 +4970,6 @@
    }
   },
   {
-   "id": "39a3c476bb592b9a",
-   "title": "AI as a New Voice in the Multidisciplinary Team: An Interpretative Phenomenological Study of Interprofessional Collaboration in Mental Health Practice",
-   "url": "https://www.mdpi.com/2039-4403/16/12/449/pdf",
-   "source": "Nursing Reports",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-04T00:00:00Z",
-   "first_seen": "2026-12-05T18:26:35Z",
-   "window_days": 60,
-   "topics": [
-    "well-being",
-    "ai-at-work"
-   ],
-   "why": {
-    "well-being": {
-     "phrase": "mental health",
-     "kind": "weak",
-     "in_title": true
-    },
-    "ai-at-work": {
-     "phrase": "ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Hani Mohammed Alghamdi",
-     "Seham Mansour Alyousef",
-     "Sami Abdulrahman Alhamidi"
-    ],
-    "container": "Nursing Reports",
-    "volume": "16",
-    "issue": "12",
-    "first_page": "449",
-    "doi": "https://doi.org/10.3390/nursrep16120449"
-   }
-  },
-  {
    "id": "7cb5791548bf98db",
    "title": "Remote work practices and employee engagement in Jordanian telecommunications organizations: the moderating role of isolation level",
    "url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2762435?needAccess=true",
@@ -4767,6 +5043,50 @@
     ],
     "container": "Humanities and Social Sciences Communications",
     "doi": "https://doi.org/10.1057/s41599-026-09746-9"
+   }
+  },
+  {
+   "id": "39a3c476bb592b9a",
+   "title": "AI as a New Voice in the Multidisciplinary Team: An Interpretative Phenomenological Study of Interprofessional Collaboration in Mental Health Practice",
+   "url": "https://www.mdpi.com/2039-4403/16/12/449/pdf",
+   "source": "Nursing Reports",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-05T18:26:35Z",
+   "window_days": 60,
+   "topics": [
+    "well-being",
+    "ai-at-work"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "mental health",
+     "kind": "weak",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Hani Mohammed Alghamdi",
+     "Seham Mansour Alyousef",
+     "Sami Abdulrahman Alhamidi"
+    ],
+    "container": "Nursing Reports",
+    "volume": "16",
+    "issue": "12",
+    "first_page": "449",
+    "doi": "https://doi.org/10.3390/nursrep16120449"
    }
   },
   {
@@ -6145,6 +6465,42 @@
    }
   },
   {
+   "id": "fcf5564b50dbb2ab",
+   "title": "The Impact of Transformational Leadership, Work Thriving, and Organizational Tenure on Turnover Intention: A Moderated Mediation Model",
+   "url": "https://journals.copmadrid.org/jwop/files/1576-5962-jwop-42-e260779.pdf",
+   "source": "Journal of Work and Organizational Psychology",
+   "source_id": "jwop",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-15T16:02:45Z",
+   "window_days": 90,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Nuno Miguel Vieira Rodrigues",
+     "Teresa Rebelo",
+     "Naira Delgado"
+    ],
+    "container": "Journal of Work and Organizational Psychology",
+    "volume": "42",
+    "doi": "https://doi.org/10.5093/jwop2026a11"
+   }
+  },
+  {
    "id": "31f5454441d3567d",
    "title": "Examining the implementation and adaption of a large-scale, multi-site sustainable change initiative in diverse healthcare contexts: protocol for a mixed-methods study of European kidney centres participating as pilot sites in the KitNewCare project",
    "url": "https://bmjopen.bmj.com/content/bmjopen/16/12/e125606.full.pdf",
@@ -6352,41 +6708,6 @@
    }
   },
   {
-   "id": "ca788082b1084e08",
-   "title": "Nursing students’ and educators’ experiences of conflict resolution and perceived leadership development during clinical internships: a qualitative content analysis",
-   "url": "https://doi.org/10.1186/s12912-026-05725-2",
-   "source": "BMC Nursing",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-01T00:00:00Z",
-   "first_seen": "2026-12-02T17:29:07Z",
-   "window_days": 60,
-   "topics": [
-    "leadership"
-   ],
-   "why": {
-    "leadership": {
-     "phrase": "leadership development",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Moluk Pouralizadeh",
-     "Ali Bazzi",
-     "Abbas Ebadi"
-    ],
-    "container": "BMC Nursing",
-    "doi": "https://doi.org/10.1186/s12912-026-05725-2"
-   }
-  },
-  {
    "id": "adde126244c3e9f4",
    "title": "Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary",
    "url": "https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481",
@@ -6420,6 +6741,41 @@
     "first_page": "1",
     "last_page": "32",
     "doi": "https://doi.org/10.14267/1588970x.2026.033"
+   }
+  },
+  {
+   "id": "ca788082b1084e08",
+   "title": "Nursing students’ and educators’ experiences of conflict resolution and perceived leadership development during clinical internships: a qualitative content analysis",
+   "url": "https://doi.org/10.1186/s12912-026-05725-2",
+   "source": "BMC Nursing",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "leadership development",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Moluk Pouralizadeh",
+     "Ali Bazzi",
+     "Abbas Ebadi"
+    ],
+    "container": "BMC Nursing",
+    "doi": "https://doi.org/10.1186/s12912-026-05725-2"
    }
   },
   {
@@ -9322,48 +9678,6 @@
    }
   },
   {
-   "id": "eb1e7bafe011b874",
-   "title": "MENGELOLA EFISIENSI DAN AUTENTISITAS DALAM PEMASARAN KONTEN BERBASIS GENERATIVE AI PADA UMKM: INTEGRASI TECHNOLOGY–ORGANIZATION–ENVIRONMENT, RESOURCE-BASED VIEW, DAN SOCIO-TECHNICAL SYSTEMS THEORY",
-   "url": "https://journal.unpas.ac.id/index.php/pendas/article/download/76110/44602",
-   "source": "Pendas Jurnal Ilmiah Pendidikan Dasar",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-25T00:00:00Z",
-   "first_seen": "2026-12-01T12:13:46Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "generative ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Hasyim",
-     "Karin Rimina Bangun",
-     "Nesah Sartika Harahap",
-     "Cindy Lastiur Silaen",
-     "Ageng Jihan Faradilla",
-     "Dea Divella Br Tarigan"
-    ],
-    "container": "Pendas Jurnal Ilmiah Pendidikan Dasar",
-    "volume": "11",
-    "issue": "4",
-    "first_page": "550",
-    "last_page": "569",
-    "doi": "https://doi.org/10.23969/jp.v11i04.76110"
-   }
-  },
-  {
    "id": "b201f64423e3b4b6",
    "title": "Factors associated with attitudes toward generative artificial intelligence among healthcare professionals: a cross-sectional survey using multi-group structural equation modeling",
    "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1997260/pdf",
@@ -9486,6 +9800,48 @@
     "first_page": "186",
     "last_page": "205",
     "doi": "https://doi.org/10.33215/3f1bv861"
+   }
+  },
+  {
+   "id": "eb1e7bafe011b874",
+   "title": "MENGELOLA EFISIENSI DAN AUTENTISITAS DALAM PEMASARAN KONTEN BERBASIS GENERATIVE AI PADA UMKM: INTEGRASI TECHNOLOGY–ORGANIZATION–ENVIRONMENT, RESOURCE-BASED VIEW, DAN SOCIO-TECHNICAL SYSTEMS THEORY",
+   "url": "https://journal.unpas.ac.id/index.php/pendas/article/download/76110/44602",
+   "source": "Pendas Jurnal Ilmiah Pendidikan Dasar",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-25T00:00:00Z",
+   "first_seen": "2026-12-01T12:13:46Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "generative ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Hasyim",
+     "Karin Rimina Bangun",
+     "Nesah Sartika Harahap",
+     "Cindy Lastiur Silaen",
+     "Ageng Jihan Faradilla",
+     "Dea Divella Br Tarigan"
+    ],
+    "container": "Pendas Jurnal Ilmiah Pendidikan Dasar",
+    "volume": "11",
+    "issue": "4",
+    "first_page": "550",
+    "last_page": "569",
+    "doi": "https://doi.org/10.23969/jp.v11i04.76110"
    }
   },
   {
@@ -9905,7 +10261,7 @@
   {
    "id": "b48f0239f09c9d71",
    "title": "Factors associated with teachers' adoption of Artificial Intelligence in Vietnamese high schools",
-   "url": "https://doi.org/10.1016/j.ssaho.2026.104008",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590291126015767/pdf",
    "source": "Social Sciences & Humanities Open",
    "source_id": "core-search",
    "layer": "research",
