@@ -6,13 +6,35 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:03:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:41:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>People, not technology, must drive business success</title>
+      <link>https://business.inquirer.net/626695/people-not-technology-must-drive-business-success</link>
+      <guid isPermaLink="false">bd0d2fea12c7027b</guid>
+      <pubDate>Tue, 15 Dec 2026 21:41:43 GMT</pubDate>
+      <description>News · Inquirer Business · Published Dec 16, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>NewsPublish</dc:creator>
+    </item>
+    <item>
+      <title>Remittances soared to 10-mo high of $3.3B in Oct</title>
+      <link>https://business.inquirer.net/626651/remittances-soared-to-10-mo-high-of-3-3b-in-oct</link>
+      <guid isPermaLink="false">5ad70400f34417bb</guid>
+      <pubDate>Tue, 15 Dec 2026 21:41:43 GMT</pubDate>
+      <description>News · Inquirer Business · Published Dec 16, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>NewsPublish</dc:creator>
+    </item>
     <item>
       <title>Marcos approves P20,000 year-end bonus for workers</title>
       <link>https://bworldonline.com/the-nation/2026/12/15/801403/marcos-approves-p20000-year-end-bonus-for-workers/</link>
@@ -614,27 +636,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>postie</dc:creator>
-    </item>
-    <item>
-      <title>Why AI rollouts stall before they scale: The 3Cs leaders often overlook</title>
-      <link>https://business.inquirer.net/625794/why-ai-rollouts-stall-before-they-scale-the-3cs-leaders-often-overlook</link>
-      <guid isPermaLink="false">bce3ba14d61b6777</guid>
-      <pubDate>Fri, 11 Dec 2026 02:55:30 GMT</pubDate>
-      <description>News · Inquirer Business · Published Dec 11, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>NewsPublish</dc:creator>
-    </item>
-    <item>
-      <title>El Niño, slowing industries likely factors in unemployment rise --DOLE</title>
-      <link>https://www.gmanetwork.com/news/money/economy/1012284/el-ni-o-slowing-industries-likely-factors-in-unemployment-rise-dole/story/</link>
-      <guid isPermaLink="false">f713d65b72b356ef</guid>
-      <pubDate>Fri, 11 Dec 2026 02:55:30 GMT</pubDate>
-      <description>News · GMA News · Published Dec 10, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
     </item>
   </channel>
 </rss>
