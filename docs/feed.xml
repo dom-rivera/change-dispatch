@@ -6,13 +6,94 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:26:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:06:43 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Women and AI in European workplaces</title>
+      <link>https://doi.org/10.1787/bebbf316-en</link>
+      <guid isPermaLink="false">11690a3928f9ad9d</guid>
+      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
+      <description>Institutional · OECD (Artificial Intelligence) · Published Dec 17, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Institutional</category>
+      <category>AI at work</category>
+      <dc:creator>OECD</dc:creator>
+    </item>
+    <item>
+      <title>[Vantage Point] Surviving Noche Buena: All I want for Christmas is … two onions</title>
+      <link>https://www.rappler.com/voices/newsletters/vantage-point-surviving-noche-buena-christmas-budget-inflation/</link>
+      <guid isPermaLink="false">7659e1c4d29287fd</guid>
+      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
+      <description>News · Rappler · Published Dec 15, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Val A. Villanueva</dc:creator>
+    </item>
+    <item>
+      <title>A new machine-resistant font confounds AI crawlers to help protect creative work</title>
+      <link>https://theconversation.com/a-new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work-298481</link>
+      <guid isPermaLink="false">46ea05d1841df970</guid>
+      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
+      <description>Expert analysis · The Conversation · Published Dec 15, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Expert analysis</category>
+      <category>AI at work</category>
+      <dc:creator>Lisa Waller, Professor of Digital Communication, RMIT University, Ben Lyall, Lecturer, Digital Communication</dc:creator>
+    </item>
+    <item>
+      <title>From survival to scale: SMEs eye growth in 2027 despite rising costs and foreign competition</title>
+      <link>https://www.malaymail.com/news/money/2026/12/15/from-survival-to-scale-smes-eye-growth-in-2027-despite-rising-costs-and-foreign-competition/247140</link>
+      <guid isPermaLink="false">c8b98fea663d8e24</guid>
+      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
+      <description>News · Malay Mail (Money) · Published Dec 14, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>This job market is exhausting for everyone</title>
+      <link>https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/</link>
+      <guid isPermaLink="false">beedd092fcbcfc1a</guid>
+      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
+      <description>News · HR Dive · Published Dec 14, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Kathryn Moody</dc:creator>
+    </item>
+    <item>
+      <title>‘The new wrinkle’: AI is making workers want to quit, studies suggest</title>
+      <link>https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/</link>
+      <guid isPermaLink="false">8add07745ac43ce3</guid>
+      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
+      <description>News · HR Dive · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Caroline Colvin</dc:creator>
+    </item>
+    <item>
+      <title>Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff</title>
+      <link>https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax</link>
+      <guid isPermaLink="false">6e5c4c4dc9ef400c</guid>
+      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 14, 2026 · Free to read · Opinion. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Gaby Hinsliff</dc:creator>
+    </item>
+    <item>
+      <title>VW offers staff €50,000 ‘sprint bonus’ to leave as it struggles to compete with China</title>
+      <link>https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china</link>
+      <guid isPermaLink="false">22b134a5f80d4143</guid>
+      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
+      <description>News · The Guardian (Business) · Published Dec 9, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>News</category>
+      <category>Organizational change</category>
+      <dc:creator>Lisa O’Carroll</dc:creator>
+    </item>
     <item>
       <title>Aboitiz Foundation expands digital training with AIDA Plus</title>
       <link>https://www.sunstar.com.ph/davao/aboitiz-foundation-expands-digital-training-with-aida-plus</link>
@@ -143,7 +224,7 @@
       <link>https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant</link>
       <guid isPermaLink="false">564005f230ad7667</guid>
       <pubDate>Sun, 13 Dec 2026 09:41:12 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 13, 2026 · Free to read. Topics: AI at work.</description>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 13, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Ben Doherty, and Tom McIlroy</dc:creator>
@@ -548,87 +629,6 @@
       <category>Expert analysis</category>
       <category>AI at work</category>
       <dc:creator>Abu Barkat ullah (Barkat), Associate Professor of Cyber Security, University of Canberra, Mohiuddin Ahmed, Associate Professor, Adelaide University</dc:creator>
-    </item>
-    <item>
-      <title>AI attacks targeted at least 17 US states’ unemployment systems</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems</link>
-      <guid isPermaLink="false">cbc6a7c4c60fd33a</guid>
-      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 10, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Associated Press</dc:creator>
-    </item>
-    <item>
-      <title>Nscale to temporarily pause work at West Virginia AI campus over financing delays</title>
-      <link>https://www.channelnewsasia.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-6661581</link>
-      <guid isPermaLink="false">f3984d65a9b5bfdb</guid>
-      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 10, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-    </item>
-    <item>
-      <title>AI capabilities and digital transformation: the mediating role of learning from failures and the moderating role of cognitive style</title>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1999218/pdf</link>
-      <guid isPermaLink="false">ace310f2d7a7fb44</guid>
-      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 9, 2026 · Free to read. Topics: Organizational change.</description>
-      <category>Peer-reviewed</category>
-      <category>Organizational change</category>
-      <dc:creator>Yongzhi Shi, Chaoyong Tang</dc:creator>
-    </item>
-    <item>
-      <title>A compartmental model of artificial intelligence-induced career anxiety dynamics among university students in Bangladesh</title>
-      <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0356216&amp;type=printable</link>
-      <guid isPermaLink="false">a9b639d4e5c0362c</guid>
-      <pubDate>Thu, 10 Dec 2026 10:27:44 GMT</pubDate>
-      <description>Peer-reviewed · PLoS ONE · Published Dec 9, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Haridas Kumar Das, Mili Saha, Goutam Saha</dc:creator>
-    </item>
-    <item>
-      <title>Jobless Filipinos breach 3M anew in October</title>
-      <link>https://business.inquirer.net/625688/jobless-filipinos-breach-3m-anew-in-october</link>
-      <guid isPermaLink="false">0e55f68014b58143</guid>
-      <pubDate>Thu, 10 Dec 2026 00:23:31 GMT</pubDate>
-      <description>News · Inquirer Business · Published Dec 10, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cbuban</dc:creator>
-    </item>
-    <item>
-      <title>More than half of Gen Z front-line workers say they plan to quit over AI frustrations</title>
-      <link>https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/</link>
-      <guid isPermaLink="false">cabf8043cd9bb6ca</guid>
-      <pubDate>Thu, 10 Dec 2026 00:23:31 GMT</pubDate>
-      <description>News · HR Dive · Published Dec 9, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Lara Ewen</dc:creator>
-    </item>
-    <item>
-      <title>About The Conversation U.S.’s new AI usage policy</title>
-      <link>https://theconversation.com/about-the-conversation-u-s-s-new-ai-usage-policy-298708</link>
-      <guid isPermaLink="false">44cce519c633896e</guid>
-      <pubDate>Thu, 10 Dec 2026 00:23:31 GMT</pubDate>
-      <description>Expert analysis · The Conversation · Published Dec 9, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Expert analysis</category>
-      <category>AI at work</category>
-      <dc:creator>Beth Daley, Executive, General Manager, The Conversation</dc:creator>
-    </item>
-    <item>
-      <title>Unemployment rate rises to 5.7% in October</title>
-      <link>https://www.philstar.com/business/2026/12/10/2575739/unemployment-rate-rises-57-october</link>
-      <guid isPermaLink="false">7ba14d1c3e4a7ed4</guid>
-      <pubDate>Thu, 10 Dec 2026 00:23:31 GMT</pubDate>
-      <description>News · Philstar Business · Published Dec 9, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Louella Desiderio</dc:creator>
     </item>
   </channel>
 </rss>

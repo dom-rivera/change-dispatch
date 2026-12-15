@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T17:26:43Z",
- "count": 634,
+ "generated": "2026-12-15T07:06:43Z",
+ "count": 642,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,237 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "11690a3928f9ad9d",
+   "title": "Women and AI in European workplaces",
+   "url": "https://doi.org/10.1787/bebbf316-en",
+   "source": "OECD (Artificial Intelligence)",
+   "source_id": "oecd-ai",
+   "layer": "institutional",
+   "type": "Institutional",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-15T07:06:43Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "report",
+    "authors": [
+     "OECD"
+    ],
+    "container": "OECD artificial intelligence papers",
+    "doi": "https://doi.org/10.1787/bebbf316-en"
+   }
+  },
+  {
+   "id": "7659e1c4d29287fd",
+   "title": "[Vantage Point] Surviving Noche Buena: All I want for Christmas is … two onions",
+   "url": "https://www.rappler.com/voices/newsletters/vantage-point-surviving-noche-buena-christmas-budget-inflation/",
+   "source": "Rappler",
+   "source_id": "rappler",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-15T04:00:00Z",
+   "first_seen": "2026-12-15T07:06:43Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "wages",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Val A. Villanueva"
+    ],
+    "container": "Rappler"
+   }
+  },
+  {
+   "id": "46ea05d1841df970",
+   "title": "A new machine-resistant font confounds AI crawlers to help protect creative work",
+   "url": "https://theconversation.com/a-new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work-298481",
+   "source": "The Conversation",
+   "source_id": "the-conversation",
+   "layer": "analysis",
+   "type": "Expert analysis",
+   "published": "2026-12-15T00:35:38Z",
+   "first_seen": "2026-12-15T07:06:43Z",
+   "window_days": 30,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Lisa Waller",
+     "Professor of Digital Communication",
+     "RMIT University",
+     "Ben Lyall",
+     "Lecturer",
+     "Digital Communication",
+     "RMIT University"
+    ],
+    "container": "The Conversation"
+   }
+  },
+  {
+   "id": "c8b98fea663d8e24",
+   "title": "From survival to scale: SMEs eye growth in 2027 despite rising costs and foreign competition",
+   "url": "https://www.malaymail.com/news/money/2026/12/15/from-survival-to-scale-smes-eye-growth-in-2027-despite-rising-costs-and-foreign-competition/247140",
+   "source": "Malay Mail (Money)",
+   "source_id": "malay-mail",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-14T23:00:00Z",
+   "first_seen": "2026-12-15T07:06:43Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai adoption",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "Malay Mail",
+    "authors": []
+   }
+  },
+  {
+   "id": "beedd092fcbcfc1a",
+   "title": "This job market is exhausting for everyone",
+   "url": "https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/",
+   "source": "HR Dive",
+   "source_id": "hr-dive",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-14T20:59:00Z",
+   "first_seen": "2026-12-15T07:06:43Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "job market",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Kathryn Moody"
+    ],
+    "container": "HR Dive"
+   }
+  },
+  {
+   "id": "8add07745ac43ce3",
+   "title": "‘The new wrinkle’: AI is making workers want to quit, studies suggest",
+   "url": "https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/",
+   "source": "HR Dive",
+   "source_id": "hr-dive",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-14T20:58:00Z",
+   "first_seen": "2026-12-15T07:06:43Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Caroline Colvin"
+    ],
+    "container": "HR Dive"
+   }
+  },
+  {
+   "id": "6e5c4c4dc9ef400c",
+   "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-14T18:13:09Z",
+   "first_seen": "2026-12-15T07:06:43Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [
+    "Opinion"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Gaby Hinsliff"
+    ],
+    "container": "The Guardian"
+   }
+  },
   {
    "id": "0c8d7ed4b0971d7a",
    "title": "Late bargain hunting nudges PSEi above 5,500",
@@ -457,8 +688,8 @@
    "id": "564005f230ad7667",
    "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
    "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
-   "source": "The Guardian (Technology)",
-   "source_id": "guardian-technology",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
    "layer": "news",
    "type": "News",
    "published": "2026-12-13T03:46:04Z",
@@ -2090,6 +2321,38 @@
      "jbarrion"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "22b134a5f80d4143",
+   "title": "VW offers staff €50,000 ‘sprint bonus’ to leave as it struggles to compete with China",
+   "url": "https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china",
+   "source": "The Guardian (Business)",
+   "source_id": "guardian-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-09T13:47:14Z",
+   "first_seen": "2026-12-15T07:06:43Z",
+   "window_days": 7,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "job cuts",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Lisa O’Carroll"
+    ],
+    "container": "The Guardian"
    }
   },
   {
