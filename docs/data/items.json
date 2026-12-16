@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T10:18:24Z",
- "count": 664,
+ "generated": "2026-12-16T13:28:32Z",
+ "count": 671,
  "topics": [
   {
    "id": "change-readiness",
@@ -99,6 +99,258 @@
     ],
     "container": "OECD artificial intelligence papers",
     "doi": "https://doi.org/10.1787/bebbf316-en"
+   }
+  },
+  {
+   "id": "675449d05857278e",
+   "title": "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?",
+   "url": "https://www.nber.org/papers/w36136",
+   "source": "NBER Working Papers",
+   "source_id": "nber",
+   "layer": "preprint",
+   "type": "Preprint",
+   "published": "2026-12-16T13:28:32Z",
+   "first_seen": "2026-12-16T13:28:32Z",
+   "window_days": 30,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "automation",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [
+    "Not yet peer-reviewed"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "working_paper",
+    "authors": [
+     "Tianyu Fan",
+     "Pascual Restrepo"
+    ],
+    "container": "NBER Working Papers",
+    "publisher": "National Bureau of Economic Research"
+   },
+   "date_estimated": true
+  },
+  {
+   "id": "156fde181973b81b",
+   "title": "The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm",
+   "url": "https://www.nber.org/papers/w36137",
+   "source": "NBER Working Papers",
+   "source_id": "nber",
+   "layer": "preprint",
+   "type": "Preprint",
+   "published": "2026-12-16T13:28:32Z",
+   "first_seen": "2026-12-16T13:28:32Z",
+   "window_days": 30,
+   "topics": [
+    "well-being",
+    "labor-economics"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "mental health",
+     "kind": "weak",
+     "in_title": true
+    },
+    "labor-economics": {
+     "phrase": "labor market",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [
+    "Not yet peer-reviewed"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "working_paper",
+    "authors": [
+     "Emily Cuddy",
+     "Ronja Helénsdotter",
+     "Elisa Jácome",
+     "Asenat Mantovani"
+    ],
+    "container": "NBER Working Papers",
+    "publisher": "National Bureau of Economic Research"
+   },
+   "date_estimated": true
+  },
+  {
+   "id": "e6f5f7c5f536974f",
+   "title": "The Labor Market Returns to College Grades",
+   "url": "https://www.nber.org/papers/w36140",
+   "source": "NBER Working Papers",
+   "source_id": "nber",
+   "layer": "preprint",
+   "type": "Preprint",
+   "published": "2026-12-16T13:28:32Z",
+   "first_seen": "2026-12-16T13:28:32Z",
+   "window_days": 30,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "labor market",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [
+    "Not yet peer-reviewed"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "working_paper",
+    "authors": [
+     "Kennedy Johnston",
+     "Jonathan Meer"
+    ],
+    "container": "NBER Working Papers",
+    "publisher": "National Bureau of Economic Research"
+   },
+   "date_estimated": true
+  },
+  {
+   "id": "f6e2bfbbd5e90f62",
+   "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence",
+   "url": "https://www.nber.org/papers/w36146",
+   "source": "NBER Working Papers",
+   "source_id": "nber",
+   "layer": "preprint",
+   "type": "Preprint",
+   "published": "2026-12-16T13:28:32Z",
+   "first_seen": "2026-12-16T13:28:32Z",
+   "window_days": 30,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "generative ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [
+    "Not yet peer-reviewed"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "working_paper",
+    "authors": [
+     "Christopher Campos",
+     "Eric Chyn",
+     "Ryan Lee",
+     "John Singleton"
+    ],
+    "container": "NBER Working Papers",
+    "publisher": "National Bureau of Economic Research"
+   },
+   "date_estimated": true
+  },
+  {
+   "id": "ca5fd90b8a9be841",
+   "title": "AI anxiety moves from layoff worries to existential fears",
+   "url": "https://www.channelnewsasia.com/business/ai-anxiety-moves-layoff-worries-existential-fears-6720631",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-16T13:10:06Z",
+   "first_seen": "2026-12-16T13:28:32Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai anxiety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
+    "authors": []
+   }
+  },
+  {
+   "id": "ff8dffefef9b4502",
+   "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
+   "url": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+   "source": "The Guardian (Business)",
+   "source_id": "guardian-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-16T12:25:49Z",
+   "first_seen": "2026-12-16T13:28:32Z",
+   "window_days": 7,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "mergers and acquisitions",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Joanna Partridge"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "90a2cbc8ab43f3c7",
+   "title": "Tax treaty to benefit OFWs, firms",
+   "url": "https://www.sunstar.com.ph/cebu/tax-treaty-to-benefit-ofws-firms",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-16T11:50:01Z",
+   "first_seen": "2026-12-16T13:28:32Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "ofws",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Katlene O. Cacho-Laurejas"
+    ],
+    "container": "SunStar"
    }
   },
   {
@@ -1688,8 +1940,8 @@
    "id": "43cc46385e1857f0",
    "title": "AI is about to bestow income inequality we’ve never seen before",
    "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-   "source": "The Guardian (Business)",
-   "source_id": "guardian-business",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
    "layer": "news",
    "type": "News",
    "published": "2026-12-11T11:00:04Z",

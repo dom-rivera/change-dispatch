@@ -6,13 +6,84 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:18:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:28:32 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?</title>
+      <link>https://www.nber.org/papers/w36136</link>
+      <guid isPermaLink="false">675449d05857278e</guid>
+      <pubDate>Wed, 16 Dec 2026 13:28:32 GMT</pubDate>
+      <description>Preprint · NBER Working Papers · Added Dec 16, 2026 · Free to read · Not yet peer-reviewed. Topics: AI at work.</description>
+      <category>Preprint</category>
+      <category>AI at work</category>
+      <dc:creator>Tianyu Fan, Pascual Restrepo</dc:creator>
+    </item>
+    <item>
+      <title>The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm</title>
+      <link>https://www.nber.org/papers/w36137</link>
+      <guid isPermaLink="false">156fde181973b81b</guid>
+      <pubDate>Wed, 16 Dec 2026 13:28:32 GMT</pubDate>
+      <description>Preprint · NBER Working Papers · Added Dec 16, 2026 · Free to read · Not yet peer-reviewed. Topics: Employee well-being, Labor economics.</description>
+      <category>Preprint</category>
+      <category>Employee well-being</category>
+      <category>Labor economics</category>
+      <dc:creator>Emily Cuddy, Ronja Helénsdotter, Elisa Jácome, Asenat Mantovani</dc:creator>
+    </item>
+    <item>
+      <title>The Labor Market Returns to College Grades</title>
+      <link>https://www.nber.org/papers/w36140</link>
+      <guid isPermaLink="false">e6f5f7c5f536974f</guid>
+      <pubDate>Wed, 16 Dec 2026 13:28:32 GMT</pubDate>
+      <description>Preprint · NBER Working Papers · Added Dec 16, 2026 · Free to read · Not yet peer-reviewed. Topics: Labor economics.</description>
+      <category>Preprint</category>
+      <category>Labor economics</category>
+      <dc:creator>Kennedy Johnston, Jonathan Meer</dc:creator>
+    </item>
+    <item>
+      <title>The Effects of Teacher-Facing Generative AI: National K-12 Evidence</title>
+      <link>https://www.nber.org/papers/w36146</link>
+      <guid isPermaLink="false">f6e2bfbbd5e90f62</guid>
+      <pubDate>Wed, 16 Dec 2026 13:28:32 GMT</pubDate>
+      <description>Preprint · NBER Working Papers · Added Dec 16, 2026 · Free to read · Not yet peer-reviewed. Topics: AI at work.</description>
+      <category>Preprint</category>
+      <category>AI at work</category>
+      <dc:creator>Christopher Campos, Eric Chyn, Ryan Lee, John Singleton</dc:creator>
+    </item>
+    <item>
+      <title>AI anxiety moves from layoff worries to existential fears</title>
+      <link>https://www.channelnewsasia.com/business/ai-anxiety-moves-layoff-worries-existential-fears-6720631</link>
+      <guid isPermaLink="false">ca5fd90b8a9be841</guid>
+      <pubDate>Wed, 16 Dec 2026 13:28:32 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 16, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+    </item>
+    <item>
+      <title>Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn</title>
+      <link>https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn</link>
+      <guid isPermaLink="false">ff8dffefef9b4502</guid>
+      <pubDate>Wed, 16 Dec 2026 13:28:32 GMT</pubDate>
+      <description>News · The Guardian (Business) · Published Dec 16, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>News</category>
+      <category>Organizational change</category>
+      <dc:creator>Joanna Partridge</dc:creator>
+    </item>
+    <item>
+      <title>Tax treaty to benefit OFWs, firms</title>
+      <link>https://www.sunstar.com.ph/cebu/tax-treaty-to-benefit-ofws-firms</link>
+      <guid isPermaLink="false">90a2cbc8ab43f3c7</guid>
+      <pubDate>Wed, 16 Dec 2026 13:28:32 GMT</pubDate>
+      <description>News · SunStar · Published Dec 16, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Katlene O. Cacho-Laurejas</dc:creator>
+    </item>
     <item>
       <title>Sustainable enterprise AI adoption hinges on security as cyber risks grow</title>
       <link>https://bworldonline.com/uncategorized/2026/12/16/801583/sustainable-enterprise-ai-adoption-hinges-on-security-as-cyber-risks-grow/</link>
@@ -568,77 +639,6 @@
       <category>Peer-reviewed</category>
       <category>Openness to change</category>
       <dc:creator>Andrea Emese Matkó, Peter Akpamah, Domícián Máté</dc:creator>
-    </item>
-    <item>
-      <title>Nursing leadership styles and staff outcomes in low- and middle-income countries: the roles of job satisfaction and organizational support: a mixed-methods systematic review</title>
-      <link>https://www.frontiersin.org/journals/health-services/articles/10.3389/frhs.2026.1967424/pdf</link>
-      <guid isPermaLink="false">6e11b7af968208ed</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Health Services · Published Dec 11, 2026 · Free to read. Topics: Employee well-being.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <dc:creator>Jonas Annor Yeboah, Salomey Brown, Ephraim Kumi Senkyire</dc:creator>
-    </item>
-    <item>
-      <title>Advancing human–AI workforce transformation in higher education</title>
-      <link>https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1967559/pdf</link>
-      <guid isPermaLink="false">af6a364942d79cfa</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Education · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Jessica Geraldine Borger</dc:creator>
-    </item>
-    <item>
-      <title>Attitudes toward artificial intelligence among nursing students: Associations with psychological distress and perceptions of the educational environment</title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0001691826021050/pdf</link>
-      <guid isPermaLink="false">05b92345c87d7fca</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Acta Psychologica · Published Dec 10, 2026 · Free to read. Topics: Openness to change.</description>
-      <category>Peer-reviewed</category>
-      <category>Openness to change</category>
-      <dc:creator>Manal Hassan Baqeas, Fathia Ahmed Mersal, Ahmed Ali Hafez, Shimaa Ramadan Ahmed, Abdulhamid Gharib Alrwili, Safaa Ibrahim Ahmed</dc:creator>
-    </item>
-    <item>
-      <title>Implementing Hospital-Level Digital Transformation: A Scoping Review Using the i-PARIHS Framework</title>
-      <link>https://www.dovepress.com/article/download/123552</link>
-      <guid isPermaLink="false">8ded40cb233ac2f6</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Journal of Healthcare Leadership · Published Dec 1, 2026 · Free to read. Topics: Organizational change, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Organizational change</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Qin Xiang Ng, Asher Yu Han Ang, Jolene Sze Wei Ang, Ansel Shao Pin Tang, Ee Shyan Ang, Sivaharun Kumar</dc:creator>
-    </item>
-    <item>
-      <title>Readiness for change as a mediator between telenursing implementation and nursing performance: A cross-sectional study</title>
-      <link>https://e-journal.unair.ac.id/JNERS/article/download/91694/42553</link>
-      <guid isPermaLink="false">90990ba025a92c77</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Jurnal NERS · Published Nov 30, 2026 · Free to read. Topics: Change readiness, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Change readiness</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Reni Asmara Ariga, Selviani Ariga, Fajar Amanah Ariga, Tiki Anugraini Pasaribu, Sri Budi Astuti, Dian Maya Sari</dc:creator>
-    </item>
-    <item>
-      <title>Maryland declares state of emergency as cyber-attacks affect government websites across US</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore</link>
-      <guid isPermaLink="false">485471e41fc548fa</guid>
-      <pubDate>Sat, 12 Dec 2026 02:54:40 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 12, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Marina Dunbar, agencies</dc:creator>
-    </item>
-    <item>
-      <title>Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system</title>
-      <link>https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551</link>
-      <guid isPermaLink="false">3071d364cad4cde2</guid>
-      <pubDate>Sat, 12 Dec 2026 02:54:40 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 11, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
     </item>
   </channel>
 </rss>
