@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T21:41:43Z",
- "count": 653,
+ "generated": "2026-12-16T04:33:33Z",
+ "count": 654,
  "topics": [
   {
    "id": "change-readiness",
@@ -99,6 +99,68 @@
     ],
     "container": "OECD artificial intelligence papers",
     "doi": "https://doi.org/10.1787/bebbf316-en"
+   }
+  },
+  {
+   "id": "547e441e455a92d2",
+   "title": "Metrobank underscores leadership readiness, stewardship in sustaining family businesses",
+   "url": "https://business.inquirer.net/625623/metrobank-underscores-leadership-readiness-stewardship-in-sustaining-family-businesses",
+   "source": "Inquirer Business",
+   "source_id": "inquirer-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-16T08:00:00Z",
+   "first_seen": "2026-12-16T04:33:33Z",
+   "window_days": 7,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "readiness",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "nstamaria"
+    ],
+    "container": "Inquirer Business"
+   }
+  },
+  {
+   "id": "4a60536eb2e9bd64",
+   "title": "AI anxiety meets interest rate fears in another ugly day for Asian markets",
+   "url": "https://www.malaymail.com/news/money/2026/12/16/ai-anxiety-meets-interest-rate-fears-in-another-ugly-day-for-asian-markets/247367",
+   "source": "Malay Mail (Money)",
+   "source_id": "malay-mail",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-16T03:33:00Z",
+   "first_seen": "2026-12-16T04:33:33Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai anxiety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "Malay Mail",
+    "authors": []
    }
   },
   {
@@ -590,36 +652,6 @@
      "Sun Star Davao Digital"
     ],
     "container": "SunStar"
-   }
-  },
-  {
-   "id": "bce9d1f0a59aaf1b",
-   "title": "Metrobank underscores leadership readiness, stewardship in sustaining family businesses",
-   "url": "https://www.philstar.com/banking/2026/12/14/2575909/metrobank-underscores-leadership-readiness-stewardship-sustaining-family-businesses",
-   "source": "Philstar Business",
-   "source_id": "philstar-business",
-   "layer": "news",
-   "type": "News",
-   "published": "2026-12-14T07:05:00Z",
-   "first_seen": "2026-12-14T10:00:32Z",
-   "window_days": 7,
-   "topics": [
-    "change-readiness"
-   ],
-   "why": {
-    "change-readiness": {
-     "phrase": "readiness",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "news",
-    "container": "Philstar Business",
-    "authors": []
    }
   },
   {

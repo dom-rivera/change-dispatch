@@ -6,13 +6,34 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:41:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:33:33 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Metrobank underscores leadership readiness, stewardship in sustaining family businesses</title>
+      <link>https://business.inquirer.net/625623/metrobank-underscores-leadership-readiness-stewardship-in-sustaining-family-businesses</link>
+      <guid isPermaLink="false">547e441e455a92d2</guid>
+      <pubDate>Wed, 16 Dec 2026 04:33:33 GMT</pubDate>
+      <description>News · Inquirer Business · Published Dec 16, 2026 · Free to read. Topics: Change readiness, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Change readiness</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>nstamaria</dc:creator>
+    </item>
+    <item>
+      <title>AI anxiety meets interest rate fears in another ugly day for Asian markets</title>
+      <link>https://www.malaymail.com/news/money/2026/12/16/ai-anxiety-meets-interest-rate-fears-in-another-ugly-day-for-asian-markets/247367</link>
+      <guid isPermaLink="false">4a60536eb2e9bd64</guid>
+      <pubDate>Wed, 16 Dec 2026 04:33:33 GMT</pubDate>
+      <description>News · Malay Mail (Money) · Published Dec 16, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
     <item>
       <title>People, not technology, must drive business success</title>
       <link>https://business.inquirer.net/626695/people-not-technology-must-drive-business-success</link>
@@ -256,16 +277,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Sun Star Davao Digital</dc:creator>
-    </item>
-    <item>
-      <title>Metrobank underscores leadership readiness, stewardship in sustaining family businesses</title>
-      <link>https://www.philstar.com/banking/2026/12/14/2575909/metrobank-underscores-leadership-readiness-stewardship-sustaining-family-businesses</link>
-      <guid isPermaLink="false">bce9d1f0a59aaf1b</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:32 GMT</pubDate>
-      <description>News · Philstar Business · Published Dec 14, 2026 · Free to read. Topics: Change readiness, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Change readiness</category>
-      <category>Philippines &amp; Southeast Asia</category>
     </item>
     <item>
       <title>Anthropic boss says 'we don't know how' AI models work</title>
@@ -625,17 +636,6 @@
       <category>Change management</category>
       <category>AI at work</category>
       <dc:creator>Yudhvir Seetharam</dc:creator>
-    </item>
-    <item>
-      <title>Bill seeks triple pay for employees on Christmas, New Year duties</title>
-      <link>https://newsinfo.inquirer.net/2355966/bill-seeks-triple-pay-for-employees-working-on-christmas-new-year-duties</link>
-      <guid isPermaLink="false">5cb07eb6f3b09534</guid>
-      <pubDate>Fri, 11 Dec 2026 02:55:30 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 11, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>postie</dc:creator>
     </item>
   </channel>
 </rss>
