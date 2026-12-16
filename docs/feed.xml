@@ -6,13 +6,55 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:28:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:40:09 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>They were laid off in the AI boom. But they’re still betting on tech</title>
+      <link>https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers</link>
+      <guid isPermaLink="false">46bea58caf21c0be</guid>
+      <pubDate>Wed, 16 Dec 2026 19:40:09 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 16, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Sanya Mansoor</dc:creator>
+    </item>
+    <item>
+      <title>SC limits ‘no work, no pay’ rule to work-related compensation</title>
+      <link>https://bworldonline.com/the-nation/2026/12/16/801729/sc-limits-no-work-no-pay-rule-to-work-related-compensation/</link>
+      <guid isPermaLink="false">15ea2d888b4b7aa8</guid>
+      <pubDate>Wed, 16 Dec 2026 19:40:09 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 16, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>Church leaders are setting limits on AI use and prioritizing human connections, study finds</title>
+      <link>https://theconversation.com/church-leaders-are-setting-limits-on-ai-use-and-prioritizing-human-connections-study-finds-296561</link>
+      <guid isPermaLink="false">cee8d1c92aa13591</guid>
+      <pubDate>Wed, 16 Dec 2026 19:40:09 GMT</pubDate>
+      <description>Expert analysis · The Conversation · Published Dec 16, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Expert analysis</category>
+      <category>AI at work</category>
+      <dc:creator>Pauline Hope Cheong, President's Professor of Human Communication, Communication Technologies, Arizona State University</dc:creator>
+    </item>
+    <item>
+      <title>BPO employees urge worker-friendly AI law</title>
+      <link>https://bworldonline.com/the-nation/2026/12/16/801806/bpo-employees-urge-worker-friendly-ai-law/</link>
+      <guid isPermaLink="false">78cc1496ec46a2d0</guid>
+      <pubDate>Wed, 16 Dec 2026 19:40:09 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 16, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
     <item>
       <title>A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?</title>
       <link>https://www.nber.org/papers/w36136</link>
@@ -598,47 +640,6 @@
       <category>Peer-reviewed</category>
       <category>AI at work</category>
       <dc:creator>V.A. Ajitha, Akshaya Dinarajan C, Alex George, F. Vincent Rajasekar, Martin Babu Panackal, Jobi Babu</dc:creator>
-    </item>
-    <item>
-      <title>Artificial intelligence, technostress, and educator well-being: a systematic review of emerging evidence</title>
-      <link>https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1967767/pdf</link>
-      <guid isPermaLink="false">92ecfc52200521f6</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Education · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Marina Traikou</dc:creator>
-    </item>
-    <item>
-      <title>Generative AI acceptance and apprehension about using AI at work: a cross-level study of technology insecurity and organizational ambidexterity</title>
-      <link>https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1999176/pdf</link>
-      <guid isPermaLink="false">22619f795afaa091</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychiatry · Published Dec 11, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Openness to change</category>
-      <category>AI at work</category>
-      <dc:creator>Xiaokai Li, Yinghe Wang, 徐治</dc:creator>
-    </item>
-    <item>
-      <title>When generative AI challenges teachers’ professional judgment: AI suggestion conflict and teaching decision deliberation through cognitive arousal and perceived risk</title>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2032816/pdf</link>
-      <guid isPermaLink="false">f197f64f8873049d</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Wen Ban, Yiling Chen</dc:creator>
-    </item>
-    <item>
-      <title>Digital Leadership, Competencies, and Technology Acceptance in Ghanaian SMEs</title>
-      <link>https://doi.org/10.1016/j.sciaf.2026.e03831</link>
-      <guid isPermaLink="false">bfa21163e6cfb655</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Scientific African · Published Dec 11, 2026 · Free to read. Topics: Openness to change.</description>
-      <category>Peer-reviewed</category>
-      <category>Openness to change</category>
-      <dc:creator>Andrea Emese Matkó, Peter Akpamah, Domícián Máté</dc:creator>
     </item>
   </channel>
 </rss>
