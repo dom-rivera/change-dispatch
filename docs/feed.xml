@@ -6,13 +6,85 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:33:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:52:14 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Cordillera workers to get P40 wage hike; Caraga workers P43</title>
+      <link>https://www.gmanetwork.com/news/money/economy/1012810/cordillera-workers-to-get-p40-wage-hike-caraga-workers-p43/story/</link>
+      <guid isPermaLink="false">6f84abecd4ebc6fa</guid>
+      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
+      <description>News · GMA News · Published Dec 16, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>See, feel, change: translational simulation as experiential infrastructure for healthcare organizational change</title>
+      <link>https://doi.org/10.1186/s41077-026-00519-7</link>
+      <guid isPermaLink="false">9bddea4ee17560d6</guid>
+      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
+      <description>Peer-reviewed · Advances in Simulation · Published Dec 15, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>Peer-reviewed</category>
+      <category>Organizational change</category>
+      <dc:creator>Samantha Boggs, Andrew Petrosoniak, Christina Toppozini, Anna-Theresa Lobos</dc:creator>
+    </item>
+    <item>
+      <title>Rethinking society through rethinking education: the case of GPCM as an interdisciplinary curriculum for resilient change agents in sustainable development</title>
+      <link>https://doi.org/10.3389/frsus.2026.2019416</link>
+      <guid isPermaLink="false">84b72fcc0f462278</guid>
+      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Sustainability · Published Dec 15, 2026 · Free to read. Topics: Change management.</description>
+      <category>Peer-reviewed</category>
+      <category>Change management</category>
+      <dc:creator>María Garcia-Alvarez, Lineke Stobbe, Shweta Srivastav</dc:creator>
+    </item>
+    <item>
+      <title>Algorithmic Technostress: extending technostress theory for generative artificial intelligence in knowledge work</title>
+      <link>https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1971197/pdf</link>
+      <guid isPermaLink="false">ce93ec918a7375c5</guid>
+      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Artificial Intelligence · Published Dec 15, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <dc:creator>Anurag Shekhar, Thulile L. Ngonyama-Ndou</dc:creator>
+    </item>
+    <item>
+      <title>Transformational leadership and change-oriented organizational citizenship behavior: the mediating role of happiness at work in Peruvian managers</title>
+      <link>https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2778007?needAccess=true</link>
+      <guid isPermaLink="false">e9882e8cf4216738</guid>
+      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
+      <description>Peer-reviewed · Cogent Business &amp; Management · Published Dec 15, 2026 · Free to read. Topics: Leadership and change communication.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <dc:creator>Jose Alejandro Josán Aguilar, Sandro Alberto Sánchez Paredes</dc:creator>
+    </item>
+    <item>
+      <title>Transformational leadership and employee performance among SME employees in Ho Chi Minh City, Vietnam: The mediating role of work engagement and the moderating role of digital technology application capability</title>
+      <link>https://businessperspectives.org/images/pdf/applications/publishing/templates/article/assets/25957/PPM_2026_04_Pham.pdf</link>
+      <guid isPermaLink="false">22aa3b094f8f0d2f</guid>
+      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
+      <description>Peer-reviewed · Problems and Perspectives in Management · Published Dec 15, 2026 · Free to read. Topics: Leadership and change communication, Employee well-being, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <category>Employee well-being</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Xuân Kiên Phạm</dc:creator>
+    </item>
+    <item>
+      <title>AI Literacy and Attitudes Toward ArtificialIntelligence Among Iranian Pre-Serviceefl Teachers: A Correlational Study</title>
+      <link>https://doi.org/10.17533/udea.ikala.363840</link>
+      <guid isPermaLink="false">b4797812711bb9ef</guid>
+      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
+      <description>Peer-reviewed · Íkala Revista de Lenguaje y Cultura · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <dc:creator>Arezoo Ashoori Tootkaboni</dc:creator>
+    </item>
     <item>
       <title>Metrobank underscores leadership readiness, stewardship in sustaining family businesses</title>
       <link>https://business.inquirer.net/625623/metrobank-underscores-leadership-readiness-stewardship-in-sustaining-family-businesses</link>
@@ -80,7 +152,7 @@
     </item>
     <item>
       <title>Electronic Human Resource Management: Artificial Intelligence Adoption in Recruitment Processes of Slovak Enterprises</title>
-      <link>https://doi.org/10.3390/systems14121618</link>
+      <link>https://www.mdpi.com/2079-8954/14/12/1618/pdf</link>
       <guid isPermaLink="false">e28bbe4b10f0cd6d</guid>
       <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
       <description>Peer-reviewed · Systems · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
@@ -90,7 +162,7 @@
     </item>
     <item>
       <title>Digital Leadership and FinTech Adoption in SMEs: The Roles of Technological Readiness, Digital Mindset, and Resistance to Change</title>
-      <link>https://doi.org/10.3390/jtaer21120475</link>
+      <link>https://www.mdpi.com/0718-1876/21/12/475/pdf</link>
       <guid isPermaLink="false">c9e30dc5b56ba018</guid>
       <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
       <description>Peer-reviewed · Journal of theoretical and applied electronic commerce research · Published Dec 14, 2026 · Free to read. Topics: Change readiness, Openness to change, Philippines &amp; Southeast Asia.</description>
@@ -102,7 +174,7 @@
     </item>
     <item>
       <title>AI literacy, attitudes, and confidence toward healthcare AI among college students: Implications for digital health readiness and workforce preparedness</title>
-      <link>https://doi.org/10.1371/journal.pdig.0001880</link>
+      <link>https://journals.plos.org/digitalhealth/article/file?id=10.1371/journal.pdig.0001880&amp;type=printable</link>
       <guid isPermaLink="false">a24f6ef250f61f9a</guid>
       <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
       <description>Peer-reviewed · PLOS Digital Health · Published Dec 14, 2026 · Free to read. Topics: Change readiness, AI at work.</description>
@@ -123,7 +195,7 @@
     </item>
     <item>
       <title>Associations of digital leadership and AI acceptance with innovative work behaviour, organisational digital transformation, and job performance among teachers</title>
-      <link>https://doi.org/10.1371/journal.pone.0364520</link>
+      <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364520&amp;type=printable</link>
       <guid isPermaLink="false">c9c52ad08abf6a19</guid>
       <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
       <description>Peer-reviewed · PLoS ONE · Published Dec 14, 2026 · Free to read. Topics: Openness to change, Organizational change, AI at work.</description>
@@ -135,7 +207,7 @@
     </item>
     <item>
       <title>Empowering leadership for decent work and knowledge management in the air force: An exploratory study</title>
-      <link>https://doi.org/10.14195/1647-8606_69_5</link>
+      <link>https://impactum-journals.uc.pt/psychologica/article/download/17944/13347</link>
       <guid isPermaLink="false">ea901811ff30afde</guid>
       <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
       <description>Peer-reviewed · Psychologica · Published Dec 14, 2026 · Free to read. Topics: Leadership and change communication.</description>
@@ -565,77 +637,6 @@
       <category>Expert analysis</category>
       <category>AI at work</category>
       <dc:creator>Ahmed M. Hamza, Associate Teaching Professor of Computer Science, University of Colorado Boulder</dc:creator>
-    </item>
-    <item>
-      <title>OECD: Workplace AI use remains ‘shallow’ despite widespread personal adoption amid privacy concerns</title>
-      <link>https://www.malaymail.com/news/money/2026/12/11/oecd-workplace-ai-use-remains-shallow-despite-widespread-personal-adoption-amid-privacy-concerns/246888</link>
-      <guid isPermaLink="false">f572fa876c48986b</guid>
-      <pubDate>Fri, 11 Dec 2026 18:11:39 GMT</pubDate>
-      <description>News · Malay Mail (Money) · Published Dec 11, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>AI is about to bestow income inequality we’ve never seen before</title>
-      <link>https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy</link>
-      <guid isPermaLink="false">43cc46385e1857f0</guid>
-      <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
-      <description>News · The Guardian (Business) · Published Dec 11, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Eduardo Porter</dc:creator>
-    </item>
-    <item>
-      <title>TESDA caravan offers over 1,200 TVET scholarships</title>
-      <link>https://bworldonline.com/labor-and-management/2026/12/11/800407/tesda-caravan-offers-over-1200-tvet-scholarships/</link>
-      <guid isPermaLink="false">2f3de23da02c8fdb</guid>
-      <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 11, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>RGEntRibirthFURD</dc:creator>
-    </item>
-    <item>
-      <title>DOLE: Central Luzon minimum wage earners get P45 daily increase</title>
-      <link>https://www.gmanetwork.com/news/money/economy/1012328/dole-central-luzon-minimum-wage-earners-get-p45-daily-increase/story/</link>
-      <guid isPermaLink="false">4698fca0f01d217d</guid>
-      <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
-      <description>News · GMA News · Published Dec 11, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Anthropic raises catastrophic AI risk assessment, CEO criticises tech leaders</title>
-      <link>https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191</link>
-      <guid isPermaLink="false">3bc7949495c64aa0</guid>
-      <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-    </item>
-    <item>
-      <title>AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI</title>
-      <link>https://doi.org/10.1787/ab2795bf-en</link>
-      <guid isPermaLink="false">1aa8c75bcdb332ae</guid>
-      <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
-      <description>Institutional · OECD (Artificial Intelligence) · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Institutional</category>
-      <category>AI at work</category>
-      <dc:creator>Francesco Filippucci, Péter Gál, Tomasz J. Kozluk, Matthias Schief, D. Filiz Unsal, Andrea Cancellieri</dc:creator>
-    </item>
-    <item>
-      <title>Governing Artificial Intelligence at Speed: Keeping Judgment and Accountability Ahead of Automation</title>
-      <link>https://doi.org/10.1177/00218863261514804</link>
-      <guid isPermaLink="false">437a0358eff52061</guid>
-      <pubDate>Fri, 11 Dec 2026 11:35:56 GMT</pubDate>
-      <description>Peer-reviewed · Journal of Applied Behavioral Science · Published Dec 10, 2026 · Free to read. Topics: Change management, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Change management</category>
-      <category>AI at work</category>
-      <dc:creator>Yudhvir Seetharam</dc:creator>
     </item>
   </channel>
 </rss>

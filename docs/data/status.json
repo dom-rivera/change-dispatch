@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:33:33Z",
+ "generated": "2026-12-16T09:52:14Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -78,7 +78,7 @@
    "openalex_source": "https://openalex.org/S174197836",
    "journal_matched": "Asian Journal Of Social Psychology",
    "diagnostic": {
-    "recent_any_type": 6,
+    "recent_any_type": 8,
     "recent_free": 0,
     "latest_in_openalex": "2026-12-01"
    }
@@ -104,12 +104,12 @@
    "name": "Frontiers in Organizational Psychology",
    "layer": "research",
    "ok": true,
-   "found": 19,
+   "found": 20,
    "kept": 6,
    "error": null,
    "openalex_source": "https://openalex.org/S4387291118",
    "journal_matched": "Frontiers in Organizational Psychology",
-   "newest_item": "2026-12-14T00:00:00Z",
+   "newest_item": "2026-12-15T00:00:00Z",
    "stale": false
   },
   {
@@ -156,18 +156,18 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 288,
-   "kept": 93,
+   "found": 283,
+   "kept": 92,
    "error": null,
    "results_per_phrase": {
     "readiness for change": 19,
     "change readiness": 3,
     "organizational readiness": 25,
-    "commitment to change": 1,
+    "commitment to change": 2,
     "change self-efficacy": 3,
     "change efficacy": 3,
     "occupational self-efficacy": 5,
-    "openness to change": 11,
+    "openness to change": 12,
     "resistance to change": 25,
     "attitudes toward change": 1,
     "change cynicism": 0,
@@ -192,7 +192,7 @@
     "status quo bias": 2,
     "loss aversion": 20
    },
-   "dropped_low_h_index": 125,
+   "dropped_low_h_index": 130,
    "min_h_index": 30,
    "newest_item": "2027-01-01T00:00:00Z",
    "stale": false
@@ -202,7 +202,7 @@
    "name": "Philippine research search",
    "layer": "research",
    "ok": true,
-   "found": 62,
+   "found": 61,
    "kept": 5,
    "error": null,
    "results_per_phrase": {
@@ -241,7 +241,7 @@
    "ok": false,
    "found": 0,
    "kept": 0,
-   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7995a6943a70>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
+   "error": "https://back.nber.org/rss/new.xml: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x77d753408500>, 'Connection to back.nber.org timed out. (connect timeout=40)'))"
   },
   {
    "id": "oecd-sem",
@@ -274,7 +274,7 @@
    "name": "Asian Development Bank",
    "layer": "institutional",
    "ok": true,
-   "found": 12,
+   "found": 13,
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.feedburner.com/adb_news",
@@ -297,7 +297,7 @@
     "https://theconversation.com/topics/automation-4443/articles.atom",
     "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"
    ],
-   "newest_item": "2026-12-15T17:11:44Z",
+   "newest_item": "2026-12-16T05:36:28Z",
    "stale": false
   },
   {
@@ -321,7 +321,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-16T04:22:15Z",
+   "newest_item": "2026-12-16T09:45:02Z",
    "stale": false
   },
   {
@@ -333,7 +333,7 @@
    "kept": 4,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-12-16T11:33:52Z",
+   "newest_item": "2026-12-16T17:43:39Z",
    "stale": false
   },
   {
@@ -354,10 +354,10 @@
    "layer": "news",
    "ok": true,
    "found": 36,
-   "kept": 2,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-16T03:54:28Z",
+   "newest_item": "2026-12-16T08:00:33Z",
    "stale": false
   },
   {
@@ -366,13 +366,13 @@
    "layer": "news",
    "ok": true,
    "found": 39,
-   "kept": 3,
+   "kept": 2,
    "error": null,
    "feed_used": [
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-16T03:54:28Z",
+   "newest_item": "2026-12-16T06:02:47Z",
    "stale": false
   },
   {
@@ -380,11 +380,11 @@
    "name": "BBC News (Business)",
    "layer": "news",
    "ok": true,
-   "found": 49,
+   "found": 50,
    "kept": 1,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-16T03:00:46Z",
+   "newest_item": "2026-12-16T09:11:30Z",
    "stale": false
   },
   {
@@ -408,7 +408,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-16T04:16:53Z",
+   "newest_item": "2026-12-16T09:36:34Z",
    "stale": false
   },
   {
@@ -440,14 +440,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 18,
+   "found": 19,
    "kept": 1,
    "error": null,
    "feed_used": [
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-16T04:33:38Z",
+   "newest_item": "2026-12-16T09:49:15Z",
    "stale": false
   },
   {
@@ -456,13 +456,13 @@
    "layer": "news",
    "ok": true,
    "found": 30,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "feed_used": [
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-16T04:24:17Z",
+   "newest_item": "2026-12-16T09:41:14Z",
    "stale": false
   },
   {
@@ -479,11 +479,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 7,
+   "found": 23,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-16T04:00:58Z",
+   "newest_item": "2026-12-16T09:38:24Z",
    "stale": false
   },
   {
@@ -495,7 +495,7 @@
    "kept": 3,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-16T03:33:00Z",
+   "newest_item": "2026-12-16T08:40:00Z",
    "stale": false
   }
  ]

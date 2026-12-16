@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T04:33:33Z",
- "count": 654,
+ "generated": "2026-12-16T09:52:14Z",
+ "count": 661,
  "topics": [
   {
    "id": "change-readiness",
@@ -131,6 +131,36 @@
      "nstamaria"
     ],
     "container": "Inquirer Business"
+   }
+  },
+  {
+   "id": "6f84abecd4ebc6fa",
+   "title": "Cordillera workers to get P40 wage hike; Caraga workers P43",
+   "url": "https://www.gmanetwork.com/news/money/economy/1012810/cordillera-workers-to-get-p40-wage-hike-caraga-workers-p43/story/",
+   "source": "GMA News",
+   "source_id": "gma-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-16T07:10:00Z",
+   "first_seen": "2026-12-16T09:52:14Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "wage hike",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "GMA News",
+    "authors": []
    }
   },
   {
@@ -359,6 +389,198 @@
      "RMIT University"
     ],
     "container": "The Conversation"
+   }
+  },
+  {
+   "id": "9bddea4ee17560d6",
+   "title": "See, feel, change: translational simulation as experiential infrastructure for healthcare organizational change",
+   "url": "https://doi.org/10.1186/s41077-026-00519-7",
+   "source": "Advances in Simulation",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-16T09:52:14Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "organizational change",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Samantha Boggs",
+     "Andrew Petrosoniak",
+     "Christina Toppozini",
+     "Anna-Theresa Lobos"
+    ],
+    "container": "Advances in Simulation",
+    "volume": "11",
+    "issue": "1",
+    "first_page": "96",
+    "doi": "https://doi.org/10.1186/s41077-026-00519-7"
+   }
+  },
+  {
+   "id": "84b72fcc0f462278",
+   "title": "Rethinking society through rethinking education: the case of GPCM as an interdisciplinary curriculum for resilient change agents in sustainable development",
+   "url": "https://doi.org/10.3389/frsus.2026.2019416",
+   "source": "Frontiers in Sustainability",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-16T09:52:14Z",
+   "window_days": 60,
+   "topics": [
+    "change-management"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "change agents",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "María Garcia-Alvarez",
+     "Lineke Stobbe",
+     "Shweta Srivastav"
+    ],
+    "container": "Frontiers in Sustainability",
+    "volume": "7",
+    "first_page": "2019416",
+    "doi": "https://doi.org/10.3389/frsus.2026.2019416"
+   }
+  },
+  {
+   "id": "ce93ec918a7375c5",
+   "title": "Algorithmic Technostress: extending technostress theory for generative artificial intelligence in knowledge work",
+   "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1971197/pdf",
+   "source": "Frontiers in Artificial Intelligence",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-16T09:52:14Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "technostress",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Anurag Shekhar",
+     "Thulile L. Ngonyama-Ndou"
+    ],
+    "container": "Frontiers in Artificial Intelligence",
+    "volume": "9",
+    "first_page": "1971197",
+    "doi": "https://doi.org/10.3389/frai.2026.1971197"
+   }
+  },
+  {
+   "id": "e9882e8cf4216738",
+   "title": "Transformational leadership and change-oriented organizational citizenship behavior: the mediating role of happiness at work in Peruvian managers",
+   "url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2778007?needAccess=true",
+   "source": "Cogent Business & Management",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-16T09:52:14Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Jose Alejandro Josán Aguilar",
+     "Sandro Alberto Sánchez Paredes"
+    ],
+    "container": "Cogent Business & Management",
+    "volume": "13",
+    "issue": "1",
+    "first_page": "2778007",
+    "doi": "https://doi.org/10.1080/23311975.2026.2778007"
+   }
+  },
+  {
+   "id": "22aa3b094f8f0d2f",
+   "title": "Transformational leadership and employee performance among SME employees in Ho Chi Minh City, Vietnam: The mediating role of work engagement and the moderating role of digital technology application capability",
+   "url": "https://businessperspectives.org/images/pdf/applications/publishing/templates/article/assets/25957/PPM_2026_04_Pham.pdf",
+   "source": "Problems and Perspectives in Management",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-16T09:52:14Z",
+   "window_days": 60,
+   "topics": [
+    "leadership",
+    "well-being"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    },
+    "well-being": {
+     "phrase": "work engagement",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Xuân Kiên Phạm"
+    ],
+    "container": "Problems and Perspectives in Management",
+    "volume": "24",
+    "issue": "4",
+    "first_page": "903–919",
+    "last_page": "0",
+    "doi": "https://doi.org/10.21511/ppm.24(4).2026.54"
    }
   },
   {
@@ -753,7 +975,7 @@
   {
    "id": "e28bbe4b10f0cd6d",
    "title": "Electronic Human Resource Management: Artificial Intelligence Adoption in Recruitment Processes of Slovak Enterprises",
-   "url": "https://doi.org/10.3390/systems14121618",
+   "url": "https://www.mdpi.com/2079-8954/14/12/1618/pdf",
    "source": "Systems",
    "source_id": "core-search",
    "layer": "research",
@@ -792,7 +1014,7 @@
   {
    "id": "c9e30dc5b56ba018",
    "title": "Digital Leadership and FinTech Adoption in SMEs: The Roles of Technological Readiness, Digital Mindset, and Resistance to Change",
-   "url": "https://doi.org/10.3390/jtaer21120475",
+   "url": "https://www.mdpi.com/0718-1876/21/12/475/pdf",
    "source": "Journal of theoretical and applied electronic commerce research",
    "source_id": "core-search",
    "layer": "research",
@@ -836,7 +1058,7 @@
   {
    "id": "a24f6ef250f61f9a",
    "title": "AI literacy, attitudes, and confidence toward healthcare AI among college students: Implications for digital health readiness and workforce preparedness",
-   "url": "https://doi.org/10.1371/journal.pdig.0001880",
+   "url": "https://journals.plos.org/digitalhealth/article/file?id=10.1371/journal.pdig.0001880&type=printable",
    "source": "PLOS Digital Health",
    "source_id": "core-search",
    "layer": "research",
@@ -920,7 +1142,7 @@
   {
    "id": "c9c52ad08abf6a19",
    "title": "Associations of digital leadership and AI acceptance with innovative work behaviour, organisational digital transformation, and job performance among teachers",
-   "url": "https://doi.org/10.1371/journal.pone.0364520",
+   "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364520&type=printable",
    "source": "PLoS ONE",
    "source_id": "core-search",
    "layer": "research",
@@ -970,7 +1192,7 @@
   {
    "id": "ea901811ff30afde",
    "title": "Empowering leadership for decent work and knowledge management in the air force: An exploratory study",
-   "url": "https://doi.org/10.14195/1647-8606_69_5",
+   "url": "https://impactum-journals.uc.pt/psychologica/article/download/17944/13347",
    "source": "Psychologica",
    "source_id": "core-search",
    "layer": "research",
@@ -1818,6 +2040,41 @@
     "volume": "11",
     "first_page": "1967767",
     "doi": "https://doi.org/10.3389/feduc.2026.1967767"
+   }
+  },
+  {
+   "id": "b4797812711bb9ef",
+   "title": "AI Literacy and Attitudes Toward ArtificialIntelligence Among Iranian Pre-Serviceefl Teachers: A Correlational Study",
+   "url": "https://doi.org/10.17533/udea.ikala.363840",
+   "source": "Íkala Revista de Lenguaje y Cultura",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-16T09:52:14Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai literacy",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Arezoo Ashoori Tootkaboni"
+    ],
+    "container": "Íkala Revista de Lenguaje y Cultura",
+    "volume": "31",
+    "issue": "3",
+    "doi": "https://doi.org/10.17533/udea.ikala.363840"
    }
   },
   {
@@ -7387,50 +7644,6 @@
    }
   },
   {
-   "id": "ee0e443dd6b2b8dc",
-   "title": "Workload, Transformational Leadership, and Work Environment: Effects on Employee Performance through Employee Engagement",
-   "url": "https://journal.perbanas.ac.id/index.php/jbb/article/download/5749/2091",
-   "source": "Journal of Business and Banking",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-30T00:00:00Z",
-   "first_seen": "2026-12-02T17:29:07Z",
-   "window_days": 60,
-   "topics": [
-    "leadership",
-    "well-being"
-   ],
-   "why": {
-    "leadership": {
-     "phrase": "transformational leadership",
-     "kind": "strong",
-     "in_title": true
-    },
-    "well-being": {
-     "phrase": "employee engagement",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Sinthya Anggraeny",
-     "Lindiawati Lindiawati"
-    ],
-    "container": "Journal of Business and Banking",
-    "volume": "16",
-    "issue": "01",
-    "first_page": "59",
-    "last_page": "76",
-    "doi": "https://doi.org/10.14414/jbb.v16i01.5749"
-   }
-  },
-  {
    "id": "799993ada00f281c",
    "title": "Workforce Training Needs for the Use of AI in Public Health in the United States: Cross-Sectional Job Analysis",
    "url": "https://doi.org/10.2196/95568",
@@ -7542,7 +7755,52 @@
     "container": "Frontiers in Public Health",
     "volume": "14",
     "first_page": "1963486",
+    "last_page": "1963486",
     "doi": "https://doi.org/10.3389/fpubh.2026.1963486"
+   }
+  },
+  {
+   "id": "ee0e443dd6b2b8dc",
+   "title": "Workload, Transformational Leadership, and Work Environment: Effects on Employee Performance through Employee Engagement",
+   "url": "https://journal.perbanas.ac.id/index.php/jbb/article/download/5749/2091",
+   "source": "Journal of Business and Banking",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 60,
+   "topics": [
+    "leadership",
+    "well-being"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    },
+    "well-being": {
+     "phrase": "employee engagement",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Sinthya Anggraeny",
+     "Lindiawati Lindiawati"
+    ],
+    "container": "Journal of Business and Banking",
+    "volume": "16",
+    "issue": "01",
+    "first_page": "59",
+    "last_page": "76",
+    "doi": "https://doi.org/10.14414/jbb.v16i01.5749"
    }
   },
   {
@@ -9299,44 +9557,6 @@
    }
   },
   {
-   "id": "c2e799f7327ee841",
-   "title": "A socio-cognitive framework for managing change in visual analytics",
-   "url": "https://www.management-poland.com/pdf-242594-150732?filename=A-socio-cognitive-framewo.pdf",
-   "source": "Management",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-26T00:00:00Z",
-   "first_seen": "2026-12-02T17:29:07Z",
-   "window_days": 60,
-   "topics": [
-    "change-management"
-   ],
-   "why": {
-    "change-management": {
-     "phrase": "managing change",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Augustín Stareček",
-     "Martin Lišaník",
-     "Zdenka Gyurák Babeľová"
-    ],
-    "container": "Management",
-    "issue": "2",
-    "first_page": "414",
-    "last_page": "435",
-    "doi": "https://doi.org/10.58691/man/242594"
-   }
-  },
-  {
    "id": "8a54a6f4e34c4917",
    "title": "An ethical leadership framework for governing responsible artificial intelligence adoption in education",
    "url": "https://link.springer.com/content/pdf/10.1007/s44217-026-02469-8.pdf",
@@ -9376,6 +9596,44 @@
     "issue": "1",
     "first_page": "1391",
     "doi": "https://doi.org/10.1007/s44217-026-02469-8"
+   }
+  },
+  {
+   "id": "c2e799f7327ee841",
+   "title": "A socio-cognitive framework for managing change in visual analytics",
+   "url": "https://www.management-poland.com/pdf-242594-150732?filename=A-socio-cognitive-framewo.pdf",
+   "source": "Management",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-26T00:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 60,
+   "topics": [
+    "change-management"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "managing change",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Augustín Stareček",
+     "Martin Lišaník",
+     "Zdenka Gyurák Babeľová"
+    ],
+    "container": "Management",
+    "issue": "2",
+    "first_page": "414",
+    "last_page": "435",
+    "doi": "https://doi.org/10.58691/man/242594"
    }
   },
   {
@@ -17824,50 +18082,6 @@
    }
   },
   {
-   "id": "a44ecd3c88c90e4a",
-   "title": "ORGANISATIONAL CHANGE MANAGEMENT AND IMPACT OF LEADERSHIP ON EMPLOYEE PERCEPTIONS",
-   "url": "https://baltijapublishing.lv/index.php/issue/article/download/4929/4812",
-   "source": "Baltic Journal of Economic Studies",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-02T00:00:00Z",
-   "first_seen": "2026-11-10T02:31:16Z",
-   "window_days": 60,
-   "topics": [
-    "organizational-change",
-    "change-management"
-   ],
-   "why": {
-    "organizational-change": {
-     "phrase": "organisational change",
-     "kind": "strong",
-     "in_title": true
-    },
-    "change-management": {
-     "phrase": "change management",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Mariam Beridze",
-     "Miron Tugushi"
-    ],
-    "container": "Baltic Journal of Economic Studies",
-    "volume": "12",
-    "issue": "5",
-    "first_page": "38",
-    "last_page": "46",
-    "doi": "https://doi.org/10.30525/2256-0742/2026-12-5-38-46"
-   }
-  },
-  {
    "id": "6eac422144193060",
    "title": "Teachers’ attitudes and behavioural intentions towards AI integration in Chinese higher education: a qualitative interview study",
    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1968803/pdf",
@@ -17977,6 +18191,50 @@
     ],
     "container": "OECD social employment and migration working papers",
     "doi": "https://doi.org/10.1787/cf1c621f-en"
+   }
+  },
+  {
+   "id": "a44ecd3c88c90e4a",
+   "title": "ORGANISATIONAL CHANGE MANAGEMENT AND IMPACT OF LEADERSHIP ON EMPLOYEE PERCEPTIONS",
+   "url": "https://baltijapublishing.lv/index.php/issue/article/download/4929/4812",
+   "source": "Baltic Journal of Economic Studies",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-02T00:00:00Z",
+   "first_seen": "2026-11-10T02:31:16Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change",
+    "change-management"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "organisational change",
+     "kind": "strong",
+     "in_title": true
+    },
+    "change-management": {
+     "phrase": "change management",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Mariam Beridze",
+     "Miron Tugushi"
+    ],
+    "container": "Baltic Journal of Economic Studies",
+    "volume": "12",
+    "issue": "5",
+    "first_page": "38",
+    "last_page": "46",
+    "doi": "https://doi.org/10.30525/2256-0742/2026-12-5-38-46"
    }
   },
   {
@@ -18131,46 +18389,6 @@
    }
   },
   {
-   "id": "d6c15bde29f4902b",
-   "title": "Navigating digital strain: The role of overload, trust, and agentic AI dependence in predicting employee adverse outcomes",
-   "url": "https://www.sciencedirect.com/science/article/pii/S0001691826017579/pdf",
-   "source": "Acta Psychologica",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-01T00:00:00Z",
-   "first_seen": "2026-11-13T17:24:30Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Mai Nguyen",
-     "Tuan Phong Nham",
-     "Rsha Alghafes",
-     "Vikram Kumar Sharma",
-     "Gabriella Imre"
-    ],
-    "container": "Acta Psychologica",
-    "volume": "271",
-    "first_page": "107956",
-    "last_page": "107956",
-    "doi": "https://doi.org/10.1016/j.actpsy.2026.107956"
-   }
-  },
-  {
    "id": "450deb1b8ee3bcca",
    "title": "Cognition and Attitudes of Young and Middle-Aged Teachers Towards AI in Medical Education: A Cross-Sectional Study",
    "url": "https://doi.org/10.1177/23821205261506802",
@@ -18246,6 +18464,46 @@
     "container": "International Journal of Engineering Business Management",
     "volume": "18",
     "doi": "https://doi.org/10.1177/18479790261506567"
+   }
+  },
+  {
+   "id": "d6c15bde29f4902b",
+   "title": "Navigating digital strain: The role of overload, trust, and agentic AI dependence in predicting employee adverse outcomes",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0001691826017579/pdf",
+   "source": "Acta Psychologica",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-01T00:00:00Z",
+   "first_seen": "2026-11-13T17:24:30Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Mai Nguyen",
+     "Tuan Phong Nham",
+     "Rsha Alghafes",
+     "Vikram Kumar Sharma",
+     "Gabriella Imre"
+    ],
+    "container": "Acta Psychologica",
+    "volume": "271",
+    "first_page": "107956",
+    "last_page": "107956",
+    "doi": "https://doi.org/10.1016/j.actpsy.2026.107956"
    }
   },
   {
