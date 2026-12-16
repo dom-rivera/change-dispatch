@@ -6,13 +6,47 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:52:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:18:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Sustainable enterprise AI adoption hinges on security as cyber risks grow</title>
+      <link>https://bworldonline.com/uncategorized/2026/12/16/801583/sustainable-enterprise-ai-adoption-hinges-on-security-as-cyber-risks-grow/</link>
+      <guid isPermaLink="false">6588f76e381bfe3d</guid>
+      <pubDate>Wed, 16 Dec 2026 10:18:24 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 16, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>Organizations’ AI ambitions outpace workplace readiness, Lenovo study finds</title>
+      <link>https://bworldonline.com/technology/2026/12/16/801539/organizations-ai-ambitions-outpace-workplace-readiness-lenovo-study-finds/</link>
+      <guid isPermaLink="false">9289d4e7fdefd342</guid>
+      <pubDate>Wed, 16 Dec 2026 10:18:24 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 16, 2026 · Free to read. Topics: Change readiness, AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Change readiness</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>Philippine shoppers are going digital faster than retailers might realize</title>
+      <link>https://bworldonline.com/uncategorized/2026/12/16/801584/philippine-shoppers-are-going-digital-faster-than-retailers-might-realize/</link>
+      <guid isPermaLink="false">fa29dbcd354f6cee</guid>
+      <pubDate>Wed, 16 Dec 2026 10:18:24 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 16, 2026 · Free to read · Opinion. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
     <item>
       <title>Cordillera workers to get P40 wage hike; Caraga workers P43</title>
       <link>https://www.gmanetwork.com/news/money/economy/1012810/cordillera-workers-to-get-p40-wage-hike-caraga-workers-p43/story/</link>
@@ -605,38 +639,6 @@
       <description>News · CNA (Business) · Published Dec 11, 2026 · Free to read. Topics: Labor economics.</description>
       <category>News</category>
       <category>Labor economics</category>
-    </item>
-    <item>
-      <title>Waiting for a Christmas padala? Here’s how families can prepare to receive remittances through Metrobank</title>
-      <link>https://business.inquirer.net/626014/waiting-for-a-christmas-padala-heres-how-families-can-prepare-to-receive-remittances-through-metrobank</link>
-      <guid isPermaLink="false">210dcb06e04fff3b</guid>
-      <pubDate>Fri, 11 Dec 2026 18:11:39 GMT</pubDate>
-      <description>News · Inquirer Business · Published Dec 11, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>nstamaria</dc:creator>
-    </item>
-    <item>
-      <title>Davao City Peso targets more firms to hire senior citizens next year</title>
-      <link>https://www.sunstar.com.ph/davao/local-news/davao-city-peso-targets-more-firms-to-hire-senior-citizens-next-year</link>
-      <guid isPermaLink="false">c0fb019666013c11</guid>
-      <pubDate>Fri, 11 Dec 2026 18:11:39 GMT</pubDate>
-      <description>News · SunStar · Published Dec 11, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Sun Star Davao Digital</dc:creator>
-    </item>
-    <item>
-      <title>AI cyberattacks have quickly become the norm – how they work and what can be done about them</title>
-      <link>https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585</link>
-      <guid isPermaLink="false">e1131b183556fd20</guid>
-      <pubDate>Fri, 11 Dec 2026 18:11:39 GMT</pubDate>
-      <description>Expert analysis · The Conversation · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Expert analysis</category>
-      <category>AI at work</category>
-      <dc:creator>Ahmed M. Hamza, Associate Teaching Professor of Computer Science, University of Colorado Boulder</dc:creator>
     </item>
   </channel>
 </rss>

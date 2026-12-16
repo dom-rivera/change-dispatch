@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T09:52:14Z",
- "count": 661,
+ "generated": "2026-12-16T10:18:24Z",
+ "count": 664,
  "topics": [
   {
    "id": "change-readiness",
@@ -99,6 +99,110 @@
     ],
     "container": "OECD artificial intelligence papers",
     "doi": "https://doi.org/10.1787/bebbf316-en"
+   }
+  },
+  {
+   "id": "6588f76e381bfe3d",
+   "title": "Sustainable enterprise AI adoption hinges on security as cyber risks grow",
+   "url": "https://bworldonline.com/uncategorized/2026/12/16/801583/sustainable-enterprise-ai-adoption-hinges-on-security-as-cyber-risks-grow/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-16T10:21:47Z",
+   "first_seen": "2026-12-16T10:18:24Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai adoption",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "9289d4e7fdefd342",
+   "title": "Organizations’ AI ambitions outpace workplace readiness, Lenovo study finds",
+   "url": "https://bworldonline.com/technology/2026/12/16/801539/organizations-ai-ambitions-outpace-workplace-readiness-lenovo-study-finds/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-16T10:20:00Z",
+   "first_seen": "2026-12-16T10:18:24Z",
+   "window_days": 7,
+   "topics": [
+    "change-readiness",
+    "ai-at-work"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "readiness",
+     "kind": "weak",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "fa29dbcd354f6cee",
+   "title": "Philippine shoppers are going digital faster than retailers might realize",
+   "url": "https://bworldonline.com/uncategorized/2026/12/16/801584/philippine-shoppers-are-going-digital-faster-than-retailers-might-realize/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-16T10:19:48Z",
+   "first_seen": "2026-12-16T10:18:24Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "13th month pay",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [
+    "Opinion"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
    }
   },
   {
