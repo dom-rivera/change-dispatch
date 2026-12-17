@@ -6,13 +6,22 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:29:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:33:25 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports</title>
+      <link>https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026</link>
+      <guid isPermaLink="false">5740aebe9a512927</guid>
+      <pubDate>Thu, 17 Dec 2026 03:33:25 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 17, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+    </item>
     <item>
       <title>Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027? | Greg Jericho</title>
       <link>https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment</link>
@@ -630,16 +639,6 @@
       <category>Employee well-being</category>
       <category>Psychological safety and culture</category>
       <dc:creator>Kleanthis Konstantinos Katsaros, Evdokia Tsoni, Vera Lazanaki, Παναγιώτα Ξένου</dc:creator>
-    </item>
-    <item>
-      <title>Bodily and Psychological Correlates of Patients’ Felt Psychological Safety in Clinical Settings and Their Associations with Therapeutic Alliance and Treatment Adherence: A Systematic Review with Exploratory Meta-Analysis</title>
-      <link>https://doi.org/10.3390/ejihpe16120189</link>
-      <guid isPermaLink="false">10e6d8b998c0378c</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · European Journal of Investigation in Health Psychology and Education · Published Dec 11, 2026 · Free to read. Topics: Psychological safety and culture.</description>
-      <category>Peer-reviewed</category>
-      <category>Psychological safety and culture</category>
-      <dc:creator>Wilson Alexander Zambrano Vélez, Saltos Atiencia Dayana, Karla Belduma Cabrera, Gioryi Augusto Sornoza Zavala, Alcivar Ponce Johanna Lilibeth, Eduardo Fabio Henríquez Mendoza</dc:creator>
     </item>
   </channel>
 </rss>

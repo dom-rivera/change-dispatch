@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T02:29:32Z",
- "count": 676,
+ "generated": "2026-12-17T03:33:25Z",
+ "count": 677,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,36 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "5740aebe9a512927",
+   "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+   "url": "https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-17T03:08:09Z",
+   "first_seen": "2026-12-17T03:33:25Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
+    "authors": []
+   }
+  },
   {
    "id": "11690a3928f9ad9d",
    "title": "Women and AI in European workplaces",
