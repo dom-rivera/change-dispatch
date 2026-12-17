@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T08:27:25Z",
+ "generated": "2026-12-17T16:05:59Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -298,7 +298,7 @@
     "https://theconversation.com/topics/automation-4443/articles.atom",
     "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"
    ],
-   "newest_item": "2026-12-17T06:36:50Z",
+   "newest_item": "2026-12-17T09:50:21Z",
    "stale": false
   },
   {
@@ -310,7 +310,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-17T07:56:00Z",
+   "newest_item": "2026-12-17T10:35:00Z",
    "stale": false
   },
   {
@@ -319,10 +319,10 @@
    "layer": "news",
    "ok": true,
    "found": 30,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-17T08:07:13Z",
+   "newest_item": "2026-12-17T13:25:42Z",
    "stale": false
   },
   {
@@ -334,7 +334,7 @@
    "kept": 3,
    "error": null,
    "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-12-17T15:53:58Z",
+   "newest_item": "2026-12-17T17:46:59Z",
    "stale": false
   },
   {
@@ -346,7 +346,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/business/rss",
-   "newest_item": "2026-12-16T20:59:39Z",
+   "newest_item": "2026-12-17T13:16:11Z",
    "stale": false
   },
   {
@@ -355,10 +355,10 @@
    "layer": "news",
    "ok": true,
    "found": 36,
-   "kept": 2,
+   "kept": 3,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-16T19:09:31Z",
+   "newest_item": "2026-12-17T14:00:42Z",
    "stale": false
   },
   {
@@ -373,7 +373,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-17T06:00:05Z",
+   "newest_item": "2026-12-17T16:07:28Z",
    "stale": false
   },
   {
@@ -381,11 +381,11 @@
    "name": "BBC News (Business)",
    "layer": "news",
    "ok": true,
-   "found": 50,
+   "found": 48,
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-17T08:26:10Z",
+   "newest_item": "2026-12-17T15:34:08Z",
    "stale": false
   },
   {
@@ -397,7 +397,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.npr.org/1006/rss.xml",
-   "newest_item": "2026-12-16T22:50:52Z",
+   "newest_item": "2026-12-17T10:00:00Z",
    "stale": false
   },
   {
@@ -409,7 +409,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-17T06:53:53Z",
+   "newest_item": "2026-12-17T14:26:47Z",
    "stale": false
   },
   {
@@ -421,7 +421,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://restofworld.org/feed/latest",
-   "newest_item": "2026-12-14T11:00:00Z",
+   "newest_item": "2026-12-17T11:00:00Z",
    "stale": false
   },
   {
@@ -448,7 +448,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-17T08:29:33Z",
+   "newest_item": "2026-12-17T12:57:09Z",
    "stale": false
   },
   {
@@ -457,13 +457,13 @@
    "layer": "news",
    "ok": true,
    "found": 30,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "feed_used": [
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-17T08:25:24Z",
+   "newest_item": "2026-12-17T15:53:01Z",
    "stale": false
   },
   {
@@ -480,11 +480,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 9,
+   "found": 35,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-17T08:03:46Z",
+   "newest_item": "2026-12-17T14:16:06Z",
    "stale": false
   },
   {
@@ -493,10 +493,10 @@
    "layer": "news",
    "ok": true,
    "found": 50,
-   "kept": 3,
+   "kept": 2,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-17T01:14:00Z",
+   "newest_item": "2026-12-17T11:56:00Z",
    "stale": false
   }
  ]
