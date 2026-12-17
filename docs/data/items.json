@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T03:33:25Z",
- "count": 677,
+ "generated": "2026-12-17T08:27:25Z",
+ "count": 683,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,40 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "559fc16076293982",
+   "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-17T06:00:05Z",
+   "first_seen": "2026-12-17T08:27:25Z",
+   "window_days": 7,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "middle managers",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [
+    "Opinion"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Stefan Stern"
+    ],
+    "container": "The Guardian"
+   }
+  },
   {
    "id": "5740aebe9a512927",
    "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
@@ -807,6 +841,180 @@
    }
   },
   {
+   "id": "7ee54241b4460f9e",
+   "title": "A necessary condition analysis of project success: the role of authentic leadership, team psychological safety, and entrepreneurial self-efficacy",
+   "url": "https://doi.org/10.1080/23311975.2026.2778125",
+   "source": "Cogent Business & Management",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-17T08:27:25Z",
+   "window_days": 60,
+   "topics": [
+    "self-efficacy",
+    "leadership",
+    "psych-safety"
+   ],
+   "why": {
+    "self-efficacy": {
+     "phrase": "self-efficacy",
+     "kind": "weak",
+     "in_title": true
+    },
+    "leadership": {
+     "phrase": "authentic leadership",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Diego Norena-Chávez",
+     "Pedro Mendi"
+    ],
+    "container": "Cogent Business & Management",
+    "volume": "13",
+    "issue": "1",
+    "first_page": "2778125",
+    "doi": "https://doi.org/10.1080/23311975.2026.2778125"
+   }
+  },
+  {
+   "id": "5eeda12bace73f76",
+   "title": "Self-rated technological skills, attitudes toward artificial intelligence, and expectations of human oversight among patients receiving specialist outpatient care: an exploratory cross-sectional study in Poland",
+   "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2056461/pdf",
+   "source": "Frontiers in Public Health",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-17T08:27:25Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "attitudes toward artificial intelligence",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Justyna Kęczkowska",
+     "Marcin Kosmalski",
+     "Gabriela A. Henrykowska"
+    ],
+    "container": "Frontiers in Public Health",
+    "volume": "14",
+    "first_page": "2056461",
+    "doi": "https://doi.org/10.3389/fpubh.2026.2056461"
+   }
+  },
+  {
+   "id": "0e429f1b0552fbd2",
+   "title": "Perceived teacher leadership and university students’ AI use: integrating leadership theory and the technology acceptance model",
+   "url": "https://doi.org/10.1038/s41598-026-83395-5",
+   "source": "Scientific Reports",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-17T08:27:25Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change",
+    "ai-at-work"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "technology acceptance",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Jun Cao"
+    ],
+    "container": "Scientific Reports",
+    "doi": "https://doi.org/10.1038/s41598-026-83395-5"
+   }
+  },
+  {
+   "id": "002713966e040276",
+   "title": "Artificial intelligence anxiety, moral sensitivity, and professional moral courage among nurses: a cross-sectional study",
+   "url": "https://doi.org/10.3389/fmed.2026.2037539",
+   "source": "Frontiers in Medicine",
+   "source_id": "ph-research",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-17T08:27:25Z",
+   "window_days": 90,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Sandro Costanilla Villareal",
+     "Eddieson Pasay an",
+     "Richard Balacuit Maestrado",
+     "Joyce Batuyog Buta",
+     "Bradley Goldie Loo",
+     "Wireen Leila Dator",
+     "Jennifer Joy R. Olivar",
+     "Jeneth Gutierrez",
+     "Sumathi Robert Shanmugam",
+     "Ohood Ali Alkaabi",
+     "Sahar Hamdy El-Sayed",
+     "Ayman Ateq Alamri",
+     "Ferdinand Gonzales",
+     "Eric Anies",
+     "Benito Areola"
+    ],
+    "container": "Frontiers in Medicine",
+    "volume": "13",
+    "first_page": "2037539",
+    "doi": "https://doi.org/10.3389/fmed.2026.2037539"
+   }
+  },
+  {
    "id": "55f0af6edf5e0dfe",
    "title": "Marcos approves P20,000 year-end bonus for workers",
    "url": "https://bworldonline.com/the-nation/2026/12/15/801403/marcos-approves-p20000-year-end-bonus-for-workers/",
@@ -943,7 +1151,7 @@
   {
    "id": "9bddea4ee17560d6",
    "title": "See, feel, change: translational simulation as experiential infrastructure for healthcare organizational change",
-   "url": "https://doi.org/10.1186/s41077-026-00519-7",
+   "url": "https://link.springer.com/content/pdf/10.1186/s41077-026-00519-7.pdf",
    "source": "Advances in Simulation",
    "source_id": "core-search",
    "layer": "research",
@@ -982,7 +1190,7 @@
   {
    "id": "84b72fcc0f462278",
    "title": "Rethinking society through rethinking education: the case of GPCM as an interdisciplinary curriculum for resilient change agents in sustainable development",
-   "url": "https://doi.org/10.3389/frsus.2026.2019416",
+   "url": "https://www.frontiersin.org/journals/sustainability/articles/10.3389/frsus.2026.2019416/pdf",
    "source": "Frontiers in Sustainability",
    "source_id": "core-search",
    "layer": "research",
@@ -1972,6 +2180,41 @@
    }
   },
   {
+   "id": "cc310db648c401ee",
+   "title": "Digital Transformation in Islamic Education: Reconstructing Data-Driven Governance Based on Islamic Values and the SDGs",
+   "url": "https://doi.org/10.17613/14ajg-zcc42",
+   "source": "Profetika: Jurnal Studi Islam",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-12T00:00:00Z",
+   "first_seen": "2026-12-17T08:27:25Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Edy Muslimin",
+     "Achmad Husaen Sastra Negara",
+     "Baidar Mohammed Mohammed Hasan"
+    ],
+    "container": "Profetika: Jurnal Studi Islam",
+    "doi": "https://doi.org/10.17613/p0kpd-8zn13"
+   }
+  },
+  {
    "id": "3071d364cad4cde2",
    "title": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
    "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551",
@@ -2594,7 +2837,7 @@
   {
    "id": "b4797812711bb9ef",
    "title": "AI Literacy and Attitudes Toward ArtificialIntelligence Among Iranian Pre-Serviceefl Teachers: A Correlational Study",
-   "url": "https://doi.org/10.17533/udea.ikala.363840",
+   "url": "https://revistas.udea.edu.co/index.php/ikala/article/download/363840/20822615",
    "source": "Íkala Revista de Lenguaje y Cultura",
    "source_id": "core-search",
    "layer": "research",
@@ -4963,7 +5206,7 @@
    "id": "14c44384f2a49c8f",
    "title": "Implementation of Outcome-Based Education (OBE): Analyzing Organizational Change Readiness in Islamic Higher Education Institutions",
    "url": "http://nidhomulhaq.uacmjk.ac.id/index.php/ndh/article/download/460/190",
-   "source": "Nidhomul Haq Jurnal Manajemen Pendidikan Islam",
+   "source": "Nidhomul Haq: Jurnal Manajemen Pendidikan Islam",
    "source_id": "core-search",
    "layer": "research",
    "type": "Peer-reviewed",
@@ -4996,7 +5239,7 @@
      "Toto Suharto",
      "Fauzi Muharom"
     ],
-    "container": "Nidhomul Haq Jurnal Manajemen Pendidikan Islam",
+    "container": "Nidhomul Haq: Jurnal Manajemen Pendidikan Islam",
     "volume": "11",
     "issue": "3",
     "first_page": "838",
@@ -9024,94 +9267,6 @@
    }
   },
   {
-   "id": "2e7db7e4e57caf7e",
-   "title": "Change Leadership of Islamic Junior High School Principals in Fostering Organizational Readiness for the Merdeka Curriculum",
-   "url": "https://nidhomulhaq.uacmjk.ac.id/index.php/ndh/article/download/501/189",
-   "source": "Nidhomul Haq Jurnal Manajemen Pendidikan Islam",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-27T00:00:00Z",
-   "first_seen": "2026-11-28T17:49:35Z",
-   "window_days": 60,
-   "topics": [
-    "change-readiness",
-    "change-management",
-    "leadership"
-   ],
-   "why": {
-    "change-readiness": {
-     "phrase": "organizational readiness",
-     "kind": "strong",
-     "in_title": true
-    },
-    "change-management": {
-     "phrase": "change leadership",
-     "kind": "strong",
-     "in_title": true
-    },
-    "leadership": {
-     "phrase": "change leadership",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Amini Amini",
-     "Suzatmiko Wijaya",
-     "Mardianto Mardianto"
-    ],
-    "container": "Nidhomul Haq Jurnal Manajemen Pendidikan Islam",
-    "volume": "11",
-    "issue": "3",
-    "first_page": "820",
-    "last_page": "837",
-    "doi": "https://doi.org/10.31538/ndhq.v11i3.501"
-   }
-  },
-  {
-   "id": "cfae1c05d998a347",
-   "title": "Developing a context-specific model of organizational readiness for implementing knowledge translation in leading Iranian medical universities: a three-round Delphi study",
-   "url": "https://doi.org/10.1186/s12961-026-01548-4",
-   "source": "Health Research Policy and Systems",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-27T00:00:00Z",
-   "first_seen": "2026-11-28T17:49:35Z",
-   "window_days": 60,
-   "topics": [
-    "change-readiness"
-   ],
-   "why": {
-    "change-readiness": {
-     "phrase": "organizational readiness",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Ali Sadatmoosavi",
-     "Hamed Hosseinzadeh",
-     "Oranus Tajedini",
-     "Asghar Tavan",
-     "Mohammad Azami"
-    ],
-    "container": "Health Research Policy and Systems",
-    "doi": "https://doi.org/10.1186/s12961-026-01548-4"
-   }
-  },
-  {
    "id": "c05c51e80aefbca4",
    "title": "Development and validation of a generative AI readiness scale for K-12 teachers: knowledge, beliefs, practice and the regulation of cognitive offloading",
    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1998250/pdf",
@@ -9188,6 +9343,94 @@
     ],
     "container": "BMC Nursing",
     "doi": "https://doi.org/10.1186/s12912-026-05534-7"
+   }
+  },
+  {
+   "id": "2e7db7e4e57caf7e",
+   "title": "Change Leadership of Islamic Junior High School Principals in Fostering Organizational Readiness for the Merdeka Curriculum",
+   "url": "https://nidhomulhaq.uacmjk.ac.id/index.php/ndh/article/download/501/189",
+   "source": "Nidhomul Haq: Jurnal Manajemen Pendidikan Islam",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-27T00:00:00Z",
+   "first_seen": "2026-11-28T17:49:35Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness",
+    "change-management",
+    "leadership"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "organizational readiness",
+     "kind": "strong",
+     "in_title": true
+    },
+    "change-management": {
+     "phrase": "change leadership",
+     "kind": "strong",
+     "in_title": true
+    },
+    "leadership": {
+     "phrase": "change leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Amini Amini",
+     "Suzatmiko Wijaya",
+     "Mardianto Mardianto"
+    ],
+    "container": "Nidhomul Haq: Jurnal Manajemen Pendidikan Islam",
+    "volume": "11",
+    "issue": "3",
+    "first_page": "820",
+    "last_page": "837",
+    "doi": "https://doi.org/10.31538/ndhq.v11i3.501"
+   }
+  },
+  {
+   "id": "cfae1c05d998a347",
+   "title": "Developing a context-specific model of organizational readiness for implementing knowledge translation in leading Iranian medical universities: a three-round Delphi study",
+   "url": "https://doi.org/10.1186/s12961-026-01548-4",
+   "source": "Health Research Policy and Systems",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-27T00:00:00Z",
+   "first_seen": "2026-11-28T17:49:35Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "organizational readiness",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ali Sadatmoosavi",
+     "Hamed Hosseinzadeh",
+     "Oranus Tajedini",
+     "Asghar Tavan",
+     "Mohammad Azami"
+    ],
+    "container": "Health Research Policy and Systems",
+    "doi": "https://doi.org/10.1186/s12961-026-01548-4"
    }
   },
   {
@@ -11741,7 +11984,7 @@
    "id": "a0336d4dd2c4fc05",
    "title": "PENGARUH TRANSFORMASI SIMRS DAN KOMPETENSI DIGITAL TERHADAP TECHNOSTRESS STAF DENGAN DIGITAL CONFIDENCE SEBAGAI VARIABEL INTERVENING DI DKH HOSPITALS CIBADAK",
    "url": "https://journal.unpas.ac.id/index.php/pendas/article/download/74204/43939",
-   "source": "Pendas Jurnal Ilmiah Pendidikan Dasar",
+   "source": "Pendas: Jurnal Ilmiah Pendidikan Dasar",
    "source_id": "core-search",
    "layer": "research",
    "type": "Peer-reviewed",
@@ -11768,7 +12011,7 @@
      "Supriyantoro",
      "Rina Anindita"
     ],
-    "container": "Pendas Jurnal Ilmiah Pendidikan Dasar",
+    "container": "Pendas: Jurnal Ilmiah Pendidikan Dasar",
     "volume": "11",
     "issue": "4",
     "first_page": "533",
@@ -17335,7 +17578,7 @@
    "id": "737ea90adcfe4449",
    "title": "DIGITAL TRANSFORMATION IN HIGHER EDUCATION MANAGEMENT: AN ANALYSIS OF ORGANIZATIONAL READINESS AND POLICY EFFECTIVENESS",
    "url": "https://journal.iaingorontalo.ac.id/index.php/tjmpi/article/download/8562/3387",
-   "source": "Tadbir Jurnal Manajemen Pendidikan Islam",
+   "source": "Tadbir: Jurnal Manajemen Pendidikan Islam",
    "source_id": "core-search",
    "layer": "research",
    "type": "Peer-reviewed",
@@ -17367,7 +17610,7 @@
      "Suharti",
      "Putriani L. Maliki"
     ],
-    "container": "Tadbir Jurnal Manajemen Pendidikan Islam",
+    "container": "Tadbir: Jurnal Manajemen Pendidikan Islam",
     "volume": "14",
     "issue": "3",
     "first_page": "1068",
@@ -19502,7 +19745,7 @@
    "id": "c94ae030bc81c95c",
    "title": "RECALIBRATING AI ACCEPTANCE AMONG MID-TO-LATE-CAREER EFL TEACHERS THROUGH GUIDED AI ENGAGEMENT",
    "url": "https://ejournal.usd.ac.id/index.php/llt/article/download/2040/226",
-   "source": "LLT Journal A Journal on Language and Language Teaching",
+   "source": "LLT Journal: A Journal on Language and Language Teaching",
    "source_id": "core-search",
    "layer": "research",
    "type": "Peer-reviewed",
@@ -19535,7 +19778,7 @@
      "Willy A. Renandya",
      "Flora Debora Floris"
     ],
-    "container": "LLT Journal A Journal on Language and Language Teaching",
+    "container": "LLT Journal: A Journal on Language and Language Teaching",
     "volume": "29",
     "issue": "2",
     "first_page": "610",
@@ -19838,6 +20081,39 @@
    }
   },
   {
+   "id": "0d7e6c8a1ff1ad1b",
+   "title": "Quiet coping and mental health disclosure among university employees in the Philippines",
+   "url": "https://www.nature.com/articles/s41598-026-74347-0_reference.pdf",
+   "source": "Scientific Reports",
+   "source_id": "ph-research",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-10-28T00:00:00Z",
+   "first_seen": "2026-11-10T05:10:30Z",
+   "window_days": 90,
+   "topics": [
+    "well-being"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "mental health",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Brix Mirote"
+    ],
+    "container": "Scientific Reports",
+    "doi": "https://doi.org/10.1038/s41598-026-74347-0"
+   }
+  },
+  {
    "id": "36dc6a3cd547a540",
    "title": "Artificial Intelligence Acceptance Among Nurses and Other Healthcare Professionals in Spain and Henan Province, China: An Exploratory Cross-Sectional Comparison",
    "url": "https://doi.org/10.3390/nursrep16110383",
@@ -19879,39 +20155,6 @@
     "issue": "11",
     "first_page": "383",
     "doi": "https://doi.org/10.3390/nursrep16110383"
-   }
-  },
-  {
-   "id": "0d7e6c8a1ff1ad1b",
-   "title": "Quiet coping and mental health disclosure among university employees in the Philippines",
-   "url": "https://www.nature.com/articles/s41598-026-74347-0_reference.pdf",
-   "source": "Scientific Reports",
-   "source_id": "ph-research",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-10-28T00:00:00Z",
-   "first_seen": "2026-11-10T05:10:30Z",
-   "window_days": 90,
-   "topics": [
-    "well-being"
-   ],
-   "why": {
-    "well-being": {
-     "phrase": "mental health",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Brix Mirote"
-    ],
-    "container": "Scientific Reports",
-    "doi": "https://doi.org/10.1038/s41598-026-74347-0"
    }
   },
   {

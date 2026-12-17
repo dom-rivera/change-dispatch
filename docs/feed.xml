@@ -6,13 +6,77 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:33:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:27:25 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern</title>
+      <link>https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia</link>
+      <guid isPermaLink="false">559fc16076293982</guid>
+      <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 17, 2026 · Free to read · Opinion. Topics: Leadership and change communication.</description>
+      <category>News</category>
+      <category>Leadership and change communication</category>
+      <dc:creator>Stefan Stern</dc:creator>
+    </item>
+    <item>
+      <title>A necessary condition analysis of project success: the role of authentic leadership, team psychological safety, and entrepreneurial self-efficacy</title>
+      <link>https://doi.org/10.1080/23311975.2026.2778125</link>
+      <guid isPermaLink="false">7ee54241b4460f9e</guid>
+      <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
+      <description>Peer-reviewed · Cogent Business &amp; Management · Published Dec 16, 2026 · Free to read. Topics: Self-efficacy, Leadership and change communication, Psychological safety and culture.</description>
+      <category>Peer-reviewed</category>
+      <category>Self-efficacy</category>
+      <category>Leadership and change communication</category>
+      <category>Psychological safety and culture</category>
+      <dc:creator>Diego Norena-Chávez, Pedro Mendi</dc:creator>
+    </item>
+    <item>
+      <title>Self-rated technological skills, attitudes toward artificial intelligence, and expectations of human oversight among patients receiving specialist outpatient care: an exploratory cross-sectional study in Poland</title>
+      <link>https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2056461/pdf</link>
+      <guid isPermaLink="false">5eeda12bace73f76</guid>
+      <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Public Health · Published Dec 16, 2026 · Free to read. Topics: Openness to change.</description>
+      <category>Peer-reviewed</category>
+      <category>Openness to change</category>
+      <dc:creator>Justyna Kęczkowska, Marcin Kosmalski, Gabriela A. Henrykowska</dc:creator>
+    </item>
+    <item>
+      <title>Perceived teacher leadership and university students’ AI use: integrating leadership theory and the technology acceptance model</title>
+      <link>https://doi.org/10.1038/s41598-026-83395-5</link>
+      <guid isPermaLink="false">0e429f1b0552fbd2</guid>
+      <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
+      <description>Peer-reviewed · Scientific Reports · Published Dec 16, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Openness to change</category>
+      <category>AI at work</category>
+      <dc:creator>Jun Cao</dc:creator>
+    </item>
+    <item>
+      <title>Artificial intelligence anxiety, moral sensitivity, and professional moral courage among nurses: a cross-sectional study</title>
+      <link>https://doi.org/10.3389/fmed.2026.2037539</link>
+      <guid isPermaLink="false">002713966e040276</guid>
+      <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Medicine · Published Dec 16, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Sandro Costanilla Villareal, Eddieson Pasay an, Richard Balacuit Maestrado, Joyce Batuyog Buta, Bradley Goldie Loo, Wireen Leila Dator</dc:creator>
+    </item>
+    <item>
+      <title>Digital Transformation in Islamic Education: Reconstructing Data-Driven Governance Based on Islamic Values and the SDGs</title>
+      <link>https://doi.org/10.17613/14ajg-zcc42</link>
+      <guid isPermaLink="false">cc310db648c401ee</guid>
+      <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
+      <description>Peer-reviewed · Profetika: Jurnal Studi Islam · Published Dec 12, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>Peer-reviewed</category>
+      <category>Organizational change</category>
+      <dc:creator>Edy Muslimin, Achmad Husaen Sastra Negara, Baidar Mohammed Mohammed Hasan</dc:creator>
+    </item>
     <item>
       <title>Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports</title>
       <link>https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026</link>
@@ -191,7 +255,7 @@
     </item>
     <item>
       <title>See, feel, change: translational simulation as experiential infrastructure for healthcare organizational change</title>
-      <link>https://doi.org/10.1186/s41077-026-00519-7</link>
+      <link>https://link.springer.com/content/pdf/10.1186/s41077-026-00519-7.pdf</link>
       <guid isPermaLink="false">9bddea4ee17560d6</guid>
       <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
       <description>Peer-reviewed · Advances in Simulation · Published Dec 15, 2026 · Free to read. Topics: Organizational change.</description>
@@ -201,7 +265,7 @@
     </item>
     <item>
       <title>Rethinking society through rethinking education: the case of GPCM as an interdisciplinary curriculum for resilient change agents in sustainable development</title>
-      <link>https://doi.org/10.3389/frsus.2026.2019416</link>
+      <link>https://www.frontiersin.org/journals/sustainability/articles/10.3389/frsus.2026.2019416/pdf</link>
       <guid isPermaLink="false">84b72fcc0f462278</guid>
       <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
       <description>Peer-reviewed · Frontiers in Sustainability · Published Dec 15, 2026 · Free to read. Topics: Change management.</description>
@@ -243,7 +307,7 @@
     </item>
     <item>
       <title>AI Literacy and Attitudes Toward ArtificialIntelligence Among Iranian Pre-Serviceefl Teachers: A Correlational Study</title>
-      <link>https://doi.org/10.17533/udea.ikala.363840</link>
+      <link>https://revistas.udea.edu.co/index.php/ikala/article/download/363840/20822615</link>
       <guid isPermaLink="false">b4797812711bb9ef</guid>
       <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
       <description>Peer-reviewed · Íkala Revista de Lenguaje y Cultura · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
@@ -576,69 +640,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Occupational Technostress in Healthcare Workers: Magnitude, Dimensions, and Associated Outcomes. A Systematic Review and Meta-Analysis</title>
-      <link>https://doi.org/10.1177/24705470261510935</link>
-      <guid isPermaLink="false">478345d80c6a1437</guid>
-      <pubDate>Sun, 13 Dec 2026 10:18:24 GMT</pubDate>
-      <description>Peer-reviewed · Chronic Stress · Published Dec 1, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Rodrigo Flores-Palacios, Sandra Pajares-Centeno, Víctor Chara-Saenz, Jorge Lopez-Arce, Gustavo Martin Vera Mamani, Yessenia Danidtza Gomez-Aguilar</dc:creator>
-    </item>
-    <item>
-      <title>Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’</title>
-      <link>https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant</link>
-      <guid isPermaLink="false">564005f230ad7667</guid>
-      <pubDate>Sun, 13 Dec 2026 09:41:12 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 13, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Ben Doherty, and Tom McIlroy</dc:creator>
-    </item>
-    <item>
-      <title>Determinants and impacts of information technology adoption among private sector firms in Mogadishu Somalia</title>
-      <link>https://doi.org/10.1007/s43621-026-05231-0</link>
-      <guid isPermaLink="false">f3f15641c6fad3a2</guid>
-      <pubDate>Sun, 13 Dec 2026 09:41:12 GMT</pubDate>
-      <description>Peer-reviewed · Discover Sustainability · Published Dec 12, 2026 · Free to read. Topics: Openness to change.</description>
-      <category>Peer-reviewed</category>
-      <category>Openness to change</category>
-      <dc:creator>Sayidcali Abubakar Sheikh Ahmed, Abdullahi Mohamud Omar</dc:creator>
-    </item>
-    <item>
-      <title>The impact of cognitive outsourcing to generative AI on teachers’ professional identity and teaching innovation behavior: evidence from technology anxiety and occupational self-efficacy</title>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2029702/pdf</link>
-      <guid isPermaLink="false">13547ec4e9b14302</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 11, 2026 · Free to read. Topics: Self-efficacy, AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Self-efficacy</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Qingjiang Yu, Kai Ma</dc:creator>
-    </item>
-    <item>
-      <title>Doomscrolling as a digital boundary condition: a three-wave moderated mediation study of psychological safety, innovative behavior, and organizational commitment among academics</title>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2060005/pdf</link>
-      <guid isPermaLink="false">17afd148f0f9e72c</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 11, 2026 · Free to read. Topics: Psychological safety and culture.</description>
-      <category>Peer-reviewed</category>
-      <category>Psychological safety and culture</category>
-      <dc:creator>Ertan DİNÇ</dc:creator>
-    </item>
-    <item>
-      <title>Leading with humor: examining the role of psychological safety in job satisfaction and work engagement in the Greek banking sector</title>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2010114/pdf</link>
-      <guid isPermaLink="false">593ac9b589bc284f</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 11, 2026 · Free to read. Topics: Employee well-being, Psychological safety and culture.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <category>Psychological safety and culture</category>
-      <dc:creator>Kleanthis Konstantinos Katsaros, Evdokia Tsoni, Vera Lazanaki, Παναγιώτα Ξένου</dc:creator>
     </item>
   </channel>
 </rss>
