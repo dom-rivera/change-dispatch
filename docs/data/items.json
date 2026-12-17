@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:40:09Z",
- "count": 675,
+ "generated": "2026-12-17T02:29:32Z",
+ "count": 676,
  "topics": [
   {
    "id": "change-readiness",
@@ -129,6 +129,38 @@
     "kind": "news",
     "authors": [
      "Sanya Mansoor"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "73df9eda08c23f85",
+   "title": "Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027? | Greg Jericho",
+   "url": "https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-16T14:00:42Z",
+   "first_seen": "2026-12-17T02:29:32Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Greg Jericho"
     ],
     "container": "The Guardian"
    }

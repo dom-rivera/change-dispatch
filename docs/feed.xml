@@ -6,13 +6,23 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:40:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:29:32 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027? | Greg Jericho</title>
+      <link>https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment</link>
+      <guid isPermaLink="false">73df9eda08c23f85</guid>
+      <pubDate>Thu, 17 Dec 2026 02:29:32 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 16, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Greg Jericho</dc:creator>
+    </item>
     <item>
       <title>They were laid off in the AI boom. But they’re still betting on tech</title>
       <link>https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers</link>
@@ -630,16 +640,6 @@
       <category>Peer-reviewed</category>
       <category>Psychological safety and culture</category>
       <dc:creator>Wilson Alexander Zambrano Vélez, Saltos Atiencia Dayana, Karla Belduma Cabrera, Gioryi Augusto Sornoza Zavala, Alcivar Ponce Johanna Lilibeth, Eduardo Fabio Henríquez Mendoza</dc:creator>
-    </item>
-    <item>
-      <title>The invisible psychological burden of AI-assisted work: cognitive vigilance, responsibility, and digital fatigue</title>
-      <link>https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2026.2056109/pdf</link>
-      <guid isPermaLink="false">0dad590afeeb9b3f</guid>
-      <pubDate>Sat, 12 Dec 2026 11:52:07 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Human Dynamics · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>V.A. Ajitha, Akshaya Dinarajan C, Alex George, F. Vincent Rajasekar, Martin Babu Panackal, Jobi Babu</dc:creator>
     </item>
   </channel>
 </rss>
