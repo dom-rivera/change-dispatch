@@ -6,13 +6,53 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:05:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:30:16 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Why some cyclists run red lights - and what could stop them</title>
+      <link>https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">9fe458a813ed5a58</guid>
+      <pubDate>Fri, 18 Dec 2026 01:30:16 GMT</pubDate>
+      <description>News · BBC News (Business) · Published Dec 18, 2026 · Free to read. Topics: Behavioral economics.</description>
+      <category>News</category>
+      <category>Behavioral economics</category>
+    </item>
+    <item>
+      <title>Higher benefits for people who have paid into system under Burnham’s plan</title>
+      <link>https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan</link>
+      <guid isPermaLink="false">736b0697b28dd714</guid>
+      <pubDate>Fri, 18 Dec 2026 01:30:16 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 17, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Kiran Stacey, Patrick Butler</dc:creator>
+    </item>
+    <item>
+      <title>Employees worry leaders will give AI the credit for their work, survey finds</title>
+      <link>https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/</link>
+      <guid isPermaLink="false">04c5efca72f4a4ea</guid>
+      <pubDate>Fri, 18 Dec 2026 01:30:16 GMT</pubDate>
+      <description>News · HR Dive · Published Dec 17, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Laurel Kalser</dc:creator>
+    </item>
+    <item>
+      <title>Financial strain persists</title>
+      <link>https://www.philstar.com/business/2026/12/18/2577493/financial-strain-persists</link>
+      <guid isPermaLink="false">5a5eb34d45e685f1</guid>
+      <pubDate>Fri, 18 Dec 2026 01:30:16 GMT</pubDate>
+      <description>News · Philstar Business · Published Dec 17, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Marianne Go</dc:creator>
+    </item>
     <item>
       <title>Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern</title>
       <link>https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia</link>
@@ -97,7 +137,7 @@
       <dc:creator>Greg Jericho</dc:creator>
     </item>
     <item>
-      <title>They were laid off in the AI boom. But they’re still betting on tech</title>
+      <title>Tech is booming. Its laid-off workers are scrambling</title>
       <link>https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers</link>
       <guid isPermaLink="false">46bea58caf21c0be</guid>
       <pubDate>Wed, 16 Dec 2026 19:40:09 GMT</pubDate>
@@ -598,48 +638,6 @@
       <category>News</category>
       <category>Labor economics</category>
       <dc:creator>Alan Finkel</dc:creator>
-    </item>
-    <item>
-      <title>AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks</link>
-      <guid isPermaLink="false">064e9515f2d56f62</guid>
-      <pubDate>Mon, 14 Dec 2026 01:23:37 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Ben Doherty, Patrick Commins</dc:creator>
-    </item>
-    <item>
-      <title>BARMM education ministry flags ‘anomalies’ in hiring of teachers</title>
-      <link>https://newsinfo.inquirer.net/2357128/barmm-education-ministry-flags-anomalies-in-hiring-of-teachers</link>
-      <guid isPermaLink="false">bc6197386f561447</guid>
-      <pubDate>Mon, 14 Dec 2026 01:23:37 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 14, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>cbuban</dc:creator>
-    </item>
-    <item>
-      <title>Bicam agrees to increase DOLE's 2027 budget to P60.4 billion</title>
-      <link>https://www.gmanetwork.com/news/topstories/nation/1012528/bicam-agrees-to-increase-dole-s-2027-budget-to-p60-4-billion/story/</link>
-      <guid isPermaLink="false">94258ad85de1404a</guid>
-      <pubDate>Mon, 14 Dec 2026 01:23:37 GMT</pubDate>
-      <description>News · GMA News · Published Dec 13, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Reversing farm job losses to require billions, DA says</title>
-      <link>https://bworldonline.com/agribusiness/2026/12/13/800681/reversing-farm-job-losses-to-require-billions-da-says/</link>
-      <guid isPermaLink="false">ee5c01a927e74293</guid>
-      <pubDate>Sun, 13 Dec 2026 15:59:23 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 13, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
     </item>
   </channel>
 </rss>

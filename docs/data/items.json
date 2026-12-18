@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T16:05:59Z",
- "count": 683,
+ "generated": "2026-12-18T01:30:16Z",
+ "count": 687,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,133 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "9fe458a813ed5a58",
+   "title": "Why some cyclists run red lights - and what could stop them",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News (Business)",
+   "source_id": "bbc-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-18T00:01:55Z",
+   "first_seen": "2026-12-18T01:30:16Z",
+   "window_days": 7,
+   "topics": [
+    "behavioral-economics"
+   ],
+   "why": {
+    "behavioral-economics": {
+     "phrase": "behavioural science",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "BBC News",
+    "authors": []
+   }
+  },
+  {
+   "id": "736b0697b28dd714",
+   "title": "Higher benefits for people who have paid into system under Burnham’s plan",
+   "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-17T22:52:16Z",
+   "first_seen": "2026-12-18T01:30:16Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Kiran Stacey",
+     "Patrick Butler"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "04c5efca72f4a4ea",
+   "title": "Employees worry leaders will give AI the credit for their work, survey finds",
+   "url": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
+   "source": "HR Dive",
+   "source_id": "hr-dive",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-17T20:55:00Z",
+   "first_seen": "2026-12-18T01:30:16Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Laurel Kalser"
+    ],
+    "container": "HR Dive"
+   }
+  },
+  {
+   "id": "5a5eb34d45e685f1",
+   "title": "Financial strain persists",
+   "url": "https://www.philstar.com/business/2026/12/18/2577493/financial-strain-persists",
+   "source": "Philstar Business",
+   "source_id": "philstar-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-17T16:00:00Z",
+   "first_seen": "2026-12-18T01:30:16Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "year-end bonus",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Marianne Go"
+    ],
+    "container": "Philstar Business"
+   }
+  },
   {
    "id": "559fc16076293982",
    "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
@@ -167,7 +294,7 @@
   },
   {
    "id": "46bea58caf21c0be",
-   "title": "They were laid off in the AI boom. But they’re still betting on tech",
+   "title": "Tech is booming. Its laid-off workers are scrambling",
    "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
    "source": "The Guardian (Technology)",
    "source_id": "guardian-technology",
