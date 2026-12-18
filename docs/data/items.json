@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T01:30:16Z",
- "count": 687,
+ "generated": "2026-12-18T02:45:29Z",
+ "count": 688,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,44 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "e0d28eb4148afa82",
+   "title": "[Market Rider] Is the Philippines upskilling workers properly amid AI use?",
+   "url": "https://www.rappler.com/business/market-rider-is-philippines-upskilling-workers-properly-amid-ai-use/",
+   "source": "Rappler",
+   "source_id": "rappler",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-18T01:43:38Z",
+   "first_seen": "2026-12-18T02:45:29Z",
+   "window_days": 7,
+   "topics": [
+    "future-of-work",
+    "ai-at-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "upskilling",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Den Somera"
+    ],
+    "container": "Rappler"
+   }
+  },
   {
    "id": "9fe458a813ed5a58",
    "title": "Why some cyclists run red lights - and what could stop them",
