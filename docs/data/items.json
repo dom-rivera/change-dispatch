@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T08:15:44Z",
- "count": 689,
+ "generated": "2026-12-18T15:57:46Z",
+ "count": 692,
  "topics": [
   {
    "id": "change-readiness",
@@ -232,6 +232,38 @@
    }
   },
   {
+   "id": "d52fbafa160ab048",
+   "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+   "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-17T18:44:07Z",
+   "first_seen": "2026-12-18T15:57:46Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Alexandra Topping"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
    "id": "5a5eb34d45e685f1",
    "title": "Financial strain persists",
    "url": "https://www.philstar.com/business/2026/12/18/2577493/financial-strain-persists",
@@ -267,8 +299,8 @@
    "id": "559fc16076293982",
    "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
    "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
-   "source": "The Guardian (Technology)",
-   "source_id": "guardian-technology",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
    "layer": "news",
    "type": "News",
    "published": "2026-12-17T06:00:05Z",
@@ -325,6 +357,82 @@
     "kind": "news",
     "container": "CNA",
     "authors": []
+   }
+  },
+  {
+   "id": "6343c45893f71448",
+   "title": "When aggregation masks heterogeneity: higher- and lower-order personal values and employee voice in Thailand",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1974493/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-18T15:57:46Z",
+   "window_days": 60,
+   "topics": [
+    "psych-safety"
+   ],
+   "why": {
+    "psych-safety": {
+     "phrase": "employee voice",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Junnosuke Kurachi"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "1974493",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1974493"
+   }
+  },
+  {
+   "id": "d1dd51dff659504e",
+   "title": "AI-use dependency tendency and career search self-efficacy among Chinese higher education students: cross-sectional indirect associations involving future employment anxiety and generative AI acceptance",
+   "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1940785/pdf",
+   "source": "Frontiers in Education",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-18T15:57:46Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change",
+    "ai-at-work"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "ai acceptance",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "generative ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Zhenghao Zhao"
+    ],
+    "container": "Frontiers in Education",
+    "volume": "11",
+    "first_page": "1940785",
+    "doi": "https://doi.org/10.3389/feduc.2026.1940785"
    }
   },
   {
@@ -1038,7 +1146,7 @@
   {
    "id": "7ee54241b4460f9e",
    "title": "A necessary condition analysis of project success: the role of authentic leadership, team psychological safety, and entrepreneurial self-efficacy",
-   "url": "https://doi.org/10.1080/23311975.2026.2778125",
+   "url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2778125?needAccess=true",
    "source": "Cogent Business & Management",
    "source_id": "core-search",
    "layer": "research",
@@ -1124,7 +1232,7 @@
   {
    "id": "0e429f1b0552fbd2",
    "title": "Perceived teacher leadership and university students’ AI use: integrating leadership theory and the technology acceptance model",
-   "url": "https://doi.org/10.1038/s41598-026-83395-5",
+   "url": "https://www.nature.com/articles/s41598-026-83395-5_reference.pdf",
    "source": "Scientific Reports",
    "source_id": "core-search",
    "layer": "research",
@@ -1163,7 +1271,7 @@
   {
    "id": "002713966e040276",
    "title": "Artificial intelligence anxiety, moral sensitivity, and professional moral courage among nurses: a cross-sectional study",
-   "url": "https://doi.org/10.3389/fmed.2026.2037539",
+   "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.2037539/pdf",
    "source": "Frontiers in Medicine",
    "source_id": "ph-research",
    "layer": "research",
@@ -2869,91 +2977,6 @@
    }
   },
   {
-   "id": "593ac9b589bc284f",
-   "title": "Leading with humor: examining the role of psychological safety in job satisfaction and work engagement in the Greek banking sector",
-   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2010114/pdf",
-   "source": "Frontiers in Psychology",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-11T00:00:00Z",
-   "first_seen": "2026-12-12T11:52:07Z",
-   "window_days": 60,
-   "topics": [
-    "well-being",
-    "psych-safety"
-   ],
-   "why": {
-    "well-being": {
-     "phrase": "work engagement",
-     "kind": "strong",
-     "in_title": true
-    },
-    "psych-safety": {
-     "phrase": "psychological safety",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Kleanthis Konstantinos Katsaros",
-     "Evdokia Tsoni",
-     "Vera Lazanaki",
-     "Παναγιώτα Ξένου"
-    ],
-    "container": "Frontiers in Psychology",
-    "volume": "17",
-    "first_page": "2010114",
-    "doi": "https://doi.org/10.3389/fpsyg.2026.2010114"
-   }
-  },
-  {
-   "id": "10e6d8b998c0378c",
-   "title": "Bodily and Psychological Correlates of Patients’ Felt Psychological Safety in Clinical Settings and Their Associations with Therapeutic Alliance and Treatment Adherence: A Systematic Review with Exploratory Meta-Analysis",
-   "url": "https://doi.org/10.3390/ejihpe16120189",
-   "source": "European Journal of Investigation in Health Psychology and Education",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-11T00:00:00Z",
-   "first_seen": "2026-12-12T11:52:07Z",
-   "window_days": 60,
-   "topics": [
-    "psych-safety"
-   ],
-   "why": {
-    "psych-safety": {
-     "phrase": "psychological safety",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Wilson Alexander Zambrano Vélez",
-     "Saltos Atiencia Dayana",
-     "Karla Belduma Cabrera",
-     "Gioryi Augusto Sornoza Zavala",
-     "Alcivar Ponce Johanna Lilibeth",
-     "Eduardo Fabio Henríquez Mendoza"
-    ],
-    "container": "European Journal of Investigation in Health Psychology and Education",
-    "volume": "16",
-    "issue": "12",
-    "first_page": "189",
-    "doi": "https://doi.org/10.3390/ejihpe16120189"
-   }
-  },
-  {
    "id": "0dad590afeeb9b3f",
    "title": "The invisible psychological burden of AI-assisted work: cognitive vigilance, responsibility, and digital fatigue",
    "url": "https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2026.2056109/pdf",
@@ -3289,6 +3312,91 @@
     ],
     "container": "OECD artificial intelligence papers",
     "doi": "https://doi.org/10.1787/ab2795bf-en"
+   }
+  },
+  {
+   "id": "593ac9b589bc284f",
+   "title": "Leading with humor: examining the role of psychological safety in job satisfaction and work engagement in the Greek banking sector",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2010114/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "well-being",
+    "psych-safety"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "work engagement",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Kleanthis Konstantinos Katsaros",
+     "Evdokia Tsoni",
+     "Vera Lazanaki",
+     "Παναγιώτα Ξένου"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "2010114",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.2010114"
+   }
+  },
+  {
+   "id": "10e6d8b998c0378c",
+   "title": "Bodily and Psychological Correlates of Patients’ Felt Psychological Safety in Clinical Settings and Their Associations with Therapeutic Alliance and Treatment Adherence: A Systematic Review with Exploratory Meta-Analysis",
+   "url": "https://doi.org/10.3390/ejihpe16120189",
+   "source": "European Journal of Investigation in Health Psychology and Education",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "psych-safety"
+   ],
+   "why": {
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Wilson Alexander Zambrano Vélez",
+     "Saltos Atiencia Dayana",
+     "Karla Belduma Cabrera",
+     "Gioryi Augusto Sornoza Zavala",
+     "Alcivar Ponce Johanna Lilibeth",
+     "Eduardo Fabio Henríquez Mendoza"
+    ],
+    "container": "European Journal of Investigation in Health Psychology and Education",
+    "volume": "16",
+    "issue": "12",
+    "first_page": "189",
+    "doi": "https://doi.org/10.3390/ejihpe16120189"
    }
   },
   {
@@ -17280,7 +17388,7 @@
     "kind": "journal",
     "authors": [
      "Kiara N. Nyanhongo",
-     "Calvin Mabaso",
+     "Calvin Mzwenhlanhla Mabaso",
      "Mark H.R. Bussin"
     ],
     "container": "Frontiers in Organizational Psychology",
@@ -20226,6 +20334,39 @@
    }
   },
   {
+   "id": "0d7e6c8a1ff1ad1b",
+   "title": "Quiet coping and mental health disclosure among university employees in the Philippines",
+   "url": "https://www.nature.com/articles/s41598-026-74347-0_reference.pdf",
+   "source": "Scientific Reports",
+   "source_id": "ph-research",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-10-28T00:00:00Z",
+   "first_seen": "2026-11-10T05:10:30Z",
+   "window_days": 90,
+   "topics": [
+    "well-being"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "mental health",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Brix Mirote"
+    ],
+    "container": "Scientific Reports",
+    "doi": "https://doi.org/10.1038/s41598-026-74347-0"
+   }
+  },
+  {
    "id": "6e9e7312914fe6d0",
    "title": "Development and preliminary validation of an AI acceptance scale for intercultural teaching and its cross-sectional associations with university teachers’ occupational wellbeing",
    "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1986187/pdf",
@@ -20273,39 +20414,6 @@
     "first_page": "1986187",
     "last_page": "1986187",
     "doi": "https://doi.org/10.3389/fpubh.2026.1986187"
-   }
-  },
-  {
-   "id": "0d7e6c8a1ff1ad1b",
-   "title": "Quiet coping and mental health disclosure among university employees in the Philippines",
-   "url": "https://www.nature.com/articles/s41598-026-74347-0_reference.pdf",
-   "source": "Scientific Reports",
-   "source_id": "ph-research",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-10-28T00:00:00Z",
-   "first_seen": "2026-11-10T05:10:30Z",
-   "window_days": 90,
-   "topics": [
-    "well-being"
-   ],
-   "why": {
-    "well-being": {
-     "phrase": "mental health",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Brix Mirote"
-    ],
-    "container": "Scientific Reports",
-    "doi": "https://doi.org/10.1038/s41598-026-74347-0"
    }
   },
   {

@@ -6,13 +6,45 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:15:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:57:46 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan</title>
+      <link>https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood</link>
+      <guid isPermaLink="false">d52fbafa160ab048</guid>
+      <pubDate>Fri, 18 Dec 2026 15:57:46 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 17, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Alexandra Topping</dc:creator>
+    </item>
+    <item>
+      <title>When aggregation masks heterogeneity: higher- and lower-order personal values and employee voice in Thailand</title>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1974493/pdf</link>
+      <guid isPermaLink="false">6343c45893f71448</guid>
+      <pubDate>Fri, 18 Dec 2026 15:57:46 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 17, 2026 · Free to read. Topics: Psychological safety and culture, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Psychological safety and culture</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Junnosuke Kurachi</dc:creator>
+    </item>
+    <item>
+      <title>AI-use dependency tendency and career search self-efficacy among Chinese higher education students: cross-sectional indirect associations involving future employment anxiety and generative AI acceptance</title>
+      <link>https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1940785/pdf</link>
+      <guid isPermaLink="false">d1dd51dff659504e</guid>
+      <pubDate>Fri, 18 Dec 2026 15:57:46 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Education · Published Dec 17, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Openness to change</category>
+      <category>AI at work</category>
+      <dc:creator>Zhenghao Zhao</dc:creator>
+    </item>
     <item>
       <title>DOSM: Malaysian graduate unemployment falls to 3pc, median monthly pay climbs 5pc to RM4,781</title>
       <link>https://www.malaymail.com/news/money/2026/12/18/dosm-malaysian-graduate-unemployment-falls-to-3pc-median-monthly-pay-climbs-5pc-to-rm4781/247666</link>
@@ -80,14 +112,14 @@
       <link>https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia</link>
       <guid isPermaLink="false">559fc16076293982</guid>
       <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 17, 2026 · Free to read · Opinion. Topics: Leadership and change communication.</description>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 17, 2026 · Free to read · Opinion. Topics: Leadership and change communication.</description>
       <category>News</category>
       <category>Leadership and change communication</category>
       <dc:creator>Stefan Stern</dc:creator>
     </item>
     <item>
       <title>A necessary condition analysis of project success: the role of authentic leadership, team psychological safety, and entrepreneurial self-efficacy</title>
-      <link>https://doi.org/10.1080/23311975.2026.2778125</link>
+      <link>https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2778125?needAccess=true</link>
       <guid isPermaLink="false">7ee54241b4460f9e</guid>
       <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
       <description>Peer-reviewed · Cogent Business &amp; Management · Published Dec 16, 2026 · Free to read. Topics: Self-efficacy, Leadership and change communication, Psychological safety and culture.</description>
@@ -109,7 +141,7 @@
     </item>
     <item>
       <title>Perceived teacher leadership and university students’ AI use: integrating leadership theory and the technology acceptance model</title>
-      <link>https://doi.org/10.1038/s41598-026-83395-5</link>
+      <link>https://www.nature.com/articles/s41598-026-83395-5_reference.pdf</link>
       <guid isPermaLink="false">0e429f1b0552fbd2</guid>
       <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
       <description>Peer-reviewed · Scientific Reports · Published Dec 16, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
@@ -120,7 +152,7 @@
     </item>
     <item>
       <title>Artificial intelligence anxiety, moral sensitivity, and professional moral courage among nurses: a cross-sectional study</title>
-      <link>https://doi.org/10.3389/fmed.2026.2037539</link>
+      <link>https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.2037539/pdf</link>
       <guid isPermaLink="false">002713966e040276</guid>
       <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
       <description>Peer-reviewed · Frontiers in Medicine · Published Dec 16, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
@@ -606,39 +638,6 @@
       <description>News · SunStar · Published Dec 14, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
       <category>News</category>
       <category>Future of work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Sun Star Davao Digital</dc:creator>
-    </item>
-    <item>
-      <title>Digital transformation crucial to border security, says IT group</title>
-      <link>https://www.philstar.com/technology/2026/12/15/2576836/digital-transformation-crucial-border-security-says-it-group</link>
-      <guid isPermaLink="false">fe933daf4a8acdbb</guid>
-      <pubDate>Mon, 14 Dec 2026 17:26:43 GMT</pubDate>
-      <description>News · Philstar Business · Published Dec 14, 2026 · Free to read. Topics: Organizational change, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Late bargain hunting nudges PSEi above 5,500</title>
-      <link>https://business.inquirer.net/626504/late-bargain-hunting-nudges-psei-above-5500</link>
-      <guid isPermaLink="false">0c8d7ed4b0971d7a</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:32 GMT</pubDate>
-      <description>News · Inquirer Business · Published Dec 14, 2026 · Free to read. Topics: Behavioral economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Behavioral economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>jbarrion</dc:creator>
-    </item>
-    <item>
-      <title>Dole-Davao urges employers to check workplaces’ heat stress risks amid El Niño</title>
-      <link>https://www.sunstar.com.ph/davao/dole-davao-urges-employers-to-check-workplaces-heat-stress-risks-amid-el-ni%C3%B1o</link>
-      <guid isPermaLink="false">75f1d36c0bdf116a</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:32 GMT</pubDate>
-      <description>News · SunStar · Published Dec 14, 2026 · Free to read. Topics: Employee well-being, Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Employee well-being</category>
-      <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Sun Star Davao Digital</dc:creator>
     </item>
