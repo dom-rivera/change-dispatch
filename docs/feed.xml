@@ -6,13 +6,43 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:57:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:21:52 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>4 in 10 US workers say they’re eyeing the door going into 2027</title>
+      <link>https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/</link>
+      <guid isPermaLink="false">87aa6ce568b84ee9</guid>
+      <pubDate>Sat, 19 Dec 2026 01:21:52 GMT</pubDate>
+      <description>News · HR Dive · Published Dec 18, 2026 · Free to read. Topics: Employee well-being.</description>
+      <category>News</category>
+      <category>Employee well-being</category>
+      <dc:creator>Lara Ewen</dc:creator>
+    </item>
+    <item>
+      <title>IEE inaugurates new training facility to strengthen Filipino workforce</title>
+      <link>https://www.philstar.com/business/2026/12/19/2577704/iee-inaugurates-new-training-facility-strengthen-filipino-workforce</link>
+      <guid isPermaLink="false">719db58d94ba1e5b</guid>
+      <pubDate>Sat, 19 Dec 2026 01:21:52 GMT</pubDate>
+      <description>News · Philstar Business · Published Dec 18, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free</title>
+      <link>https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work</link>
+      <guid isPermaLink="false">9e98e21252ded6f6</guid>
+      <pubDate>Sat, 19 Dec 2026 01:21:52 GMT</pubDate>
+      <description>News · The Guardian (Business) · Published Dec 18, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Simon Goodley</dc:creator>
+    </item>
     <item>
       <title>Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan</title>
       <link>https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood</link>
@@ -609,37 +639,6 @@
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Caroline Colvin</dc:creator>
-    </item>
-    <item>
-      <title>Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff</title>
-      <link>https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax</link>
-      <guid isPermaLink="false">6e5c4c4dc9ef400c</guid>
-      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 14, 2026 · Free to read · Opinion. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Gaby Hinsliff</dc:creator>
-    </item>
-    <item>
-      <title>VW offers staff €50,000 ‘sprint bonus’ to leave as it struggles to compete with China</title>
-      <link>https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china</link>
-      <guid isPermaLink="false">22b134a5f80d4143</guid>
-      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
-      <description>News · The Guardian (Business) · Published Dec 9, 2026 · Free to read. Topics: Organizational change.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-      <dc:creator>Lisa O’Carroll</dc:creator>
-    </item>
-    <item>
-      <title>Aboitiz Foundation expands digital training with AIDA Plus</title>
-      <link>https://www.sunstar.com.ph/davao/aboitiz-foundation-expands-digital-training-with-aida-plus</link>
-      <guid isPermaLink="false">df6b28c6e5c493a8</guid>
-      <pubDate>Mon, 14 Dec 2026 17:26:43 GMT</pubDate>
-      <description>News · SunStar · Published Dec 14, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Future of work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Sun Star Davao Digital</dc:creator>
     </item>
   </channel>
 </rss>
