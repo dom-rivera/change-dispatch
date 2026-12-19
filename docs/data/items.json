@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T02:41:38Z",
- "count": 695,
+ "generated": "2026-12-19T07:55:17Z",
+ "count": 696,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,38 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "b3225a4e51c6e53a",
+   "title": "Filipino engineer swaps labor camps for Dubai radio",
+   "url": "https://www.rappler.com/people/profiles/filipino-engineer-loyd-arago-radio-jock-dubai/",
+   "source": "Rappler",
+   "source_id": "rappler",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-19T05:00:00Z",
+   "first_seen": "2026-12-19T07:55:17Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "ofws",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Jojo Dass"
+    ],
+    "container": "Rappler"
+   }
+  },
   {
    "id": "87aa6ce568b84ee9",
    "title": "4 in 10 US workers say they’re eyeing the door going into 2027",

@@ -6,13 +6,24 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:41:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:55:17 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Filipino engineer swaps labor camps for Dubai radio</title>
+      <link>https://www.rappler.com/people/profiles/filipino-engineer-loyd-arago-radio-jock-dubai/</link>
+      <guid isPermaLink="false">b3225a4e51c6e53a</guid>
+      <pubDate>Sat, 19 Dec 2026 07:55:17 GMT</pubDate>
+      <description>News · Rappler · Published Dec 19, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Jojo Dass</dc:creator>
+    </item>
     <item>
       <title>4 in 10 US workers say they’re eyeing the door going into 2027</title>
       <link>https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/</link>
@@ -629,16 +640,6 @@
       <category>News</category>
       <category>Labor economics</category>
       <dc:creator>Kathryn Moody</dc:creator>
-    </item>
-    <item>
-      <title>‘The new wrinkle’: AI is making workers want to quit, studies suggest</title>
-      <link>https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/</link>
-      <guid isPermaLink="false">8add07745ac43ce3</guid>
-      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
-      <description>News · HR Dive · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Caroline Colvin</dc:creator>
     </item>
   </channel>
 </rss>
