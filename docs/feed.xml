@@ -6,13 +6,54 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:55:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:13:01 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks</title>
+      <link>https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement</link>
+      <guid isPermaLink="false">2c0deb85597d7f8e</guid>
+      <pubDate>Sat, 19 Dec 2026 15:13:01 GMT</pubDate>
+      <description>News · The Guardian (Business) · Published Dec 19, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Gene Marks</dc:creator>
+    </item>
+    <item>
+      <title>Psychological safety and infection control competency among hospital nurses: The roles of ethical sensitivity and infection control organizational culture</title>
+      <link>https://doi.org/10.1371/journal.pone.0364748</link>
+      <guid isPermaLink="false">214352fdf60a8e64</guid>
+      <pubDate>Sat, 19 Dec 2026 15:13:01 GMT</pubDate>
+      <description>Peer-reviewed · PLoS ONE · Published Dec 18, 2026 · Free to read. Topics: Psychological safety and culture.</description>
+      <category>Peer-reviewed</category>
+      <category>Psychological safety and culture</category>
+      <dc:creator>Jisoo Kim, Jinhee Kim</dc:creator>
+    </item>
+    <item>
+      <title>Leader identity and changes in leadership self-efficacy during intensive military training</title>
+      <link>https://doi.org/10.1371/journal.pone.0364462</link>
+      <guid isPermaLink="false">bd2cf3d5a6232c8f</guid>
+      <pubDate>Sat, 19 Dec 2026 15:13:01 GMT</pubDate>
+      <description>Peer-reviewed · PLoS ONE · Published Dec 18, 2026 · Free to read. Topics: Self-efficacy.</description>
+      <category>Peer-reviewed</category>
+      <category>Self-efficacy</category>
+      <dc:creator>Xyle Ku, Seungju Hyun, Jakyung Seo, Yoonyoung Choi, Hyunyup Lee, 김재우</dc:creator>
+    </item>
+    <item>
+      <title>FROM DIGITAL CAPABILITIES TO HOSPITAL AI READINESS: A SERIAL MEDIATION STUDY</title>
+      <link>https://doi.org/10.20473/jaki.v14i2.2026.165-174</link>
+      <guid isPermaLink="false">03ab675dfc858c03</guid>
+      <pubDate>Sat, 19 Dec 2026 15:13:01 GMT</pubDate>
+      <description>Peer-reviewed · Jurnal Administrasi Kesehatan Indonesia · Published Dec 17, 2026 · Free to read. Topics: Change readiness, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Change readiness</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Asmuliardi Muluk, Alizar Hasan, Nilda Tri Putri, Jonrinaldi, Ibrahim Kucukkoc</dc:creator>
+    </item>
     <item>
       <title>Filipino engineer swaps labor camps for Dubai radio</title>
       <link>https://www.rappler.com/people/profiles/filipino-engineer-loyd-arago-radio-jock-dubai/</link>
@@ -599,47 +640,6 @@
       <category>Institutional</category>
       <category>AI at work</category>
       <dc:creator>OECD</dc:creator>
-    </item>
-    <item>
-      <title>[Vantage Point] Surviving Noche Buena: All I want for Christmas is … two onions</title>
-      <link>https://www.rappler.com/voices/newsletters/vantage-point-surviving-noche-buena-christmas-budget-inflation/</link>
-      <guid isPermaLink="false">7659e1c4d29287fd</guid>
-      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
-      <description>News · Rappler · Published Dec 15, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Val A. Villanueva</dc:creator>
-    </item>
-    <item>
-      <title>A new machine-resistant font confounds AI crawlers to help protect creative work</title>
-      <link>https://theconversation.com/a-new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work-298481</link>
-      <guid isPermaLink="false">46ea05d1841df970</guid>
-      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
-      <description>Expert analysis · The Conversation · Published Dec 15, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Expert analysis</category>
-      <category>AI at work</category>
-      <dc:creator>Lisa Waller, Professor of Digital Communication, RMIT University, Ben Lyall, Lecturer, Digital Communication</dc:creator>
-    </item>
-    <item>
-      <title>From survival to scale: SMEs eye growth in 2027 despite rising costs and foreign competition</title>
-      <link>https://www.malaymail.com/news/money/2026/12/15/from-survival-to-scale-smes-eye-growth-in-2027-despite-rising-costs-and-foreign-competition/247140</link>
-      <guid isPermaLink="false">c8b98fea663d8e24</guid>
-      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
-      <description>News · Malay Mail (Money) · Published Dec 14, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>This job market is exhausting for everyone</title>
-      <link>https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/</link>
-      <guid isPermaLink="false">beedd092fcbcfc1a</guid>
-      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
-      <description>News · HR Dive · Published Dec 14, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Kathryn Moody</dc:creator>
     </item>
   </channel>
 </rss>

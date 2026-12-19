@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T07:55:17Z",
- "count": 696,
+ "generated": "2026-12-19T15:13:01Z",
+ "count": 700,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,38 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "2c0deb85597d7f8e",
+   "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+   "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+   "source": "The Guardian (Business)",
+   "source_id": "guardian-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-19T12:00:38Z",
+   "first_seen": "2026-12-19T15:13:01Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Gene Marks"
+    ],
+    "container": "The Guardian"
+   }
+  },
   {
    "id": "b3225a4e51c6e53a",
    "title": "Filipino engineer swaps labor camps for Dubai radio",
@@ -293,6 +325,87 @@
    }
   },
   {
+   "id": "214352fdf60a8e64",
+   "title": "Psychological safety and infection control competency among hospital nurses: The roles of ethical sensitivity and infection control organizational culture",
+   "url": "https://doi.org/10.1371/journal.pone.0364748",
+   "source": "PLoS ONE",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-19T15:13:01Z",
+   "window_days": 60,
+   "topics": [
+    "psych-safety"
+   ],
+   "why": {
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Jisoo Kim",
+     "Jinhee Kim"
+    ],
+    "container": "PLoS ONE",
+    "volume": "21",
+    "issue": "12",
+    "first_page": "e0364748",
+    "last_page": "e0364748",
+    "doi": "https://doi.org/10.1371/journal.pone.0364748"
+   }
+  },
+  {
+   "id": "bd2cf3d5a6232c8f",
+   "title": "Leader identity and changes in leadership self-efficacy during intensive military training",
+   "url": "https://doi.org/10.1371/journal.pone.0364462",
+   "source": "PLoS ONE",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-19T15:13:01Z",
+   "window_days": 60,
+   "topics": [
+    "self-efficacy"
+   ],
+   "why": {
+    "self-efficacy": {
+     "phrase": "self-efficacy",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Xyle Ku",
+     "Seungju Hyun",
+     "Jakyung Seo",
+     "Yoonyoung Choi",
+     "Hyunyup Lee",
+     "김재우",
+     "Sungrok Kang"
+    ],
+    "container": "PLoS ONE",
+    "volume": "21",
+    "issue": "12",
+    "first_page": "e0364462",
+    "last_page": "e0364462",
+    "doi": "https://doi.org/10.1371/journal.pone.0364462"
+   }
+  },
+  {
    "id": "736b0697b28dd714",
    "title": "Higher benefits for people who have paid into system under Burnham’s plan",
    "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
@@ -483,6 +596,47 @@
     "kind": "news",
     "container": "CNA",
     "authors": []
+   }
+  },
+  {
+   "id": "03ab675dfc858c03",
+   "title": "FROM DIGITAL CAPABILITIES TO HOSPITAL AI READINESS: A SERIAL MEDIATION STUDY",
+   "url": "https://doi.org/10.20473/jaki.v14i2.2026.165-174",
+   "source": "Jurnal Administrasi Kesehatan Indonesia",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-19T15:13:01Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "ai readiness",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Asmuliardi Muluk",
+     "Alizar Hasan",
+     "Nilda Tri Putri",
+     "Jonrinaldi",
+     "Ibrahim Kucukkoc"
+    ],
+    "container": "Jurnal Administrasi Kesehatan Indonesia",
+    "volume": "14",
+    "issue": "2",
+    "first_page": "165",
+    "last_page": "174",
+    "doi": "https://doi.org/10.20473/jaki.v14i2.2026.165-174"
    }
   },
   {
@@ -3068,41 +3222,6 @@
    }
   },
   {
-   "id": "17afd148f0f9e72c",
-   "title": "Doomscrolling as a digital boundary condition: a three-wave moderated mediation study of psychological safety, innovative behavior, and organizational commitment among academics",
-   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2060005/pdf",
-   "source": "Frontiers in Psychology",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-11T00:00:00Z",
-   "first_seen": "2026-12-12T11:52:07Z",
-   "window_days": 60,
-   "topics": [
-    "psych-safety"
-   ],
-   "why": {
-    "psych-safety": {
-     "phrase": "psychological safety",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Ertan DİNÇ"
-    ],
-    "container": "Frontiers in Psychology",
-    "volume": "17",
-    "first_page": "2060005",
-    "doi": "https://doi.org/10.3389/fpsyg.2026.2060005"
-   }
-  },
-  {
    "id": "0dad590afeeb9b3f",
    "title": "The invisible psychological burden of AI-assisted work: cognitive vigilance, responsibility, and digital fatigue",
    "url": "https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2026.2056109/pdf",
@@ -3438,6 +3557,41 @@
     ],
     "container": "OECD artificial intelligence papers",
     "doi": "https://doi.org/10.1787/ab2795bf-en"
+   }
+  },
+  {
+   "id": "17afd148f0f9e72c",
+   "title": "Doomscrolling as a digital boundary condition: a three-wave moderated mediation study of psychological safety, innovative behavior, and organizational commitment among academics",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2060005/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "psych-safety"
+   ],
+   "why": {
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ertan DİNÇ"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "2060005",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.2060005"
    }
   },
   {
@@ -8238,7 +8392,45 @@
     ],
     "container": "Chronic Stress",
     "volume": "10",
+    "first_page": "24705470261510935",
+    "last_page": "24705470261510935",
     "doi": "https://doi.org/10.1177/24705470261510935"
+   }
+  },
+  {
+   "id": "adde126244c3e9f4",
+   "title": "Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary",
+   "url": "https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481",
+   "source": "Society and Economy",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "hybrid work",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Levente Molnár",
+     "Zsuzsanna Eszter Tóth"
+    ],
+    "container": "Society and Economy",
+    "first_page": "1",
+    "last_page": "32",
+    "doi": "https://doi.org/10.14267/1588970x.2026.033"
    }
   },
   {
@@ -8279,42 +8471,6 @@
     "first_page": "86",
     "last_page": "106",
     "doi": "https://doi.org/10.21776/ub.jam.2026.024.1.05"
-   }
-  },
-  {
-   "id": "adde126244c3e9f4",
-   "title": "Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary",
-   "url": "https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481",
-   "source": "Society and Economy",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-01T00:00:00Z",
-   "first_seen": "2026-12-02T17:29:07Z",
-   "window_days": 60,
-   "topics": [
-    "future-of-work"
-   ],
-   "why": {
-    "future-of-work": {
-     "phrase": "hybrid work",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Levente Molnár",
-     "Zsuzsanna Eszter Tóth"
-    ],
-    "container": "Society and Economy",
-    "first_page": "1",
-    "last_page": "32",
-    "doi": "https://doi.org/10.14267/1588970x.2026.033"
    }
   },
   {
@@ -8780,50 +8936,6 @@
    }
   },
   {
-   "id": "308717518b761471",
-   "title": "Assessing organizational readiness for AI-enabled recruitment in the banking sector: a TOE-based integrated MCDM framework",
-   "url": "https://link.springer.com/content/pdf/10.1186/s43093-026-01046-7.pdf",
-   "source": "Future Business Journal",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-30T00:00:00Z",
-   "first_seen": "2026-12-01T12:13:46Z",
-   "window_days": 60,
-   "topics": [
-    "change-readiness",
-    "ai-at-work"
-   ],
-   "why": {
-    "change-readiness": {
-     "phrase": "organizational readiness",
-     "kind": "strong",
-     "in_title": true
-    },
-    "ai-at-work": {
-     "phrase": "ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Kiarash Naseri",
-     "Saeid Aibaghi Esfahani",
-     "Reza Sheikh"
-    ],
-    "container": "Future Business Journal",
-    "volume": "12",
-    "issue": "1",
-    "first_page": "345",
-    "doi": "https://doi.org/10.1186/s43093-026-01046-7"
-   }
-  },
-  {
    "id": "03c569385088f0e2",
    "title": "Organisational readiness, facilitators and barriers to the uptake of intravenous iron for the treatment of maternal anaemia in Nigeria: A mixed-methods pre-implementation assessment",
    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0355760&type=printable",
@@ -8978,6 +9090,50 @@
     "first_page": "1963486",
     "last_page": "1963486",
     "doi": "https://doi.org/10.3389/fpubh.2026.1963486"
+   }
+  },
+  {
+   "id": "308717518b761471",
+   "title": "Assessing organizational readiness for AI-enabled recruitment in the banking sector: a TOE-based integrated MCDM framework",
+   "url": "https://link.springer.com/content/pdf/10.1186/s43093-026-01046-7.pdf",
+   "source": "Future Business Journal",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-01T12:13:46Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness",
+    "ai-at-work"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "organizational readiness",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Kiarash Naseri",
+     "Saeid Aibaghi Esfahani",
+     "Reza Sheikh"
+    ],
+    "container": "Future Business Journal",
+    "volume": "12",
+    "issue": "1",
+    "first_page": "345",
+    "doi": "https://doi.org/10.1186/s43093-026-01046-7"
    }
   },
   {
@@ -9740,41 +9896,6 @@
    }
   },
   {
-   "id": "0ea089f25a41a845",
-   "title": "Attitudes and anxiety toward artificial intelligence among healthcare professionals and students: a systematic review",
-   "url": "https://doi.org/10.1186/s12912-026-05534-7",
-   "source": "BMC Nursing",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-27T00:00:00Z",
-   "first_seen": "2026-11-28T17:49:35Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "artificial intelligence",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Prerna",
-     "Raksha Yadav",
-     "Prasuna Jelly"
-    ],
-    "container": "BMC Nursing",
-    "doi": "https://doi.org/10.1186/s12912-026-05534-7"
-   }
-  },
-  {
    "id": "2e7db7e4e57caf7e",
    "title": "Change Leadership of Islamic Junior High School Principals in Fostering Organizational Readiness for the Merdeka Curriculum",
    "url": "https://nidhomulhaq.uacmjk.ac.id/index.php/ndh/article/download/501/189",
@@ -9823,6 +9944,41 @@
     "first_page": "820",
     "last_page": "837",
     "doi": "https://doi.org/10.31538/ndhq.v11i3.501"
+   }
+  },
+  {
+   "id": "0ea089f25a41a845",
+   "title": "Attitudes and anxiety toward artificial intelligence among healthcare professionals and students: a systematic review",
+   "url": "https://doi.org/10.1186/s12912-026-05534-7",
+   "source": "BMC Nursing",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-27T00:00:00Z",
+   "first_seen": "2026-11-28T17:49:35Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Prerna",
+     "Raksha Yadav",
+     "Prasuna Jelly"
+    ],
+    "container": "BMC Nursing",
+    "doi": "https://doi.org/10.1186/s12912-026-05534-7"
    }
   },
   {
@@ -10731,7 +10887,7 @@
    "cite": {
     "kind": "journal",
     "authors": [
-     "David Edgar",
+     "David Alex Edgar",
      "Roberto Biloslavo",
      "Matteo Rizzo"
     ],
