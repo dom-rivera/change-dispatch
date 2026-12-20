@@ -6,13 +6,33 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:11:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:27:22 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Disparities in household incomes in OECD countries: A regional perspective</title>
+      <link>https://doi.org/10.1787/aa9ff815-en</link>
+      <guid isPermaLink="false">835081ff12bdb79c</guid>
+      <pubDate>Sun, 20 Dec 2026 15:27:22 GMT</pubDate>
+      <description>Institutional · OECD (Employment &amp; Social) · Published Dec 21, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>Institutional</category>
+      <category>Labor economics</category>
+      <dc:creator>OECD</dc:creator>
+    </item>
+    <item>
+      <title>Disparities in labour market outcomes in OECD and EU countries: A regional perspective on trends, drivers and worker dynamics</title>
+      <link>https://doi.org/10.1787/e292ed1e-en</link>
+      <guid isPermaLink="false">8077dfa9104bae8f</guid>
+      <pubDate>Sun, 20 Dec 2026 15:27:22 GMT</pubDate>
+      <description>Institutional · OECD (Employment &amp; Social) · Published Dec 21, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>Institutional</category>
+      <category>Labor economics</category>
+      <dc:creator>OECD</dc:creator>
+    </item>
     <item>
       <title>AI is threatening young workers’ job prospects</title>
       <link>https://bworldonline.com/labor-and-management/2026/12/20/802280/ai-is-threatening-young-workers-job-prospects/</link>
@@ -47,7 +67,7 @@
     </item>
     <item>
       <title>Psychological safety and infection control competency among hospital nurses: The roles of ethical sensitivity and infection control organizational culture</title>
-      <link>https://doi.org/10.1371/journal.pone.0364748</link>
+      <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364748&amp;type=printable</link>
       <guid isPermaLink="false">214352fdf60a8e64</guid>
       <pubDate>Sat, 19 Dec 2026 15:13:01 GMT</pubDate>
       <description>Peer-reviewed · PLoS ONE · Published Dec 18, 2026 · Free to read. Topics: Psychological safety and culture.</description>
@@ -57,7 +77,7 @@
     </item>
     <item>
       <title>Leader identity and changes in leadership self-efficacy during intensive military training</title>
-      <link>https://doi.org/10.1371/journal.pone.0364462</link>
+      <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364462&amp;type=printable</link>
       <guid isPermaLink="false">bd2cf3d5a6232c8f</guid>
       <pubDate>Sat, 19 Dec 2026 15:13:01 GMT</pubDate>
       <description>Peer-reviewed · PLoS ONE · Published Dec 18, 2026 · Free to read. Topics: Self-efficacy.</description>
@@ -67,7 +87,7 @@
     </item>
     <item>
       <title>FROM DIGITAL CAPABILITIES TO HOSPITAL AI READINESS: A SERIAL MEDIATION STUDY</title>
-      <link>https://doi.org/10.20473/jaki.v14i2.2026.165-174</link>
+      <link>https://e-journal.unair.ac.id/JAKI/article/download/95536/43487</link>
       <guid isPermaLink="false">03ab675dfc858c03</guid>
       <pubDate>Sat, 19 Dec 2026 15:13:01 GMT</pubDate>
       <description>Peer-reviewed · Jurnal Administrasi Kesehatan Indonesia · Published Dec 17, 2026 · Free to read. Topics: Change readiness, Philippines &amp; Southeast Asia.</description>
@@ -299,7 +319,7 @@
       <link>https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers</link>
       <guid isPermaLink="false">46bea58caf21c0be</guid>
       <pubDate>Wed, 16 Dec 2026 19:40:09 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 16, 2026 · Free to read. Topics: Labor economics.</description>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 16, 2026 · Free to read. Topics: Labor economics.</description>
       <category>News</category>
       <category>Labor economics</category>
       <dc:creator>Sanya Mansoor</dc:creator>
@@ -620,28 +640,6 @@
       <category>Peer-reviewed</category>
       <category>AI at work</category>
       <dc:creator>Anke van Treek, Simone J. W. Verhagen, Lilian Lechner, Joris Van Ruysseveldt, Maitta Spronken</dc:creator>
-    </item>
-    <item>
-      <title>Associations of digital leadership and AI acceptance with innovative work behaviour, organisational digital transformation, and job performance among teachers</title>
-      <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364520&amp;type=printable</link>
-      <guid isPermaLink="false">c9c52ad08abf6a19</guid>
-      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
-      <description>Peer-reviewed · PLoS ONE · Published Dec 14, 2026 · Free to read. Topics: Openness to change, Organizational change, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Openness to change</category>
-      <category>Organizational change</category>
-      <category>AI at work</category>
-      <dc:creator>Önder Dölen, Mehmet Yaşar KILIÇ</dc:creator>
-    </item>
-    <item>
-      <title>Empowering leadership for decent work and knowledge management in the air force: An exploratory study</title>
-      <link>https://impactum-journals.uc.pt/psychologica/article/download/17944/13347</link>
-      <guid isPermaLink="false">ea901811ff30afde</guid>
-      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
-      <description>Peer-reviewed · Psychologica · Published Dec 14, 2026 · Free to read. Topics: Leadership and change communication.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <dc:creator>João Victor Costa Leite Teixeira, Leonor Pais, Nuno Rebelo dos Santos, Bruno C. de Sousa</dc:creator>
     </item>
   </channel>
 </rss>
