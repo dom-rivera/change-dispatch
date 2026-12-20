@@ -6,13 +6,24 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:23:48 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>How cybersecurity researchers talked an AI hacker out of its job</title>
+      <link>https://www.rappler.com/technology/features/cybersecurity-researchers-qurium-talked-out-ai-hacker-eni/</link>
+      <guid isPermaLink="false">8554eaa34042a827</guid>
+      <pubDate>Sun, 20 Dec 2026 02:23:48 GMT</pubDate>
+      <description>News · Rappler · Published Dec 20, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Gelo Gonzales</dc:creator>
+    </item>
     <item>
       <title>AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks</title>
       <link>https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement</link>
@@ -630,16 +641,6 @@
       <category>Peer-reviewed</category>
       <category>Leadership and change communication</category>
       <dc:creator>Nuno Miguel Vieira Rodrigues, Teresa Rebelo, Naira Delgado</dc:creator>
-    </item>
-    <item>
-      <title>Women and AI in European workplaces</title>
-      <link>https://doi.org/10.1787/bebbf316-en</link>
-      <guid isPermaLink="false">11690a3928f9ad9d</guid>
-      <pubDate>Tue, 15 Dec 2026 07:06:43 GMT</pubDate>
-      <description>Institutional · OECD (Artificial Intelligence) · Published Dec 17, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Institutional</category>
-      <category>AI at work</category>
-      <dc:creator>OECD</dc:creator>
     </item>
   </channel>
 </rss>
