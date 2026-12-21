@@ -6,13 +6,45 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:55:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:29:57 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Dole Caraga urges employers to release 13th month pay early</title>
+      <link>https://newsinfo.inquirer.net/2361289/dole-caraga-urges-employers-to-release-13th-month-pay-early</link>
+      <guid isPermaLink="false">cf1ed9fd0533ebcd</guid>
+      <pubDate>Mon, 21 Dec 2026 19:29:57 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 21, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>mmercado</dc:creator>
+    </item>
+    <item>
+      <title>22 OFWs back from Malaysia</title>
+      <link>https://bworldonline.com/the-nation/2026/12/21/802708/22-ofws-back-from-malaysia/</link>
+      <guid isPermaLink="false">6a4f693a69b1e258</guid>
+      <pubDate>Mon, 21 Dec 2026 19:29:57 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 21, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>RGEntRibirthFURD</dc:creator>
+    </item>
+    <item>
+      <title>Prevalence and development of remote work in Germany between 2018 and 2025: a secondary analysis of cross-sectional data over time for sociodemographic, employment-related and occupational characteristics</title>
+      <link>https://doi.org/10.1186/s12995-026-00543-3</link>
+      <guid isPermaLink="false">f24e8e42032a0da8</guid>
+      <pubDate>Mon, 21 Dec 2026 19:29:57 GMT</pubDate>
+      <description>Peer-reviewed · Journal of Occupational Medicine and Toxicology · Published Dec 20, 2026 · Free to read. Topics: Future of work.</description>
+      <category>Peer-reviewed</category>
+      <category>Future of work</category>
+      <dc:creator>Marius Quernes, Matthias Nübling, Hans-Joachim Lincke, Susan Garthus‐Niegel, Andreas Seidler</dc:creator>
+    </item>
     <item>
       <title>The mental health imperative: Unlocking workplace productivity and safeguarding the future of the Philippine economy</title>
       <link>https://business.inquirer.net/627445/the-mental-health-imperative-unlocking-workplace-productivity-and-safeguarding-the-future-of-the-philippine-economy-2</link>
@@ -608,39 +640,6 @@
       <category>Future of work</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Electronic Human Resource Management: Artificial Intelligence Adoption in Recruitment Processes of Slovak Enterprises</title>
-      <link>https://www.mdpi.com/2079-8954/14/12/1618/pdf</link>
-      <guid isPermaLink="false">e28bbe4b10f0cd6d</guid>
-      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
-      <description>Peer-reviewed · Systems · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Michal Urbanovič, Martin Holubčík, Gabriel Koman, Patrik Boršoš</dc:creator>
-    </item>
-    <item>
-      <title>Digital Leadership and FinTech Adoption in SMEs: The Roles of Technological Readiness, Digital Mindset, and Resistance to Change</title>
-      <link>https://www.mdpi.com/0718-1876/21/12/475/pdf</link>
-      <guid isPermaLink="false">c9e30dc5b56ba018</guid>
-      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
-      <description>Peer-reviewed · Journal of theoretical and applied electronic commerce research · Published Dec 14, 2026 · Free to read. Topics: Change readiness, Openness to change, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Change readiness</category>
-      <category>Openness to change</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Aklilu Alemu Wolde, Jiafei Jin, Qaiser Mohi Ud Din</dc:creator>
-    </item>
-    <item>
-      <title>AI literacy, attitudes, and confidence toward healthcare AI among college students: Implications for digital health readiness and workforce preparedness</title>
-      <link>https://journals.plos.org/digitalhealth/article/file?id=10.1371/journal.pdig.0001880&amp;type=printable</link>
-      <guid isPermaLink="false">a24f6ef250f61f9a</guid>
-      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
-      <description>Peer-reviewed · PLOS Digital Health · Published Dec 14, 2026 · Free to read. Topics: Change readiness, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Change readiness</category>
-      <category>AI at work</category>
-      <dc:creator>Keren Dopelt, Rok Hrzic</dc:creator>
     </item>
   </channel>
 </rss>
