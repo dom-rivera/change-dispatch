@@ -6,13 +6,24 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:27:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:18:24 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>The mental health imperative: Unlocking workplace productivity and safeguarding the future of the Philippine economy</title>
+      <link>https://business.inquirer.net/627445/the-mental-health-imperative-unlocking-workplace-productivity-and-safeguarding-the-future-of-the-philippine-economy-2</link>
+      <guid isPermaLink="false">837fcba60f766f2f</guid>
+      <pubDate>Mon, 21 Dec 2026 01:18:24 GMT</pubDate>
+      <description>News · Inquirer Business · Published Dec 21, 2026 · Free to read. Topics: Employee well-being, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Employee well-being</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>NewsPublish</dc:creator>
+    </item>
     <item>
       <title>Disparities in household incomes in OECD countries: A regional perspective</title>
       <link>https://doi.org/10.1787/aa9ff815-en</link>
@@ -630,16 +641,6 @@
       <category>Change readiness</category>
       <category>AI at work</category>
       <dc:creator>Keren Dopelt, Rok Hrzic</dc:creator>
-    </item>
-    <item>
-      <title>Measuring AI-Related Ability, Motivation, and Opportunity Among Health Care Professionals: Scoping Review of Instruments and Scales</title>
-      <link>https://doi.org/10.2196/105085</link>
-      <guid isPermaLink="false">d6240aa5ed3968b9</guid>
-      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
-      <description>Peer-reviewed · JMIR AI · Published Dec 14, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Anke van Treek, Simone J. W. Verhagen, Lilian Lechner, Joris Van Ruysseveldt, Maitta Spronken</dc:creator>
     </item>
   </channel>
 </rss>

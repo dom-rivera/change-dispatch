@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T15:27:22Z",
- "count": 704,
+ "generated": "2026-12-21T01:18:24Z",
+ "count": 705,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,38 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "837fcba60f766f2f",
+   "title": "The mental health imperative: Unlocking workplace productivity and safeguarding the future of the Philippine economy",
+   "url": "https://business.inquirer.net/627445/the-mental-health-imperative-unlocking-workplace-productivity-and-safeguarding-the-future-of-the-philippine-economy-2",
+   "source": "Inquirer Business",
+   "source_id": "inquirer-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-21T02:04:00Z",
+   "first_seen": "2026-12-21T01:18:24Z",
+   "window_days": 7,
+   "topics": [
+    "well-being"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "mental health",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "NewsPublish"
+    ],
+    "container": "Inquirer Business"
+   }
+  },
   {
    "id": "835081ff12bdb79c",
    "title": "Disparities in household incomes in OECD countries: A regional perspective",
