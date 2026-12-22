@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T04:16:48Z",
- "count": 708,
+ "generated": "2026-12-22T08:54:46Z",
+ "count": 716,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,38 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "3b2e0dfff031e110",
+   "title": "Dole orders Coca-Cola strikers back to work",
+   "url": "https://newsinfo.inquirer.net/2361761/dole-orders-coca-cola-strikers-back-to-work",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-22T15:56:22Z",
+   "first_seen": "2026-12-22T08:54:46Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "mesarangay"
+    ],
+    "container": "Inquirer News"
+   }
+  },
   {
    "id": "cf1ed9fd0533ebcd",
    "title": "Dole Caraga urges employers to release 13th month pay early",
@@ -162,6 +194,246 @@
      "NewsPublish"
     ],
     "container": "Inquirer Business"
+   }
+  },
+  {
+   "id": "c36d44eac33c82a4",
+   "title": "Organizational readiness and strategic sustainability orientation drive circular economy adoption in manufacturing firms",
+   "url": "https://doi.org/10.1007/s43621-026-05425-6",
+   "source": "Discover Sustainability",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-22T08:54:46Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "organizational readiness",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Kottala Sri Yogi",
+     "Ch. Sahyaja",
+     "KDV Prasad"
+    ],
+    "container": "Discover Sustainability",
+    "doi": "https://doi.org/10.1007/s43621-026-05425-6"
+   }
+  },
+  {
+   "id": "665265e49a053467",
+   "title": "Measuring school AI leadership and readiness: a Rasch Rating Scale Model analysis",
+   "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1983568/pdf",
+   "source": "Frontiers in Education",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-22T08:54:46Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness",
+    "ai-at-work"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "readiness",
+     "kind": "weak",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Hou Yue",
+     "Mohd Ali Samsudin",
+     "Kok Ming Goh",
+     "Junaidi Abdullah"
+    ],
+    "container": "Frontiers in Education",
+    "volume": "11",
+    "first_page": "1983568",
+    "doi": "https://doi.org/10.3389/feduc.2026.1983568"
+   }
+  },
+  {
+   "id": "4678aa4995f9605b",
+   "title": "Career Adaptation Perspective on Policing: Occupational Self-Efficacy as an Indirect Link and Psychological Capital as a Moderator of the Association Between Career Adaptability and Meaningful Work",
+   "url": "https://doi.org/10.3390/bs16122456",
+   "source": "Behavioral Sciences",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-22T08:54:46Z",
+   "window_days": 60,
+   "topics": [
+    "self-efficacy"
+   ],
+   "why": {
+    "self-efficacy": {
+     "phrase": "occupational self-efficacy",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Zane Asher Green",
+     "Murat Yıldırım",
+     "Zafer Güney Çağış",
+     "Farzana Ashraf",
+     "Carlos Laranjeira",
+     "Juan Camilo Gómez-Salgado"
+    ],
+    "container": "Behavioral Sciences",
+    "volume": "16",
+    "issue": "12",
+    "first_page": "2456",
+    "doi": "https://doi.org/10.3390/bs16122456"
+   }
+  },
+  {
+   "id": "a7bc8e8ac37b9e08",
+   "title": "Leadership, support, and collaboration in university teachers' AI competence self-efficacy: Organisational pathways and disciplinary differences",
+   "url": "https://doi.org/10.1016/j.actpsy.2026.108312",
+   "source": "Acta Psychologica",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-22T08:54:46Z",
+   "window_days": 60,
+   "topics": [
+    "self-efficacy",
+    "ai-at-work"
+   ],
+   "why": {
+    "self-efficacy": {
+     "phrase": "self-efficacy",
+     "kind": "weak",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ni Zhang",
+     "Wenbing Yan",
+     "Xiangyuan Feng",
+     "Hanchu Gao"
+    ],
+    "container": "Acta Psychologica",
+    "volume": "272",
+    "first_page": "108312",
+    "last_page": "108312",
+    "doi": "https://doi.org/10.1016/j.actpsy.2026.108312"
+   }
+  },
+  {
+   "id": "e52b74ff66b78f65",
+   "title": "Transformational Leadership, Teacher Empowerment, and Conflict Management in Realizing an Adiwiyata School",
+   "url": "https://doi.org/10.37680/scaffolding.v8i3.11242",
+   "source": "SCAFFOLDING: Jurnal Pendidikan Islam dan Multikulturalisme",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-22T08:54:46Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Meilani Bekti Hartanti",
+     "Lilik Ariyanto",
+     "Wiyaka Wiyaka"
+    ],
+    "container": "SCAFFOLDING: Jurnal Pendidikan Islam dan Multikulturalisme",
+    "volume": "8",
+    "issue": "3",
+    "first_page": "718",
+    "last_page": "735",
+    "doi": "https://doi.org/10.37680/scaffolding.v8i3.11242"
+   }
+  },
+  {
+   "id": "1915b7995a6cd549",
+   "title": "AI upskilling, human–AI collaboration and sustainable supply chain performance in Jordanian logistics and industrial SMEs",
+   "url": "https://doi.org/10.1007/s43621-026-05494-7",
+   "source": "Discover Sustainability",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-22T08:54:46Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "upskilling",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Muna Bassam Gharaibeh",
+     "Mo'’ath Naser Magableh",
+     "Aladeen Yousef Rashid Hmoud",
+     "Jamal Daoud Abu-Doleh"
+    ],
+    "container": "Discover Sustainability",
+    "doi": "https://doi.org/10.1007/s43621-026-05494-7"
    }
   },
   {
@@ -328,6 +600,9 @@
      "Andreas Seidler"
     ],
     "container": "Journal of Occupational Medicine and Toxicology",
+    "volume": "21",
+    "issue": "1",
+    "first_page": "45",
     "doi": "https://doi.org/10.1186/s12995-026-00543-3"
    }
   },
@@ -3713,43 +3988,6 @@
    }
   },
   {
-   "id": "6e11b7af968208ed",
-   "title": "Nursing leadership styles and staff outcomes in low- and middle-income countries: the roles of job satisfaction and organizational support: a mixed-methods systematic review",
-   "url": "https://www.frontiersin.org/journals/health-services/articles/10.3389/frhs.2026.1967424/pdf",
-   "source": "Frontiers in Health Services",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-11T00:00:00Z",
-   "first_seen": "2026-12-12T11:52:07Z",
-   "window_days": 60,
-   "topics": [
-    "well-being"
-   ],
-   "why": {
-    "well-being": {
-     "phrase": "job satisfaction",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Jonas Annor Yeboah",
-     "Salomey Brown",
-     "Ephraim Kumi Senkyire"
-    ],
-    "container": "Frontiers in Health Services",
-    "volume": "6",
-    "first_page": "1967424",
-    "doi": "https://doi.org/10.3389/frhs.2026.1967424"
-   }
-  },
-  {
    "id": "af6a364942d79cfa",
    "title": "Advancing human–AI workforce transformation in higher education",
    "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1967559/pdf",
@@ -3820,6 +4058,43 @@
     ],
     "container": "OECD artificial intelligence papers",
     "doi": "https://doi.org/10.1787/ab2795bf-en"
+   }
+  },
+  {
+   "id": "6e11b7af968208ed",
+   "title": "Nursing leadership styles and staff outcomes in low- and middle-income countries: the roles of job satisfaction and organizational support: a mixed-methods systematic review",
+   "url": "https://www.frontiersin.org/journals/health-services/articles/10.3389/frhs.2026.1967424/pdf",
+   "source": "Frontiers in Health Services",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "well-being"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "job satisfaction",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Jonas Annor Yeboah",
+     "Salomey Brown",
+     "Ephraim Kumi Senkyire"
+    ],
+    "container": "Frontiers in Health Services",
+    "volume": "6",
+    "first_page": "1967424",
+    "doi": "https://doi.org/10.3389/frhs.2026.1967424"
    }
   },
   {
@@ -6361,7 +6636,7 @@
     "authors": [
      "Tianxin Zhang",
      "Victoria K. Lew",
-     "Christina M. Frederick"
+     "Christina Frederick"
     ],
     "container": "Behavioral Sciences",
     "volume": "16",
@@ -8532,46 +8807,6 @@
    }
   },
   {
-   "id": "b041963805746796",
-   "title": "Exploring the voices and experiences of online leaders as change agents of online programs in higher education: Perspectives and challenges",
-   "url": "https://olj.onlinelearningconsortium.org/index.php/olj/article/download/5953/1661",
-   "source": "Online Learning",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-01T00:00:00Z",
-   "first_seen": "2026-12-03T12:05:14Z",
-   "window_days": 60,
-   "topics": [
-    "change-management"
-   ],
-   "why": {
-    "change-management": {
-     "phrase": "change agents",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Alex Kumi Yeboah",
-     "YangHyun Kim",
-     "Ali Ait Si Mhamed",
-     "Meg Benke"
-    ],
-    "container": "Online Learning",
-    "volume": "30",
-    "issue": "4",
-    "first_page": "e5953",
-    "last_page": "e5953",
-    "doi": "https://doi.org/10.24059/olj.v30i4.5953"
-   }
-  },
-  {
    "id": "478345d80c6a1437",
    "title": "Occupational Technostress in Healthcare Workers: Magnitude, Dimensions, and Associated Outcomes. A Systematic Review and Meta-Analysis",
    "url": "https://doi.org/10.1177/24705470261510935",
@@ -8616,6 +8851,45 @@
    }
   },
   {
+   "id": "f77fb2bd0c4229d8",
+   "title": "Beyond good and bad: An in-depth study of student and teacher views on generative AI in high school.",
+   "url": "https://psycnet.apa.org/fulltext/2028-44794-001.pdf",
+   "source": "Technology, Mind, and Behavior",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-11-10T04:01:12Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "generative ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Sarah I. Segall",
+     "Talia Waltzer",
+     "Gail D. Heyman"
+    ],
+    "container": "Technology, Mind, and Behavior",
+    "volume": "7",
+    "issue": "4",
+    "first_page": "453",
+    "last_page": "465",
+    "doi": "https://doi.org/10.1037/tmb0000226"
+   }
+  },
+  {
    "id": "adde126244c3e9f4",
    "title": "Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary",
    "url": "https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481",
@@ -8649,6 +8923,46 @@
     "first_page": "1",
     "last_page": "32",
     "doi": "https://doi.org/10.14267/1588970x.2026.033"
+   }
+  },
+  {
+   "id": "b041963805746796",
+   "title": "Exploring the voices and experiences of online leaders as change agents of online programs in higher education: Perspectives and challenges",
+   "url": "https://olj.onlinelearningconsortium.org/index.php/olj/article/download/5953/1661",
+   "source": "Online Learning",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-03T12:05:14Z",
+   "window_days": 60,
+   "topics": [
+    "change-management"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "change agents",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Alex Kumi Yeboah",
+     "YangHyun Kim",
+     "Ali Ait Si Mhamed",
+     "Meg Benke"
+    ],
+    "container": "Online Learning",
+    "volume": "30",
+    "issue": "4",
+    "first_page": "e5953",
+    "last_page": "e5953",
+    "doi": "https://doi.org/10.24059/olj.v30i4.5953"
    }
   },
   {
@@ -10207,6 +10521,42 @@
     "first_page": "820",
     "last_page": "837",
     "doi": "https://doi.org/10.31538/ndhq.v11i3.501"
+   }
+  },
+  {
+   "id": "73f2a8b87a460102",
+   "title": "Prompt engineering as pedagogical practice: AI literacy development in pre-service science teacher education",
+   "url": "https://doi.org/10.14742/ajet.12268",
+   "source": "Australasian Journal of Educational Technology",
+   "source_id": "ph-research",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-27T00:00:00Z",
+   "first_seen": "2026-12-22T08:54:46Z",
+   "window_days": 90,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai literacy",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "King Ian Bondoc",
+     "Joshua Cas",
+     "Devo Mae Lazaro",
+     "Allen A. Espinosa"
+    ],
+    "container": "Australasian Journal of Educational Technology",
+    "doi": "https://doi.org/10.14742/ajet.12268"
    }
   },
   {
@@ -21815,41 +22165,6 @@
     "first_page": "2000079",
     "last_page": "2000079",
     "doi": "https://doi.org/10.3389/fpsyg.2026.2000079"
-   }
-  },
-  {
-   "id": "f77fb2bd0c4229d8",
-   "title": "Beyond good and bad: An in-depth study of student and teacher views on generative AI in high school.",
-   "url": "https://psycnet.apa.org/fulltext/2028-44794-001.pdf",
-   "source": "Technology Mind and Behavior",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-10-22T00:00:00Z",
-   "first_seen": "2026-11-10T04:01:12Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "generative ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Sarah I. Segall",
-     "Talia Waltzer",
-     "Gail D. Heyman"
-    ],
-    "container": "Technology Mind and Behavior",
-    "doi": "https://doi.org/10.1037/tmb0000226"
    }
   },
   {

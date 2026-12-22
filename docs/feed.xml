@@ -6,13 +6,99 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:16:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:54:46 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Dole orders Coca-Cola strikers back to work</title>
+      <link>https://newsinfo.inquirer.net/2361761/dole-orders-coca-cola-strikers-back-to-work</link>
+      <guid isPermaLink="false">3b2e0dfff031e110</guid>
+      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 22, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>mesarangay</dc:creator>
+    </item>
+    <item>
+      <title>Organizational readiness and strategic sustainability orientation drive circular economy adoption in manufacturing firms</title>
+      <link>https://doi.org/10.1007/s43621-026-05425-6</link>
+      <guid isPermaLink="false">c36d44eac33c82a4</guid>
+      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
+      <description>Peer-reviewed · Discover Sustainability · Published Dec 21, 2026 · Free to read. Topics: Change readiness.</description>
+      <category>Peer-reviewed</category>
+      <category>Change readiness</category>
+      <dc:creator>Kottala Sri Yogi, Ch. Sahyaja, KDV Prasad</dc:creator>
+    </item>
+    <item>
+      <title>Measuring school AI leadership and readiness: a Rasch Rating Scale Model analysis</title>
+      <link>https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1983568/pdf</link>
+      <guid isPermaLink="false">665265e49a053467</guid>
+      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Education · Published Dec 21, 2026 · Free to read. Topics: Change readiness, AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Change readiness</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Hou Yue, Mohd Ali Samsudin, Kok Ming Goh, Junaidi Abdullah</dc:creator>
+    </item>
+    <item>
+      <title>Career Adaptation Perspective on Policing: Occupational Self-Efficacy as an Indirect Link and Psychological Capital as a Moderator of the Association Between Career Adaptability and Meaningful Work</title>
+      <link>https://doi.org/10.3390/bs16122456</link>
+      <guid isPermaLink="false">4678aa4995f9605b</guid>
+      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
+      <description>Peer-reviewed · Behavioral Sciences · Published Dec 21, 2026 · Free to read. Topics: Self-efficacy.</description>
+      <category>Peer-reviewed</category>
+      <category>Self-efficacy</category>
+      <dc:creator>Zane Asher Green, Murat Yıldırım, Zafer Güney Çağış, Farzana Ashraf, Carlos Laranjeira, Juan Camilo Gómez-Salgado</dc:creator>
+    </item>
+    <item>
+      <title>Leadership, support, and collaboration in university teachers' AI competence self-efficacy: Organisational pathways and disciplinary differences</title>
+      <link>https://doi.org/10.1016/j.actpsy.2026.108312</link>
+      <guid isPermaLink="false">a7bc8e8ac37b9e08</guid>
+      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
+      <description>Peer-reviewed · Acta Psychologica · Published Dec 21, 2026 · Free to read. Topics: Self-efficacy, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Self-efficacy</category>
+      <category>AI at work</category>
+      <dc:creator>Ni Zhang, Wenbing Yan, Xiangyuan Feng, Hanchu Gao</dc:creator>
+    </item>
+    <item>
+      <title>Transformational Leadership, Teacher Empowerment, and Conflict Management in Realizing an Adiwiyata School</title>
+      <link>https://doi.org/10.37680/scaffolding.v8i3.11242</link>
+      <guid isPermaLink="false">e52b74ff66b78f65</guid>
+      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
+      <description>Peer-reviewed · SCAFFOLDING: Jurnal Pendidikan Islam dan Multikulturalisme · Published Dec 21, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Meilani Bekti Hartanti, Lilik Ariyanto, Wiyaka Wiyaka</dc:creator>
+    </item>
+    <item>
+      <title>AI upskilling, human–AI collaboration and sustainable supply chain performance in Jordanian logistics and industrial SMEs</title>
+      <link>https://doi.org/10.1007/s43621-026-05494-7</link>
+      <guid isPermaLink="false">1915b7995a6cd549</guid>
+      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
+      <description>Peer-reviewed · Discover Sustainability · Published Dec 21, 2026 · Free to read. Topics: Future of work.</description>
+      <category>Peer-reviewed</category>
+      <category>Future of work</category>
+      <dc:creator>Muna Bassam Gharaibeh, Mo'’ath Naser Magableh, Aladeen Yousef Rashid Hmoud, Jamal Daoud Abu-Doleh</dc:creator>
+    </item>
+    <item>
+      <title>Prompt engineering as pedagogical practice: AI literacy development in pre-service science teacher education</title>
+      <link>https://doi.org/10.14742/ajet.12268</link>
+      <guid isPermaLink="false">73f2a8b87a460102</guid>
+      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
+      <description>Peer-reviewed · Australasian Journal of Educational Technology · Published Nov 27, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>King Ian Bondoc, Joshua Cas, Devo Mae Lazaro, Allen A. Espinosa</dc:creator>
+    </item>
     <item>
       <title>Dole Caraga urges employers to release 13th month pay early</title>
       <link>https://newsinfo.inquirer.net/2361289/dole-caraga-urges-employers-to-release-13th-month-pay-early</link>
@@ -553,93 +639,6 @@
       <category>Peer-reviewed</category>
       <category>Leadership and change communication</category>
       <dc:creator>Jose Alejandro Josán Aguilar, Sandro Alberto Sánchez Paredes</dc:creator>
-    </item>
-    <item>
-      <title>Transformational leadership and employee performance among SME employees in Ho Chi Minh City, Vietnam: The mediating role of work engagement and the moderating role of digital technology application capability</title>
-      <link>https://businessperspectives.org/images/pdf/applications/publishing/templates/article/assets/25957/PPM_2026_04_Pham.pdf</link>
-      <guid isPermaLink="false">22aa3b094f8f0d2f</guid>
-      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
-      <description>Peer-reviewed · Problems and Perspectives in Management · Published Dec 15, 2026 · Free to read. Topics: Leadership and change communication, Employee well-being, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <category>Employee well-being</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Xuân Kiên Phạm</dc:creator>
-    </item>
-    <item>
-      <title>AI Literacy and Attitudes Toward ArtificialIntelligence Among Iranian Pre-Serviceefl Teachers: A Correlational Study</title>
-      <link>https://revistas.udea.edu.co/index.php/ikala/article/download/363840/20822615</link>
-      <guid isPermaLink="false">b4797812711bb9ef</guid>
-      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
-      <description>Peer-reviewed · Íkala Revista de Lenguaje y Cultura · Published Dec 11, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Arezoo Ashoori Tootkaboni</dc:creator>
-    </item>
-    <item>
-      <title>Metrobank underscores leadership readiness, stewardship in sustaining family businesses</title>
-      <link>https://business.inquirer.net/625623/metrobank-underscores-leadership-readiness-stewardship-in-sustaining-family-businesses</link>
-      <guid isPermaLink="false">547e441e455a92d2</guid>
-      <pubDate>Wed, 16 Dec 2026 04:33:33 GMT</pubDate>
-      <description>News · Inquirer Business · Published Dec 16, 2026 · Free to read. Topics: Change readiness, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Change readiness</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>nstamaria</dc:creator>
-    </item>
-    <item>
-      <title>AI anxiety meets interest rate fears in another ugly day for Asian markets</title>
-      <link>https://www.malaymail.com/news/money/2026/12/16/ai-anxiety-meets-interest-rate-fears-in-another-ugly-day-for-asian-markets/247367</link>
-      <guid isPermaLink="false">4a60536eb2e9bd64</guid>
-      <pubDate>Wed, 16 Dec 2026 04:33:33 GMT</pubDate>
-      <description>News · Malay Mail (Money) · Published Dec 16, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>People, not technology, must drive business success</title>
-      <link>https://business.inquirer.net/626695/people-not-technology-must-drive-business-success</link>
-      <guid isPermaLink="false">bd0d2fea12c7027b</guid>
-      <pubDate>Tue, 15 Dec 2026 21:41:43 GMT</pubDate>
-      <description>News · Inquirer Business · Published Dec 16, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>NewsPublish</dc:creator>
-    </item>
-    <item>
-      <title>Remittances soared to 10-mo high of $3.3B in Oct</title>
-      <link>https://business.inquirer.net/626651/remittances-soared-to-10-mo-high-of-3-3b-in-oct</link>
-      <guid isPermaLink="false">5ad70400f34417bb</guid>
-      <pubDate>Tue, 15 Dec 2026 21:41:43 GMT</pubDate>
-      <description>News · Inquirer Business · Published Dec 16, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>NewsPublish</dc:creator>
-    </item>
-    <item>
-      <title>Marcos approves P20,000 year-end bonus for workers</title>
-      <link>https://bworldonline.com/the-nation/2026/12/15/801403/marcos-approves-p20000-year-end-bonus-for-workers/</link>
-      <guid isPermaLink="false">55f0af6edf5e0dfe</guid>
-      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 15, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>IT-BPM sector banks on GCC growth to hit $50-billion target</title>
-      <link>https://bworldonline.com/corporate/2026/12/15/801380/it-bpm-sector-banks-on-gcc-growth-to-hit-50-billion-target/</link>
-      <guid isPermaLink="false">eb698665a8cc0f85</guid>
-      <pubDate>Tue, 15 Dec 2026 16:02:45 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 15, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Future of work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
     </item>
   </channel>
 </rss>
