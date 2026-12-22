@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T08:54:46Z",
- "count": 716,
+ "generated": "2026-12-22T17:16:04Z",
+ "count": 724,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,6 +69,70 @@
  },
  "items": [
   {
+   "id": "f6b4cd6634bd208b",
+   "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-22T16:00:07Z",
+   "first_seen": "2026-12-22T17:16:04Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Taylor Telford"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "638f36f14571a998",
+   "title": "APECO, TESDA partner for future-ready workforce",
+   "url": "https://www.philstar.com/business/2026/12/23/2578511/apeco-tesda-partner-future-ready-workforce",
+   "source": "Philstar Business",
+   "source_id": "philstar-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-22T16:00:00Z",
+   "first_seen": "2026-12-22T17:16:04Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "tesda",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Louella Desiderio"
+    ],
+    "container": "Philstar Business"
+   }
+  },
+  {
    "id": "3b2e0dfff031e110",
    "title": "Dole orders Coca-Cola strikers back to work",
    "url": "https://newsinfo.inquirer.net/2361761/dole-orders-coca-cola-strikers-back-to-work",
@@ -98,6 +162,198 @@
      "mesarangay"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "32d0850393166b95",
+   "title": "AI changed work in 2026 – just not how most predicted",
+   "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-22T14:33:22Z",
+   "first_seen": "2026-12-22T17:16:04Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Danielle Abril"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "44a975a3c255ef39",
+   "title": "How to enjoy the season without starting New Year in debt",
+   "url": "https://www.sunstar.com.ph/davao/how-to-enjoy-the-season-without-starting-new-year-in-debt",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-22T13:56:15Z",
+   "first_seen": "2026-12-22T17:16:04Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "13th-month pay",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Sun Star Davao Digital"
+    ],
+    "container": "SunStar"
+   }
+  },
+  {
+   "id": "8cf38505122dd5d8",
+   "title": "Pueblo de Oro sees overseas buyer share rise to 47%",
+   "url": "https://bworldonline.com/corporate/2026/12/22/803020/pueblo-de-oro-sees-overseas-buyer-share-rise-to-47/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-22T12:08:41Z",
+   "first_seen": "2026-12-22T17:16:04Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "overseas filipino workers",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "ad48e0dbfe4cb7ca",
+   "title": "Coca-Cola bottler ordered to resume operations as DoLE steps into labor disputes",
+   "url": "https://bworldonline.com/corporate/2026/12/22/803017/coca-cola-bottler-ordered-to-resume-operations-as-dole-steps-into-labor-disputes/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-22T12:08:22Z",
+   "first_seen": "2026-12-22T17:16:04Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "040fc71a77668ef8",
+   "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-22T11:00:03Z",
+   "first_seen": "2026-12-22T17:16:04Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Michael Sainato"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "a71d63fb6277369d",
+   "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+   "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+   "source": "NPR (Business)",
+   "source_id": "npr-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-22T11:00:00Z",
+   "first_seen": "2026-12-22T17:16:04Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "job market",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Greg Rosalsky"
+    ],
+    "container": "NPR"
    }
   },
   {
@@ -1290,8 +1546,8 @@
    "id": "46bea58caf21c0be",
    "title": "Tech is booming. Its laid-off workers are scrambling",
    "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
-   "source": "The Guardian (Work & careers)",
-   "source_id": "guardian-work",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
    "layer": "news",
    "type": "News",
    "published": "2026-12-16T17:00:49Z",

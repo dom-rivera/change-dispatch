@@ -6,13 +6,97 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:54:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:16:04 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’</title>
+      <link>https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai</link>
+      <guid isPermaLink="false">f6b4cd6634bd208b</guid>
+      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Taylor Telford</dc:creator>
+    </item>
+    <item>
+      <title>APECO, TESDA partner for future-ready workforce</title>
+      <link>https://www.philstar.com/business/2026/12/23/2578511/apeco-tesda-partner-future-ready-workforce</link>
+      <guid isPermaLink="false">638f36f14571a998</guid>
+      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
+      <description>News · Philstar Business · Published Dec 22, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Louella Desiderio</dc:creator>
+    </item>
+    <item>
+      <title>AI changed work in 2026 – just not how most predicted</title>
+      <link>https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs</link>
+      <guid isPermaLink="false">32d0850393166b95</guid>
+      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Danielle Abril</dc:creator>
+    </item>
+    <item>
+      <title>How to enjoy the season without starting New Year in debt</title>
+      <link>https://www.sunstar.com.ph/davao/how-to-enjoy-the-season-without-starting-new-year-in-debt</link>
+      <guid isPermaLink="false">44a975a3c255ef39</guid>
+      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
+      <description>News · SunStar · Published Dec 22, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Sun Star Davao Digital</dc:creator>
+    </item>
+    <item>
+      <title>Pueblo de Oro sees overseas buyer share rise to 47%</title>
+      <link>https://bworldonline.com/corporate/2026/12/22/803020/pueblo-de-oro-sees-overseas-buyer-share-rise-to-47/</link>
+      <guid isPermaLink="false">8cf38505122dd5d8</guid>
+      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 22, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>Coca-Cola bottler ordered to resume operations as DoLE steps into labor disputes</title>
+      <link>https://bworldonline.com/corporate/2026/12/22/803017/coca-cola-bottler-ordered-to-resume-operations-as-dole-steps-into-labor-disputes/</link>
+      <guid isPermaLink="false">ad48e0dbfe4cb7ca</guid>
+      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 22, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>US hospitals are pushing AI. Nurses say it makes everything worse</title>
+      <link>https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns</link>
+      <guid isPermaLink="false">040fc71a77668ef8</guid>
+      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Michael Sainato</dc:creator>
+    </item>
+    <item>
+      <title>AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder</title>
+      <link>https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder</link>
+      <guid isPermaLink="false">a71d63fb6277369d</guid>
+      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
+      <description>News · NPR (Business) · Published Dec 22, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Greg Rosalsky</dc:creator>
+    </item>
     <item>
       <title>Dole orders Coca-Cola strikers back to work</title>
       <link>https://newsinfo.inquirer.net/2361761/dole-orders-coca-cola-strikers-back-to-work</link>
@@ -448,7 +532,7 @@
       <link>https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers</link>
       <guid isPermaLink="false">46bea58caf21c0be</guid>
       <pubDate>Wed, 16 Dec 2026 19:40:09 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 16, 2026 · Free to read. Topics: Labor economics.</description>
+      <description>News · The Guardian (Technology) · Published Dec 16, 2026 · Free to read. Topics: Labor economics.</description>
       <category>News</category>
       <category>Labor economics</category>
       <dc:creator>Sanya Mansoor</dc:creator>
@@ -555,90 +639,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Katlene O. Cacho-Laurejas</dc:creator>
-    </item>
-    <item>
-      <title>Sustainable enterprise AI adoption hinges on security as cyber risks grow</title>
-      <link>https://bworldonline.com/uncategorized/2026/12/16/801583/sustainable-enterprise-ai-adoption-hinges-on-security-as-cyber-risks-grow/</link>
-      <guid isPermaLink="false">6588f76e381bfe3d</guid>
-      <pubDate>Wed, 16 Dec 2026 10:18:24 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 16, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Organizations’ AI ambitions outpace workplace readiness, Lenovo study finds</title>
-      <link>https://bworldonline.com/technology/2026/12/16/801539/organizations-ai-ambitions-outpace-workplace-readiness-lenovo-study-finds/</link>
-      <guid isPermaLink="false">9289d4e7fdefd342</guid>
-      <pubDate>Wed, 16 Dec 2026 10:18:24 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 16, 2026 · Free to read. Topics: Change readiness, AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Change readiness</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Philippine shoppers are going digital faster than retailers might realize</title>
-      <link>https://bworldonline.com/uncategorized/2026/12/16/801584/philippine-shoppers-are-going-digital-faster-than-retailers-might-realize/</link>
-      <guid isPermaLink="false">fa29dbcd354f6cee</guid>
-      <pubDate>Wed, 16 Dec 2026 10:18:24 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 16, 2026 · Free to read · Opinion. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Cordillera workers to get P40 wage hike; Caraga workers P43</title>
-      <link>https://www.gmanetwork.com/news/money/economy/1012810/cordillera-workers-to-get-p40-wage-hike-caraga-workers-p43/story/</link>
-      <guid isPermaLink="false">6f84abecd4ebc6fa</guid>
-      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
-      <description>News · GMA News · Published Dec 16, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>See, feel, change: translational simulation as experiential infrastructure for healthcare organizational change</title>
-      <link>https://link.springer.com/content/pdf/10.1186/s41077-026-00519-7.pdf</link>
-      <guid isPermaLink="false">9bddea4ee17560d6</guid>
-      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
-      <description>Peer-reviewed · Advances in Simulation · Published Dec 15, 2026 · Free to read. Topics: Organizational change.</description>
-      <category>Peer-reviewed</category>
-      <category>Organizational change</category>
-      <dc:creator>Samantha Boggs, Andrew Petrosoniak, Christina Toppozini, Anna-Theresa Lobos</dc:creator>
-    </item>
-    <item>
-      <title>Rethinking society through rethinking education: the case of GPCM as an interdisciplinary curriculum for resilient change agents in sustainable development</title>
-      <link>https://www.frontiersin.org/journals/sustainability/articles/10.3389/frsus.2026.2019416/pdf</link>
-      <guid isPermaLink="false">84b72fcc0f462278</guid>
-      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Sustainability · Published Dec 15, 2026 · Free to read. Topics: Change management.</description>
-      <category>Peer-reviewed</category>
-      <category>Change management</category>
-      <dc:creator>María Garcia-Alvarez, Lineke Stobbe, Shweta Srivastav</dc:creator>
-    </item>
-    <item>
-      <title>Algorithmic Technostress: extending technostress theory for generative artificial intelligence in knowledge work</title>
-      <link>https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1971197/pdf</link>
-      <guid isPermaLink="false">ce93ec918a7375c5</guid>
-      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Artificial Intelligence · Published Dec 15, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Anurag Shekhar, Thulile L. Ngonyama-Ndou</dc:creator>
-    </item>
-    <item>
-      <title>Transformational leadership and change-oriented organizational citizenship behavior: the mediating role of happiness at work in Peruvian managers</title>
-      <link>https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2778007?needAccess=true</link>
-      <guid isPermaLink="false">e9882e8cf4216738</guid>
-      <pubDate>Wed, 16 Dec 2026 09:52:14 GMT</pubDate>
-      <description>Peer-reviewed · Cogent Business &amp; Management · Published Dec 15, 2026 · Free to read. Topics: Leadership and change communication.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <dc:creator>Jose Alejandro Josán Aguilar, Sandro Alberto Sánchez Paredes</dc:creator>
     </item>
   </channel>
 </rss>
