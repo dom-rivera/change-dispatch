@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T08:47:34Z",
- "count": 728,
+ "generated": "2026-12-23T16:53:12Z",
+ "count": 738,
  "topics": [
   {
    "id": "change-readiness",
@@ -98,6 +98,140 @@
      "Alexander Magno"
     ],
     "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "947336cf2bc02a9b",
+   "title": "SHRM, LinkedIn, Indeed to join White House AI workforce initiative",
+   "url": "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
+   "source": "HR Dive",
+   "source_id": "hr-dive",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-23T15:40:00Z",
+   "first_seen": "2026-12-23T16:53:12Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work",
+    "labor-economics"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    },
+    "labor-economics": {
+     "phrase": "workforce",
+     "kind": "news",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Caroline Colvin"
+    ],
+    "container": "HR Dive"
+   }
+  },
+  {
+   "id": "488ce8508a190749",
+   "title": "How grassroots workers are taking back AI power",
+   "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "source": "Rest of World",
+   "source_id": "rest-of-world",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-23T11:00:00Z",
+   "first_seen": "2026-12-23T16:53:12Z",
+   "window_days": 10,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Kenzo Soares Seto"
+    ],
+    "container": "Rest of World"
+   }
+  },
+  {
+   "id": "e2948e4fd94f2418",
+   "title": "Supreme Court rules in favor of OFW in unpaid wages case",
+   "url": "https://bworldonline.com/labor-and-management/2026/12/23/803225/supreme-court-rules-in-favor-of-ofw-in-unpaid-wages-case/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-23T10:40:41Z",
+   "first_seen": "2026-12-23T16:53:12Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "wages",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "e98eaaefa3792a63",
+   "title": "DoLE reminds employers of Christmas Eve pay rules",
+   "url": "https://bworldonline.com/the-nation/2026/12/23/803192/dole-reminds-employers-of-christmas-eve-pay-rules/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-23T10:00:05Z",
+   "first_seen": "2026-12-23T16:53:12Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
    }
   },
   {
@@ -422,8 +556,8 @@
    "id": "040fc71a77668ef8",
    "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
    "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-   "source": "The Guardian (Technology)",
-   "source_id": "guardian-technology",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
    "layer": "news",
    "type": "News",
    "published": "2026-12-22T11:00:03Z",
@@ -480,6 +614,245 @@
      "Greg Rosalsky"
     ],
     "container": "NPR"
+   }
+  },
+  {
+   "id": "5815115d97a7ceb4",
+   "title": "Understanding quiet quitting among nurses in Türkiye through occupational stress, job-related emotional exhaustion, and change fatigue: the mediating role of resilience",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1947281/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-23T16:53:12Z",
+   "window_days": 60,
+   "topics": [
+    "change-management",
+    "well-being"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "change fatigue",
+     "kind": "strong",
+     "in_title": true
+    },
+    "well-being": {
+     "phrase": "quiet quitting",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Süreyya Yiğitalp Rençber",
+     "İlhan Çiçek"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "1947281",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1947281"
+   }
+  },
+  {
+   "id": "12c694d975c81dd0",
+   "title": "Humble leadership and employee deviant innovation: the roles of psychological safety, work engagement, and attribution tendency",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1961703/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-23T16:53:12Z",
+   "window_days": 60,
+   "topics": [
+    "well-being",
+    "psych-safety"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "work engagement",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Jianing Dong"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "1961703",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1961703"
+   }
+  },
+  {
+   "id": "c2c3276a245a690d",
+   "title": "Latent profiles of artificial intelligence ethical awareness among clinical nurses: a cross-sectional study",
+   "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2038909/pdf",
+   "source": "Frontiers in Public Health",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-23T16:53:12Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Yaowen Liu",
+     "Yuying Chen",
+     "Xinyue Zhang",
+     "Dandan Jin",
+     "Jiaxuan Kang",
+     "Changli Cui",
+     "Jingjing Li",
+     "Xiumei Zhang"
+    ],
+    "container": "Frontiers in Public Health",
+    "volume": "14",
+    "first_page": "2038909",
+    "doi": "https://doi.org/10.3389/fpubh.2026.2038909"
+   }
+  },
+  {
+   "id": "5a7b83b32d4de2a9",
+   "title": "Humanistic transformational leadership and school effectiveness in indonesian vocational education: a comparative case study",
+   "url": "https://doi.org/10.29210/1202627357",
+   "source": "Jurnal EDUCATIO: Jurnal Pendidikan Indonesia",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-23T16:53:12Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Theresia Dewi Sulistyorini",
+     "Nunuk Hariyati",
+     "Syunu Trihantoyo",
+     "Amrozi Khamidi",
+     "Supriyanto Supriyanto",
+     "Andi Kristanto"
+    ],
+    "container": "Jurnal EDUCATIO: Jurnal Pendidikan Indonesia",
+    "volume": "12",
+    "issue": "2",
+    "first_page": "61",
+    "last_page": "71",
+    "doi": "https://doi.org/10.29210/1202627357"
+   }
+  },
+  {
+   "id": "6c037f53b9e876bb",
+   "title": "Fostering green citizenship in special economic zones: the roles of green human resource management, green psychological climate and green transformational leadership",
+   "url": "https://www.frontiersin.org/journals/sustainability/articles/10.3389/frsus.2026.1949759/pdf",
+   "source": "Frontiers in Sustainability",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-23T16:53:12Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Md Muzakkir R",
+     "N Saravanabhavan"
+    ],
+    "container": "Frontiers in Sustainability",
+    "volume": "7",
+    "first_page": "1949759",
+    "doi": "https://doi.org/10.3389/frsus.2026.1949759"
+   }
+  },
+  {
+   "id": "73ca2fc5a2d6453e",
+   "title": "Psychological capital, psychological contract, and leader wellbeing: the mediating role of psychological contract between PsyCap and leader wellbeing by using structural equation modeling approach",
+   "url": "https://doi.org/10.3389/fpsyg.2026.1905265",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-23T16:53:12Z",
+   "window_days": 60,
+   "topics": [
+    "well-being"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "wellbeing",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Syed Khalid Perwez",
+     "Gaddam Rahul Paul"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "1905265",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1905265"
    }
   },
   {
@@ -660,7 +1033,7 @@
   {
    "id": "4678aa4995f9605b",
    "title": "Career Adaptation Perspective on Policing: Occupational Self-Efficacy as an Indirect Link and Psychological Capital as a Moderator of the Association Between Career Adaptability and Meaningful Work",
-   "url": "https://doi.org/10.3390/bs16122456",
+   "url": "https://www.mdpi.com/2076-328X/16/12/2456/pdf",
    "source": "Behavioral Sciences",
    "source_id": "core-search",
    "layer": "research",
@@ -746,7 +1119,7 @@
   {
    "id": "e52b74ff66b78f65",
    "title": "Transformational Leadership, Teacher Empowerment, and Conflict Management in Realizing an Adiwiyata School",
-   "url": "https://doi.org/10.37680/scaffolding.v8i3.11242",
+   "url": "https://ejournal.insuriponorogo.ac.id/index.php/scaffolding/article/view/11242/6729",
    "source": "SCAFFOLDING: Jurnal Pendidikan Islam dan Multikulturalisme",
    "source_id": "core-search",
    "layer": "research",
@@ -2344,55 +2717,6 @@
    }
   },
   {
-   "id": "7ee54241b4460f9e",
-   "title": "A necessary condition analysis of project success: the role of authentic leadership, team psychological safety, and entrepreneurial self-efficacy",
-   "url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2778125?needAccess=true",
-   "source": "Cogent Business & Management",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-16T00:00:00Z",
-   "first_seen": "2026-12-17T08:27:25Z",
-   "window_days": 60,
-   "topics": [
-    "self-efficacy",
-    "leadership",
-    "psych-safety"
-   ],
-   "why": {
-    "self-efficacy": {
-     "phrase": "self-efficacy",
-     "kind": "weak",
-     "in_title": true
-    },
-    "leadership": {
-     "phrase": "authentic leadership",
-     "kind": "strong",
-     "in_title": true
-    },
-    "psych-safety": {
-     "phrase": "psychological safety",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Diego Norena-Chávez",
-     "Pedro Mendi"
-    ],
-    "container": "Cogent Business & Management",
-    "volume": "13",
-    "issue": "1",
-    "first_page": "2778125",
-    "doi": "https://doi.org/10.1080/23311975.2026.2778125"
-   }
-  },
-  {
    "id": "5eeda12bace73f76",
    "title": "Self-rated technological skills, attitudes toward artificial intelligence, and expectations of human oversight among patients receiving specialist outpatient care: an exploratory cross-sectional study in Poland",
    "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2056461/pdf",
@@ -2466,6 +2790,55 @@
     ],
     "container": "Scientific Reports",
     "doi": "https://doi.org/10.1038/s41598-026-83395-5"
+   }
+  },
+  {
+   "id": "7ee54241b4460f9e",
+   "title": "A necessary condition analysis of project success: the role of authentic leadership, team psychological safety, and entrepreneurial self-efficacy",
+   "url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2778125?needAccess=true",
+   "source": "Cogent Business & Management",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-17T08:27:25Z",
+   "window_days": 60,
+   "topics": [
+    "self-efficacy",
+    "leadership",
+    "psych-safety"
+   ],
+   "why": {
+    "self-efficacy": {
+     "phrase": "self-efficacy",
+     "kind": "weak",
+     "in_title": true
+    },
+    "leadership": {
+     "phrase": "authentic leadership",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Diego Norena-Chávez",
+     "Pedro Mendi"
+    ],
+    "container": "Cogent Business & Management",
+    "volume": "13",
+    "issue": "1",
+    "first_page": "2778125",
+    "doi": "https://doi.org/10.1080/23311975.2026.2778125"
    }
   },
   {
@@ -4332,44 +4705,6 @@
    }
   },
   {
-   "id": "bfa21163e6cfb655",
-   "title": "Digital Leadership, Competencies, and Technology Acceptance in Ghanaian SMEs",
-   "url": "https://doi.org/10.1016/j.sciaf.2026.e03831",
-   "source": "Scientific African",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-11T00:00:00Z",
-   "first_seen": "2026-12-12T11:52:07Z",
-   "window_days": 60,
-   "topics": [
-    "openness-to-change"
-   ],
-   "why": {
-    "openness-to-change": {
-     "phrase": "technology acceptance",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Andrea Emese Matkó",
-     "Peter Akpamah",
-     "Domícián Máté"
-    ],
-    "container": "Scientific African",
-    "volume": "35",
-    "first_page": "e03831",
-    "last_page": "e03831",
-    "doi": "https://doi.org/10.1016/j.sciaf.2026.e03831"
-   }
-  },
-  {
    "id": "af6a364942d79cfa",
    "title": "Advancing human–AI workforce transformation in higher education",
    "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1967559/pdf",
@@ -4432,7 +4767,7 @@
     "kind": "report",
     "authors": [
      "Francesco Filippucci",
-     "Péter Gál",
+     "Peter N. Gal",
      "Tomasz J. Kozluk",
      "Matthias Schief",
      "D. Filiz Unsal",
@@ -4440,6 +4775,44 @@
     ],
     "container": "OECD artificial intelligence papers",
     "doi": "https://doi.org/10.1787/ab2795bf-en"
+   }
+  },
+  {
+   "id": "bfa21163e6cfb655",
+   "title": "Digital Leadership, Competencies, and Technology Acceptance in Ghanaian SMEs",
+   "url": "https://doi.org/10.1016/j.sciaf.2026.e03831",
+   "source": "Scientific African",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "technology acceptance",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Andrea Emese Matkó",
+     "Peter Akpamah",
+     "Domícián Máté"
+    ],
+    "container": "Scientific African",
+    "volume": "35",
+    "first_page": "e03831",
+    "last_page": "e03831",
+    "doi": "https://doi.org/10.1016/j.sciaf.2026.e03831"
    }
   },
   {
@@ -9925,7 +10298,7 @@
      "Chisom Obi‐Jeff",
      "Yusuf Adetomiwa Adelabu",
      "Bosede Bukola Afolabi",
-     "Charles Ameh"
+     "Charles Anawo Ameh"
     ],
     "container": "PLoS ONE",
     "volume": "21",
@@ -9974,7 +10347,7 @@
      "Shongkour Roy",
      "Zebunnesa Zeba",
      "Michael Arthur Ofori",
-     "Brian McGoldrick",
+     "Brian B. McGoldrick",
      "Stella Dockery",
      "John Auerbach",
      "Jean A. Cadet",
