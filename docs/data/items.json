@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T17:16:04Z",
- "count": 724,
+ "generated": "2026-12-23T02:27:58Z",
+ "count": 725,
  "topics": [
   {
    "id": "change-readiness",
@@ -69,11 +69,43 @@
  },
  "items": [
   {
+   "id": "6e2b7ea31021dfcd",
+   "title": "DOLE reminds private employers of Christmas Eve pay rules",
+   "url": "https://newsinfo.inquirer.net/2362196/dole-reminds-private-employers-of-christmas-eve-pay-rules",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-23T09:48:25Z",
+   "first_seen": "2026-12-23T02:27:58Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "ctulipat"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
    "id": "f6b4cd6634bd208b",
    "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
    "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-   "source": "The Guardian (Work & careers)",
-   "source_id": "guardian-work",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
    "layer": "news",
    "type": "News",
    "published": "2026-12-22T16:00:07Z",

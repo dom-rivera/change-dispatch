@@ -6,7 +6,7 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:16:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:27:58 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
@@ -14,11 +14,22 @@
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
     <item>
+      <title>DOLE reminds private employers of Christmas Eve pay rules</title>
+      <link>https://newsinfo.inquirer.net/2362196/dole-reminds-private-employers-of-christmas-eve-pay-rules</link>
+      <guid isPermaLink="false">6e2b7ea31021dfcd</guid>
+      <pubDate>Wed, 23 Dec 2026 02:27:58 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 23, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>ctulipat</dc:creator>
+    </item>
+    <item>
       <title>‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’</title>
       <link>https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai</link>
       <guid isPermaLink="false">f6b4cd6634bd208b</guid>
       <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
+      <description>News · The Guardian (Technology) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Taylor Telford</dc:creator>
@@ -628,17 +639,6 @@
       <category>News</category>
       <category>Organizational change</category>
       <dc:creator>Joanna Partridge</dc:creator>
-    </item>
-    <item>
-      <title>Tax treaty to benefit OFWs, firms</title>
-      <link>https://www.sunstar.com.ph/cebu/tax-treaty-to-benefit-ofws-firms</link>
-      <guid isPermaLink="false">90a2cbc8ab43f3c7</guid>
-      <pubDate>Wed, 16 Dec 2026 13:28:32 GMT</pubDate>
-      <description>News · SunStar · Published Dec 16, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Katlene O. Cacho-Laurejas</dc:creator>
     </item>
   </channel>
 </rss>
