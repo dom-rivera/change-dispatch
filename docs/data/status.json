@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T02:27:58Z",
+ "generated": "2026-12-23T03:39:57Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -296,7 +296,7 @@
     "https://theconversation.com/topics/automation-4443/articles.atom",
     "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"
    ],
-   "newest_item": "2026-12-22T18:47:01Z",
+   "newest_item": "2026-12-23T02:19:34Z",
    "stale": false
   },
   {
@@ -320,7 +320,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-23T02:24:15Z",
+   "newest_item": "2026-12-23T03:06:15Z",
    "stale": false
   },
   {
@@ -383,7 +383,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-23T00:01:37Z",
+   "newest_item": "2026-12-23T03:03:02Z",
    "stale": false
   },
   {
@@ -407,7 +407,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-23T02:19:43Z",
+   "newest_item": "2026-12-23T03:31:43Z",
    "stale": false
   },
   {
@@ -446,7 +446,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-23T01:28:00Z",
+   "newest_item": "2026-12-23T03:19:58Z",
    "stale": false
   },
   {
@@ -461,7 +461,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-23T02:07:00Z",
+   "newest_item": "2026-12-23T03:38:17Z",
    "stale": false
   },
   {
@@ -473,17 +473,20 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-23T10:18:06Z",
+   "newest_item": "2026-12-23T11:15:10Z",
    "stale": false
   },
   {
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 2,
    "kept": 0,
-   "error": "no entries found (not a valid feed?)"
+   "error": null,
+   "feed_used": "https://www.sunstar.com.ph/feed",
+   "newest_item": "2026-12-23T03:24:11Z",
+   "stale": false
   },
   {
    "id": "malay-mail",
@@ -494,7 +497,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-23T01:30:00Z",
+   "newest_item": "2026-12-23T03:04:00Z",
    "stale": false
   }
  ]
