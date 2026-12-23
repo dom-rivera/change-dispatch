@@ -6,13 +6,45 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:39:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:47:34 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Dole reminds employers of proper wages on Christmas Eve</title>
+      <link>https://newsinfo.inquirer.net/2362438/dole-reminds-employers-of-proper-wages-on-christmas-eve</link>
+      <guid isPermaLink="false">51dcc3b2bf20ea27</guid>
+      <pubDate>Wed, 23 Dec 2026 08:47:34 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 23, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Alexander Magno</dc:creator>
+    </item>
+    <item>
+      <title>DOLE issues wage reminders for Christmas Eve, Dec, 24</title>
+      <link>https://www.gmanetwork.com/news/topstories/nation/1013507/dole-issues-wage-reminders-for-istmas-eve-dec-24/story/</link>
+      <guid isPermaLink="false">f9280af5d768dbc3</guid>
+      <pubDate>Wed, 23 Dec 2026 08:47:34 GMT</pubDate>
+      <description>News · GMA News · Published Dec 23, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>DOLE orders Coca-Cola workers to return to work</title>
+      <link>https://www.sunstar.com.ph/pampanga/dole-orders-coca-cola-workers-to-return-to-work</link>
+      <guid isPermaLink="false">2b7fdfd03d408c1d</guid>
+      <pubDate>Wed, 23 Dec 2026 08:47:34 GMT</pubDate>
+      <description>News · SunStar · Published Dec 23, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>devops</dc:creator>
+    </item>
     <item>
       <title>DOLE reminds private employers of Christmas Eve pay rules</title>
       <link>https://newsinfo.inquirer.net/2362196/dole-reminds-private-employers-of-christmas-eve-pay-rules</link>
@@ -610,35 +642,6 @@
       <category>Preprint</category>
       <category>Labor economics</category>
       <dc:creator>Kennedy Johnston, Jonathan Meer</dc:creator>
-    </item>
-    <item>
-      <title>The Effects of Teacher-Facing Generative AI: National K-12 Evidence</title>
-      <link>https://www.nber.org/papers/w36146</link>
-      <guid isPermaLink="false">f6e2bfbbd5e90f62</guid>
-      <pubDate>Wed, 16 Dec 2026 13:28:32 GMT</pubDate>
-      <description>Preprint · NBER Working Papers · Added Dec 16, 2026 · Free to read · Not yet peer-reviewed. Topics: AI at work.</description>
-      <category>Preprint</category>
-      <category>AI at work</category>
-      <dc:creator>Christopher Campos, Eric Chyn, Ryan Lee, John Singleton</dc:creator>
-    </item>
-    <item>
-      <title>AI anxiety moves from layoff worries to existential fears</title>
-      <link>https://www.channelnewsasia.com/business/ai-anxiety-moves-layoff-worries-existential-fears-6720631</link>
-      <guid isPermaLink="false">ca5fd90b8a9be841</guid>
-      <pubDate>Wed, 16 Dec 2026 13:28:32 GMT</pubDate>
-      <description>News · CNA (Business) · Published Dec 16, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-    </item>
-    <item>
-      <title>Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn</title>
-      <link>https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn</link>
-      <guid isPermaLink="false">ff8dffefef9b4502</guid>
-      <pubDate>Wed, 16 Dec 2026 13:28:32 GMT</pubDate>
-      <description>News · The Guardian (Business) · Published Dec 16, 2026 · Free to read. Topics: Organizational change.</description>
-      <category>News</category>
-      <category>Organizational change</category>
-      <dc:creator>Joanna Partridge</dc:creator>
     </item>
   </channel>
 </rss>
