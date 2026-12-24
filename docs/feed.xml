@@ -6,13 +6,76 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:42:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:52:17 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>UK faces biggest drop in real wages since Liz Truss premiership, economists warn</title>
+      <link>https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn</link>
+      <guid isPermaLink="false">cdd0c91531f2be70</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:17 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 24, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Richard Partington</dc:creator>
+    </item>
+    <item>
+      <title>Designing age inclusive telework in Japan: Organizational design for well-being and knowledge sharing</title>
+      <link>https://doi.org/10.1016/j.teler.2026.100399</link>
+      <guid isPermaLink="false">578e253ef55c304e</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:17 GMT</pubDate>
+      <description>Peer-reviewed · Telematics and Informatics Reports · Published Dec 24, 2026 · Free to read. Topics: Employee well-being, Future of work.</description>
+      <category>Peer-reviewed</category>
+      <category>Employee well-being</category>
+      <category>Future of work</category>
+      <dc:creator>Rémy Magnier‐Watanabe</dc:creator>
+    </item>
+    <item>
+      <title>Beyond the blame reflex: intraoperative stress, responsibility shifting, and psychological safety in the operating room</title>
+      <link>https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.2022709/pdf</link>
+      <guid isPermaLink="false">c76668d709e3311f</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:17 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Medicine · Published Dec 23, 2026 · Free to read. Topics: Psychological safety and culture.</description>
+      <category>Peer-reviewed</category>
+      <category>Psychological safety and culture</category>
+      <dc:creator>Tsegay Gebremichael Gebremariam, Abdukadir Mohamed HASSAN, Abdishakur Mohamud Hassan Hidigow</dc:creator>
+    </item>
+    <item>
+      <title>Expatriate academics’ psychological safety, voice and coping mechanisms at private universities in a Gulf state</title>
+      <link>https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1935768/pdf</link>
+      <guid isPermaLink="false">1b337765c2d826e2</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:17 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Education · Published Dec 23, 2026 · Free to read. Topics: Psychological safety and culture.</description>
+      <category>Peer-reviewed</category>
+      <category>Psychological safety and culture</category>
+      <dc:creator>Taghreed Ibrahim Masri, Salah Troudi</dc:creator>
+    </item>
+    <item>
+      <title>Psychological factors associated with AI learning readiness: An integrative model for physical education teachers</title>
+      <link>https://doi.org/10.1016/j.actpsy.2026.108391</link>
+      <guid isPermaLink="false">7a4837d16f5f398e</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:17 GMT</pubDate>
+      <description>Peer-reviewed · Acta Psychologica · Published Dec 22, 2026 · Free to read. Topics: Change readiness, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Change readiness</category>
+      <category>AI at work</category>
+      <dc:creator>Mustafa Enes Işıkgöz, Ahmet Eskicumalı, Mustafa Öztunç</dc:creator>
+    </item>
+    <item>
+      <title>Principal transformational Leadership and Digital Literacy as Determinants of Improved Elementary School Teacher Performance</title>
+      <link>https://doi.org/10.25217/ji.v11i3.8400</link>
+      <guid isPermaLink="false">61dc0164b174cb08</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:17 GMT</pubDate>
+      <description>Peer-reviewed · JURNAL IQRA · Published Dec 21, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Kasno, Widya Kusumaningsih, Nurkolis</dc:creator>
+    </item>
     <item>
       <title>OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans</title>
       <link>https://www.channelnewsasia.com/business/openai-says-employee-action-contributed-experimental-ai-agents-goals-including-wedding-plans-6735291</link>
@@ -99,7 +162,7 @@
     </item>
     <item>
       <title>Humanistic transformational leadership and school effectiveness in indonesian vocational education: a comparative case study</title>
-      <link>https://doi.org/10.29210/1202627357</link>
+      <link>https://jurnal.iicet.org/index.php/j-edu/article/download/7357/3404</link>
       <guid isPermaLink="false">5a7b83b32d4de2a9</guid>
       <pubDate>Wed, 23 Dec 2026 16:53:12 GMT</pubDate>
       <description>Peer-reviewed · Jurnal EDUCATIO: Jurnal Pendidikan Indonesia · Published Dec 22, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
@@ -120,7 +183,7 @@
     </item>
     <item>
       <title>Psychological capital, psychological contract, and leader wellbeing: the mediating role of psychological contract between PsyCap and leader wellbeing by using structural equation modeling approach</title>
-      <link>https://doi.org/10.3389/fpsyg.2026.1905265</link>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1905265/pdf</link>
       <guid isPermaLink="false">73ca2fc5a2d6453e</guid>
       <pubDate>Wed, 23 Dec 2026 16:53:12 GMT</pubDate>
       <description>Peer-reviewed · Frontiers in Psychology · Published Dec 22, 2026 · Free to read. Topics: Employee well-being.</description>
@@ -197,7 +260,7 @@
       <link>https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs</link>
       <guid isPermaLink="false">32d0850393166b95</guid>
       <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Danielle Abril</dc:creator>
@@ -580,70 +643,6 @@
       <category>News</category>
       <category>Labor economics</category>
       <dc:creator>Kiran Stacey, Patrick Butler</dc:creator>
-    </item>
-    <item>
-      <title>Employees worry leaders will give AI the credit for their work, survey finds</title>
-      <link>https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/</link>
-      <guid isPermaLink="false">04c5efca72f4a4ea</guid>
-      <pubDate>Fri, 18 Dec 2026 01:30:16 GMT</pubDate>
-      <description>News · HR Dive · Published Dec 17, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Laurel Kalser</dc:creator>
-    </item>
-    <item>
-      <title>Financial strain persists</title>
-      <link>https://www.philstar.com/business/2026/12/18/2577493/financial-strain-persists</link>
-      <guid isPermaLink="false">5a5eb34d45e685f1</guid>
-      <pubDate>Fri, 18 Dec 2026 01:30:16 GMT</pubDate>
-      <description>News · Philstar Business · Published Dec 17, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Marianne Go</dc:creator>
-    </item>
-    <item>
-      <title>Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern</title>
-      <link>https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia</link>
-      <guid isPermaLink="false">559fc16076293982</guid>
-      <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 17, 2026 · Free to read · Opinion. Topics: Leadership and change communication.</description>
-      <category>News</category>
-      <category>Leadership and change communication</category>
-      <dc:creator>Stefan Stern</dc:creator>
-    </item>
-    <item>
-      <title>Self-rated technological skills, attitudes toward artificial intelligence, and expectations of human oversight among patients receiving specialist outpatient care: an exploratory cross-sectional study in Poland</title>
-      <link>https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2056461/pdf</link>
-      <guid isPermaLink="false">5eeda12bace73f76</guid>
-      <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Public Health · Published Dec 16, 2026 · Free to read. Topics: Openness to change.</description>
-      <category>Peer-reviewed</category>
-      <category>Openness to change</category>
-      <dc:creator>Justyna Kęczkowska, Marcin Kosmalski, Gabriela A. Henrykowska</dc:creator>
-    </item>
-    <item>
-      <title>Perceived teacher leadership and university students’ AI use: integrating leadership theory and the technology acceptance model</title>
-      <link>https://www.nature.com/articles/s41598-026-83395-5_reference.pdf</link>
-      <guid isPermaLink="false">0e429f1b0552fbd2</guid>
-      <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
-      <description>Peer-reviewed · Scientific Reports · Published Dec 16, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Openness to change</category>
-      <category>AI at work</category>
-      <dc:creator>Jun Cao</dc:creator>
-    </item>
-    <item>
-      <title>A necessary condition analysis of project success: the role of authentic leadership, team psychological safety, and entrepreneurial self-efficacy</title>
-      <link>https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2778125?needAccess=true</link>
-      <guid isPermaLink="false">7ee54241b4460f9e</guid>
-      <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
-      <description>Peer-reviewed · Cogent Business &amp; Management · Published Dec 16, 2026 · Free to read. Topics: Self-efficacy, Leadership and change communication, Psychological safety and culture.</description>
-      <category>Peer-reviewed</category>
-      <category>Self-efficacy</category>
-      <category>Leadership and change communication</category>
-      <category>Psychological safety and culture</category>
-      <dc:creator>Diego Norena-Chávez, Pedro Mendi</dc:creator>
     </item>
   </channel>
 </rss>
