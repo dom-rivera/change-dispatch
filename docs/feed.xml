@@ -6,7 +6,7 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:52:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:52:32 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
@@ -239,7 +239,7 @@
       <link>https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai</link>
       <guid isPermaLink="false">f6b4cd6634bd208b</guid>
       <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Taylor Telford</dc:creator>
@@ -260,7 +260,7 @@
       <link>https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs</link>
       <guid isPermaLink="false">32d0850393166b95</guid>
       <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
+      <description>News · The Guardian (Technology) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Danielle Abril</dc:creator>

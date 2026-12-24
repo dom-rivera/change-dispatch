@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T08:52:17Z",
+ "generated": "2026-12-24T16:52:32Z",
  "count": 745,
  "topics": [
   {
@@ -509,8 +509,8 @@
    "id": "f6b4cd6634bd208b",
    "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
    "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-   "source": "The Guardian (Technology)",
-   "source_id": "guardian-technology",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
    "layer": "news",
    "type": "News",
    "published": "2026-12-22T16:00:07Z",
@@ -605,8 +605,8 @@
    "id": "32d0850393166b95",
    "title": "AI changed work in 2026 – just not how most predicted",
    "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
-   "source": "The Guardian (Work & careers)",
-   "source_id": "guardian-work",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
    "layer": "news",
    "type": "News",
    "published": "2026-12-22T14:33:22Z",
