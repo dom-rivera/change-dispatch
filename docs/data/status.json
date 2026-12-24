@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T02:41:53Z",
+ "generated": "2026-12-24T03:42:58Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -373,7 +373,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-23T23:40:59Z",
+   "newest_item": "2026-12-24T03:00:49Z",
    "stale": false
   },
   {
@@ -385,7 +385,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-24T00:39:29Z",
+   "newest_item": "2026-12-24T03:20:17Z",
    "stale": false
   },
   {
@@ -406,10 +406,10 @@
    "layer": "news",
    "ok": true,
    "found": 20,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-24T02:27:23Z",
+   "newest_item": "2026-12-24T03:21:00Z",
    "stale": false
   },
   {
@@ -441,14 +441,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 10,
+   "found": 19,
    "kept": 0,
    "error": null,
-   "feed_used": "https://www.rappler.com/feed/",
-   "feeds_failed": [
-    "https://www.rappler.com/business/feed/: 403 Client Error: Forbidden for url: https://www.rappler.com/business/feed/"
+   "feed_used": [
+    "https://www.rappler.com/feed/",
+    "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-24T02:42:06Z",
+   "newest_item": "2026-12-24T03:19:31Z",
    "stale": false
   },
   {
@@ -475,7 +475,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-24T10:43:34Z",
+   "newest_item": "2026-12-24T11:39:47Z",
    "stale": false
   },
   {
@@ -483,11 +483,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 1,
+   "found": 5,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-24T01:00:00Z",
+   "newest_item": "2026-12-24T03:22:34Z",
    "stale": false
   },
   {

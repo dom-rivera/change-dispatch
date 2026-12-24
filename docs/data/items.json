@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T02:41:53Z",
- "count": 738,
+ "generated": "2026-12-24T03:42:58Z",
+ "count": 739,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,36 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "ff49a5a1b3ddbfc9",
+   "title": "OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans",
+   "url": "https://www.channelnewsasia.com/business/openai-says-employee-action-contributed-experimental-ai-agents-goals-including-wedding-plans-6735291",
+   "source": "CNA (Business)",
+   "source_id": "cna-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-24T02:27:23Z",
+   "first_seen": "2026-12-24T03:42:58Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai agents",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "CNA",
+    "authors": []
+   }
+  },
   {
    "id": "51dcc3b2bf20ea27",
    "title": "Dole reminds employers of proper wages on Christmas Eve",

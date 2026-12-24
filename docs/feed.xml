@@ -6,13 +6,22 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:41:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:42:58 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>OpenAI says employee action contributed to experimental AI agents' goals, including wedding plans</title>
+      <link>https://www.channelnewsasia.com/business/openai-says-employee-action-contributed-experimental-ai-agents-goals-including-wedding-plans-6735291</link>
+      <guid isPermaLink="false">ff49a5a1b3ddbfc9</guid>
+      <pubDate>Thu, 24 Dec 2026 03:42:58 GMT</pubDate>
+      <description>News · CNA (Business) · Published Dec 24, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+    </item>
     <item>
       <title>SHRM, LinkedIn, Indeed to join White House AI workforce initiative</title>
       <link>https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/</link>
@@ -635,17 +644,6 @@
       <category>Leadership and change communication</category>
       <category>Psychological safety and culture</category>
       <dc:creator>Diego Norena-Chávez, Pedro Mendi</dc:creator>
-    </item>
-    <item>
-      <title>Artificial intelligence anxiety, moral sensitivity, and professional moral courage among nurses: a cross-sectional study</title>
-      <link>https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.2037539/pdf</link>
-      <guid isPermaLink="false">002713966e040276</guid>
-      <pubDate>Thu, 17 Dec 2026 08:27:25 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Medicine · Published Dec 16, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Sandro Costanilla Villareal, Eddieson Pasay an, Richard Balacuit Maestrado, Joyce Batuyog Buta, Bradley Goldie Loo, Wireen Leila Dator</dc:creator>
     </item>
   </channel>
 </rss>
