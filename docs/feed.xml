@@ -6,13 +6,34 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:52:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:37:47 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>DOLE: Christmas Day workers get double pay</title>
+      <link>https://newsinfo.inquirer.net/2363252/dole-christmas-day-workers-get-double-pay</link>
+      <guid isPermaLink="false">abb58e3f562bf2aa</guid>
+      <pubDate>Fri, 25 Dec 2026 02:37:47 GMT</pubDate>
+      <description>News · Inquirer News · Published Dec 25, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>ctulipat</dc:creator>
+    </item>
+    <item>
+      <title>Trump signs memo seeking ways to prevent offshoring of white-collar jobs</title>
+      <link>https://www.gmanetwork.com/news/topstories/world/1013664/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-white-collar-jobs/story/</link>
+      <guid isPermaLink="false">7c7e400480f4af6e</guid>
+      <pubDate>Fri, 25 Dec 2026 02:37:47 GMT</pubDate>
+      <description>News · GMA News · Published Dec 24, 2026 · Free to read. Topics: Organizational change, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Organizational change</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
     <item>
       <title>UK faces biggest drop in real wages since Liz Truss premiership, economists warn</title>
       <link>https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn</link>
@@ -624,25 +645,6 @@
       <category>AI at work</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Den Somera</dc:creator>
-    </item>
-    <item>
-      <title>Why some cyclists run red lights - and what could stop them</title>
-      <link>https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">9fe458a813ed5a58</guid>
-      <pubDate>Fri, 18 Dec 2026 01:30:16 GMT</pubDate>
-      <description>News · BBC News (Business) · Published Dec 18, 2026 · Free to read. Topics: Behavioral economics.</description>
-      <category>News</category>
-      <category>Behavioral economics</category>
-    </item>
-    <item>
-      <title>Higher benefits for people who have paid into system under Burnham’s plan</title>
-      <link>https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan</link>
-      <guid isPermaLink="false">736b0697b28dd714</guid>
-      <pubDate>Fri, 18 Dec 2026 01:30:16 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 17, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Kiran Stacey, Patrick Butler</dc:creator>
     </item>
   </channel>
 </rss>

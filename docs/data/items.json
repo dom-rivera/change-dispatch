@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T16:52:32Z",
- "count": 745,
+ "generated": "2026-12-25T02:37:47Z",
+ "count": 747,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,68 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "abb58e3f562bf2aa",
+   "title": "DOLE: Christmas Day workers get double pay",
+   "url": "https://newsinfo.inquirer.net/2363252/dole-christmas-day-workers-get-double-pay",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-25T09:07:42Z",
+   "first_seen": "2026-12-25T02:37:47Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "ctulipat"
+    ],
+    "container": "Inquirer News"
+   }
+  },
+  {
+   "id": "7c7e400480f4af6e",
+   "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
+   "url": "https://www.gmanetwork.com/news/topstories/world/1013664/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-white-collar-jobs/story/",
+   "source": "GMA News",
+   "source_id": "gma-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-24T18:46:02Z",
+   "first_seen": "2026-12-25T02:37:47Z",
+   "window_days": 7,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "offshoring",
+     "kind": "news",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "GMA News",
+    "authors": []
+   }
+  },
   {
    "id": "cdd0c91531f2be70",
    "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
