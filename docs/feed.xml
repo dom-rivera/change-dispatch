@@ -6,13 +6,76 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:23:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:00:37 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Former head of civil service says he is ‘big into’ power of AI to transform state</title>
+      <link>https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai</link>
+      <guid isPermaLink="false">0581f5f534d5e19b</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:37 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 25, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Rowena Mason Whitehall</dc:creator>
+    </item>
+    <item>
+      <title>Cross-Cultural Adaptation and Preliminary Psychometric Evaluation of the Italian Organizational Readiness for Implementing Change (ORIC) Scale Among Nurses at a Pediatric Hospital</title>
+      <link>https://www.mdpi.com/2076-3271/15/1/11/pdf</link>
+      <guid isPermaLink="false">96d74f7896a2b445</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:37 GMT</pubDate>
+      <description>Peer-reviewed · Medical Sciences · Published Dec 24, 2026 · Free to read. Topics: Change readiness.</description>
+      <category>Peer-reviewed</category>
+      <category>Change readiness</category>
+      <dc:creator>Stefania Veggi, Felice Curcio, Luca Cecchi, Emanuele Buccione, Eleonora Salutini, Alessio Petronici</dc:creator>
+    </item>
+    <item>
+      <title>Organizational justice and quiet quitting among teachers: the mediating roles of occupational self-efficacy and burnout</title>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2058376/pdf</link>
+      <guid isPermaLink="false">8eb89b8bfd573295</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:37 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 24, 2026 · Free to read. Topics: Self-efficacy, Employee well-being, Psychological safety and culture.</description>
+      <category>Peer-reviewed</category>
+      <category>Self-efficacy</category>
+      <category>Employee well-being</category>
+      <category>Psychological safety and culture</category>
+      <dc:creator>Ümit Dilekçi, Mete Sipahioğlu, İlhan Çiçek</dc:creator>
+    </item>
+    <item>
+      <title>Out of sight, out of influence? Digital workplace politics, leadership communication, and employee responses in remote and hybrid work</title>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2031895/pdf</link>
+      <guid isPermaLink="false">7223ae06f708dfe5</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:37 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 24, 2026 · Free to read. Topics: Future of work.</description>
+      <category>Peer-reviewed</category>
+      <category>Future of work</category>
+      <dc:creator>Olusiji Adebola Lasekan, Carla Oliva, Blessy Sarah Mathew</dc:creator>
+    </item>
+    <item>
+      <title>E-procurement, human resource competence, and whistleblowing systems in public procurement fraud prevention: Does transformational leadership matter? Evidence from statistics Indonesia</title>
+      <link>https://journal.uii.ac.id/JAAI/article/view/46990</link>
+      <guid isPermaLink="false">cc1ae3b10beb628f</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:37 GMT</pubDate>
+      <description>Peer-reviewed · Jurnal Akuntansi &amp; Auditing Indonesia · Published Dec 23, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Karno Karno, Sri Ningsih</dc:creator>
+    </item>
+    <item>
+      <title>Augmented Reality and the Transformation of Higher Education: From Classroom Technology Adoption to the Challenges of Equity and Institutional Change—A Systematic Review</title>
+      <link>https://doi.org/10.3390/soc0004691590</link>
+      <guid isPermaLink="false">d9a2bef75e1a90c0</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:37 GMT</pubDate>
+      <description>Peer-reviewed · Societies · Published Dec 22, 2026 · Free to read. Topics: Openness to change.</description>
+      <category>Peer-reviewed</category>
+      <category>Openness to change</category>
+      <dc:creator>Carla Alexandra Yandún Cartagena, Daniel David Sono Toledo, Adriana Elizabeth Aroca-Fárez, Damian Alejandro Vizuete-Galeas, Glenda Vanessa Chiles-Arévalo</dc:creator>
+    </item>
     <item>
       <title>DOLE: Christmas Day workers get double pay</title>
       <link>https://newsinfo.inquirer.net/2363252/dole-christmas-day-workers-get-double-pay</link>
@@ -46,7 +109,7 @@
     </item>
     <item>
       <title>Designing age inclusive telework in Japan: Organizational design for well-being and knowledge sharing</title>
-      <link>https://doi.org/10.1016/j.teler.2026.100399</link>
+      <link>https://www.sciencedirect.com/science/article/pii/S2772503026001106/pdf</link>
       <guid isPermaLink="false">578e253ef55c304e</guid>
       <pubDate>Thu, 24 Dec 2026 08:52:17 GMT</pubDate>
       <description>Peer-reviewed · Telematics and Informatics Reports · Published Dec 24, 2026 · Free to read. Topics: Employee well-being, Future of work.</description>
@@ -324,7 +387,7 @@
       <link>https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns</link>
       <guid isPermaLink="false">040fc71a77668ef8</guid>
       <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
-      <description>News · The Guardian (Work &amp; careers) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
+      <description>News · The Guardian (Technology) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Michael Sainato</dc:creator>
@@ -521,16 +584,6 @@
       <dc:creator>Gene Marks</dc:creator>
     </item>
     <item>
-      <title>Psychological safety and infection control competency among hospital nurses: The roles of ethical sensitivity and infection control organizational culture</title>
-      <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364748&amp;type=printable</link>
-      <guid isPermaLink="false">214352fdf60a8e64</guid>
-      <pubDate>Sat, 19 Dec 2026 15:13:01 GMT</pubDate>
-      <description>Peer-reviewed · PLoS ONE · Published Dec 18, 2026 · Free to read. Topics: Psychological safety and culture.</description>
-      <category>Peer-reviewed</category>
-      <category>Psychological safety and culture</category>
-      <dc:creator>Jisoo Kim, Jinhee Kim</dc:creator>
-    </item>
-    <item>
       <title>Leader identity and changes in leadership self-efficacy during intensive military training</title>
       <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364462&amp;type=printable</link>
       <guid isPermaLink="false">bd2cf3d5a6232c8f</guid>
@@ -539,6 +592,16 @@
       <category>Peer-reviewed</category>
       <category>Self-efficacy</category>
       <dc:creator>Xyle Ku, Seungju Hyun, Jakyung Seo, Yoonyoung Choi, Hyunyup Lee, 김재우</dc:creator>
+    </item>
+    <item>
+      <title>Psychological safety and infection control competency among hospital nurses: The roles of ethical sensitivity and infection control organizational culture</title>
+      <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364748&amp;type=printable</link>
+      <guid isPermaLink="false">214352fdf60a8e64</guid>
+      <pubDate>Sat, 19 Dec 2026 15:13:01 GMT</pubDate>
+      <description>Peer-reviewed · PLoS ONE · Published Dec 18, 2026 · Free to read. Topics: Psychological safety and culture.</description>
+      <category>Peer-reviewed</category>
+      <category>Psychological safety and culture</category>
+      <dc:creator>Jisoo Kim, Jinhee Kim</dc:creator>
     </item>
     <item>
       <title>FROM DIGITAL CAPABILITIES TO HOSPITAL AI READINESS: A SERIAL MEDIATION STUDY</title>
@@ -581,70 +644,6 @@
       <category>News</category>
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free</title>
-      <link>https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work</link>
-      <guid isPermaLink="false">9e98e21252ded6f6</guid>
-      <pubDate>Sat, 19 Dec 2026 01:21:52 GMT</pubDate>
-      <description>News · The Guardian (Business) · Published Dec 18, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Simon Goodley</dc:creator>
-    </item>
-    <item>
-      <title>Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan</title>
-      <link>https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood</link>
-      <guid isPermaLink="false">d52fbafa160ab048</guid>
-      <pubDate>Fri, 18 Dec 2026 15:57:46 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 17, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <dc:creator>Alexandra Topping</dc:creator>
-    </item>
-    <item>
-      <title>When aggregation masks heterogeneity: higher- and lower-order personal values and employee voice in Thailand</title>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1974493/pdf</link>
-      <guid isPermaLink="false">6343c45893f71448</guid>
-      <pubDate>Fri, 18 Dec 2026 15:57:46 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 17, 2026 · Free to read. Topics: Psychological safety and culture, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Psychological safety and culture</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Junnosuke Kurachi</dc:creator>
-    </item>
-    <item>
-      <title>AI-use dependency tendency and career search self-efficacy among Chinese higher education students: cross-sectional indirect associations involving future employment anxiety and generative AI acceptance</title>
-      <link>https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1940785/pdf</link>
-      <guid isPermaLink="false">d1dd51dff659504e</guid>
-      <pubDate>Fri, 18 Dec 2026 15:57:46 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Education · Published Dec 17, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Openness to change</category>
-      <category>AI at work</category>
-      <dc:creator>Zhenghao Zhao</dc:creator>
-    </item>
-    <item>
-      <title>DOSM: Malaysian graduate unemployment falls to 3pc, median monthly pay climbs 5pc to RM4,781</title>
-      <link>https://www.malaymail.com/news/money/2026/12/18/dosm-malaysian-graduate-unemployment-falls-to-3pc-median-monthly-pay-climbs-5pc-to-rm4781/247666</link>
-      <guid isPermaLink="false">3008c48cced406a8</guid>
-      <pubDate>Fri, 18 Dec 2026 08:15:44 GMT</pubDate>
-      <description>News · Malay Mail (Money) · Published Dec 18, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-    </item>
-    <item>
-      <title>[Market Rider] Is the Philippines upskilling workers properly amid AI use?</title>
-      <link>https://www.rappler.com/business/market-rider-is-philippines-upskilling-workers-properly-amid-ai-use/</link>
-      <guid isPermaLink="false">e0d28eb4148afa82</guid>
-      <pubDate>Fri, 18 Dec 2026 02:45:29 GMT</pubDate>
-      <description>News · Rappler · Published Dec 18, 2026 · Free to read. Topics: Future of work, AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Future of work</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Den Somera</dc:creator>
     </item>
   </channel>
 </rss>

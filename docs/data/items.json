@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T03:23:32Z",
- "count": 747,
+ "generated": "2026-12-25T09:00:37Z",
+ "count": 753,
  "topics": [
   {
    "id": "change-readiness",
@@ -101,6 +101,38 @@
    }
   },
   {
+   "id": "0581f5f534d5e19b",
+   "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+   "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-25T05:00:45Z",
+   "first_seen": "2026-12-25T09:00:37Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Rowena Mason Whitehall"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
    "id": "7c7e400480f4af6e",
    "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
    "url": "https://www.gmanetwork.com/news/topstories/world/1013664/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-white-collar-jobs/story/",
@@ -193,9 +225,102 @@
    }
   },
   {
+   "id": "96d74f7896a2b445",
+   "title": "Cross-Cultural Adaptation and Preliminary Psychometric Evaluation of the Italian Organizational Readiness for Implementing Change (ORIC) Scale Among Nurses at a Pediatric Hospital",
+   "url": "https://www.mdpi.com/2076-3271/15/1/11/pdf",
+   "source": "Medical Sciences",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-24T00:00:00Z",
+   "first_seen": "2026-12-25T09:00:37Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "organizational readiness",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Stefania Veggi",
+     "Felice Curcio",
+     "Luca Cecchi",
+     "Emanuele Buccione",
+     "Eleonora Salutini",
+     "Alessio Petronici",
+     "Gianluca Azzellino",
+     "Rosario Caruso",
+     "Biagio Nicolosi"
+    ],
+    "container": "Medical Sciences",
+    "volume": "15",
+    "issue": "1",
+    "first_page": "11",
+    "doi": "https://doi.org/10.3390/medsci0004683620"
+   }
+  },
+  {
+   "id": "8eb89b8bfd573295",
+   "title": "Organizational justice and quiet quitting among teachers: the mediating roles of occupational self-efficacy and burnout",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2058376/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-24T00:00:00Z",
+   "first_seen": "2026-12-25T09:00:37Z",
+   "window_days": 60,
+   "topics": [
+    "self-efficacy",
+    "well-being",
+    "psych-safety"
+   ],
+   "why": {
+    "self-efficacy": {
+     "phrase": "occupational self-efficacy",
+     "kind": "strong",
+     "in_title": true
+    },
+    "well-being": {
+     "phrase": "quiet quitting",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "organizational justice",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ümit Dilekçi",
+     "Mete Sipahioğlu",
+     "İlhan Çiçek"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "2058376",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.2058376"
+   }
+  },
+  {
    "id": "578e253ef55c304e",
    "title": "Designing age inclusive telework in Japan: Organizational design for well-being and knowledge sharing",
-   "url": "https://doi.org/10.1016/j.teler.2026.100399",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2772503026001106/pdf",
    "source": "Telematics and Informatics Reports",
    "source_id": "core-search",
    "layer": "research",
@@ -232,6 +357,43 @@
     "first_page": "100399",
     "last_page": "100399",
     "doi": "https://doi.org/10.1016/j.teler.2026.100399"
+   }
+  },
+  {
+   "id": "7223ae06f708dfe5",
+   "title": "Out of sight, out of influence? Digital workplace politics, leadership communication, and employee responses in remote and hybrid work",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2031895/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-24T00:00:00Z",
+   "first_seen": "2026-12-25T09:00:37Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "hybrid work",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Olusiji Adebola Lasekan",
+     "Carla Oliva",
+     "Blessy Sarah Mathew"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "2031895",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.2031895"
    }
   },
   {
@@ -568,6 +730,43 @@
    }
   },
   {
+   "id": "cc1ae3b10beb628f",
+   "title": "E-procurement, human resource competence, and whistleblowing systems in public procurement fraud prevention: Does transformational leadership matter? Evidence from statistics Indonesia",
+   "url": "https://journal.uii.ac.id/JAAI/article/view/46990",
+   "source": "Jurnal Akuntansi & Auditing Indonesia",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-23T00:00:00Z",
+   "first_seen": "2026-12-25T09:00:37Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Karno Karno",
+     "Sri Ningsih"
+    ],
+    "container": "Jurnal Akuntansi & Auditing Indonesia",
+    "volume": "30",
+    "issue": "2",
+    "first_page": "288",
+    "last_page": "302"
+   }
+  },
+  {
    "id": "f6b4cd6634bd208b",
    "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
    "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
@@ -795,8 +994,8 @@
    "id": "040fc71a77668ef8",
    "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
    "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-   "source": "The Guardian (Work & careers)",
-   "source_id": "guardian-work",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
    "layer": "news",
    "type": "News",
    "published": "2026-12-22T11:00:03Z",
@@ -853,6 +1052,46 @@
      "Greg Rosalsky"
     ],
     "container": "NPR"
+   }
+  },
+  {
+   "id": "d9a2bef75e1a90c0",
+   "title": "Augmented Reality and the Transformation of Higher Education: From Classroom Technology Adoption to the Challenges of Equity and Institutional Change—A Systematic Review",
+   "url": "https://doi.org/10.3390/soc0004691590",
+   "source": "Societies",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-25T09:00:37Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "technology adoption",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Carla Alexandra Yandún Cartagena",
+     "Daniel David Sono Toledo",
+     "Adriana Elizabeth Aroca-Fárez",
+     "Damian Alejandro Vizuete-Galeas",
+     "Glenda Vanessa Chiles-Arévalo"
+    ],
+    "container": "Societies",
+    "volume": "17",
+    "issue": "1",
+    "first_page": "5",
+    "doi": "https://doi.org/10.3390/soc0004691590"
    }
   },
   {
@@ -1940,44 +2179,6 @@
    }
   },
   {
-   "id": "214352fdf60a8e64",
-   "title": "Psychological safety and infection control competency among hospital nurses: The roles of ethical sensitivity and infection control organizational culture",
-   "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364748&type=printable",
-   "source": "PLoS ONE",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-18T00:00:00Z",
-   "first_seen": "2026-12-19T15:13:01Z",
-   "window_days": 60,
-   "topics": [
-    "psych-safety"
-   ],
-   "why": {
-    "psych-safety": {
-     "phrase": "psychological safety",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Jisoo Kim",
-     "Jinhee Kim"
-    ],
-    "container": "PLoS ONE",
-    "volume": "21",
-    "issue": "12",
-    "first_page": "e0364748",
-    "last_page": "e0364748",
-    "doi": "https://doi.org/10.1371/journal.pone.0364748"
-   }
-  },
-  {
    "id": "bd2cf3d5a6232c8f",
    "title": "Leader identity and changes in leadership self-efficacy during intensive military training",
    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364462&type=printable",
@@ -2018,6 +2219,44 @@
     "first_page": "e0364462",
     "last_page": "e0364462",
     "doi": "https://doi.org/10.1371/journal.pone.0364462"
+   }
+  },
+  {
+   "id": "214352fdf60a8e64",
+   "title": "Psychological safety and infection control competency among hospital nurses: The roles of ethical sensitivity and infection control organizational culture",
+   "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364748&type=printable",
+   "source": "PLoS ONE",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-19T15:13:01Z",
+   "window_days": 60,
+   "topics": [
+    "psych-safety"
+   ],
+   "why": {
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Jisoo Kim",
+     "Jinhee Kim"
+    ],
+    "container": "PLoS ONE",
+    "volume": "21",
+    "issue": "12",
+    "first_page": "e0364748",
+    "last_page": "e0364748",
+    "doi": "https://doi.org/10.1371/journal.pone.0364748"
    }
   },
   {
