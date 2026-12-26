@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:39:42Z",
+ "generated": "2026-12-26T15:55:41Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -340,10 +340,10 @@
    "layer": "news",
    "ok": true,
    "found": 19,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "feed_used": "https://www.theguardian.com/business/rss",
-   "newest_item": "2026-12-24T07:00:55Z",
+   "newest_item": "2026-12-26T13:00:23Z",
    "stale": false
   },
   {
@@ -352,10 +352,10 @@
    "layer": "news",
    "ok": true,
    "found": 36,
-   "kept": 2,
+   "kept": 3,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-26T08:08:11Z",
+   "newest_item": "2026-12-26T15:00:25Z",
    "stale": false
   },
   {
@@ -370,7 +370,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-26T08:08:11Z",
+   "newest_item": "2026-12-26T13:00:23Z",
    "stale": false
   },
   {
@@ -382,7 +382,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-26T07:11:56Z",
+   "newest_item": "2026-12-26T13:45:48Z",
    "stale": false
   },
   {
@@ -402,7 +402,7 @@
    "name": "CNA (Business)",
    "layer": "news",
    "ok": true,
-   "found": 16,
+   "found": 11,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
@@ -445,7 +445,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-26T05:51:15Z",
+   "newest_item": "2026-12-26T12:36:48Z",
    "stale": false
   },
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-26T08:33:32Z",
+   "newest_item": "2026-12-26T15:18:55Z",
    "stale": false
   },
   {
@@ -476,13 +476,10 @@
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": true,
-   "found": 2,
+   "ok": false,
+   "found": 0,
    "kept": 0,
-   "error": null,
-   "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-26T07:03:30Z",
-   "stale": false
+   "error": "no entries found (not a valid feed?)"
   },
   {
    "id": "malay-mail",
@@ -493,7 +490,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-26T06:33:00Z",
+   "newest_item": "2026-12-26T09:11:00Z",
    "stale": false
   }
  ]
