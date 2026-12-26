@@ -6,13 +6,68 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:23:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:39:42 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Artificial Intelligence-Based Decision Support Systems for Workplace Mental Health: A Scoping Review</title>
+      <link>https://doi.org/10.63158/journalisi.v8i6.1894</link>
+      <guid isPermaLink="false">b782cd481a9f3d26</guid>
+      <pubDate>Sat, 26 Dec 2026 08:39:42 GMT</pubDate>
+      <description>Peer-reviewed · Journal of Information Systems and Informatics · Published Dec 25, 2026 · Free to read. Topics: Employee well-being, AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Employee well-being</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Sry Dhina Pohan, R. Rizal Isnanto, Maman Somantri, Kartika Sari Dewi</dc:creator>
+    </item>
+    <item>
+      <title>From Principals’ Digital Leadership to Innovative Work Behavior: Mediating Role of Digital Transformation and Moderating Role of Psychological Safety</title>
+      <link>https://doi.org/10.30828/real.2042973</link>
+      <guid isPermaLink="false">7da05086772e942d</guid>
+      <pubDate>Sat, 26 Dec 2026 08:39:42 GMT</pubDate>
+      <description>Peer-reviewed · Research in Educational Administration &amp; Leadership · Published Dec 25, 2026 · Free to read. Topics: Organizational change, Psychological safety and culture.</description>
+      <category>Peer-reviewed</category>
+      <category>Organizational change</category>
+      <category>Psychological safety and culture</category>
+      <dc:creator>Bünyamin AĞALDAY</dc:creator>
+    </item>
+    <item>
+      <title>How Transformational Leadership Predicts Teachers’ Contextual Performance and Job-Related Emotional Exhaustion: The Mediating Role of Resilience</title>
+      <link>https://doi.org/10.30828/real.1965785</link>
+      <guid isPermaLink="false">76dd83b2e3a2bb2c</guid>
+      <pubDate>Sat, 26 Dec 2026 08:39:42 GMT</pubDate>
+      <description>Peer-reviewed · Research in Educational Administration &amp; Leadership · Published Dec 25, 2026 · Free to read. Topics: Leadership and change communication.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <dc:creator>Ümit Dilekçi</dc:creator>
+    </item>
+    <item>
+      <title>Nurses’ Attitudes Toward Artificial Intelligence: The Roles of Perceived Benefits, Perceived Risks, and AI-Related Anxiety</title>
+      <link>https://www.mdpi.com/2039-4403/17/1/8/pdf</link>
+      <guid isPermaLink="false">2fdbeddddf02d8a3</guid>
+      <pubDate>Sat, 26 Dec 2026 08:39:42 GMT</pubDate>
+      <description>Peer-reviewed · Nursing Reports · Published Dec 24, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Openness to change</category>
+      <category>AI at work</category>
+      <dc:creator>Ola Ali Saleh, Gizell Green, Nizar Bitar, Amira Daher, Baheeg Shicha, Jalal Tarabeia</dc:creator>
+    </item>
+    <item>
+      <title>E-procurement, human resource competence, and whistleblowing systems in public procurement fraud prevention: Does transformational leadership matter? Evidence from statistics Indonesia</title>
+      <link>https://journal.uii.ac.id/JAAI/article/download/46990/vol30-no2-art2</link>
+      <guid isPermaLink="false">a600f7ae54eac269</guid>
+      <pubDate>Sat, 26 Dec 2026 08:39:42 GMT</pubDate>
+      <description>Peer-reviewed · Jurnal Akuntansi &amp; Auditing Indonesia · Published Dec 23, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Karno Karno, Sri Ningsih</dc:creator>
+    </item>
     <item>
       <title>Generative Artificial Intelligence Technostress: Predictors and Classification among Indonesian Thesis-Stage Undergraduates</title>
       <link>https://jurnal.polibatam.ac.id/index.php/JAIC/article/download/14353/4162</link>
@@ -67,19 +122,8 @@
       <dc:creator>Olusiji Adebola Lasekan, Carla Oliva, Blessy Sarah Mathew</dc:creator>
     </item>
     <item>
-      <title>E-procurement, human resource competence, and whistleblowing systems in public procurement fraud prevention: Does transformational leadership matter? Evidence from statistics Indonesia</title>
-      <link>https://journal.uii.ac.id/JAAI/article/view/46990</link>
-      <guid isPermaLink="false">cc1ae3b10beb628f</guid>
-      <pubDate>Fri, 25 Dec 2026 09:00:37 GMT</pubDate>
-      <description>Peer-reviewed · Jurnal Akuntansi &amp; Auditing Indonesia · Published Dec 23, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Karno Karno, Sri Ningsih</dc:creator>
-    </item>
-    <item>
       <title>Augmented Reality and the Transformation of Higher Education: From Classroom Technology Adoption to the Challenges of Equity and Institutional Change—A Systematic Review</title>
-      <link>https://doi.org/10.3390/soc0004691590</link>
+      <link>https://www.mdpi.com/2075-4698/17/1/5/pdf</link>
       <guid isPermaLink="false">d9a2bef75e1a90c0</guid>
       <pubDate>Fri, 25 Dec 2026 09:00:37 GMT</pubDate>
       <description>Peer-reviewed · Societies · Published Dec 22, 2026 · Free to read. Topics: Openness to change.</description>
@@ -603,48 +647,6 @@
       <category>Peer-reviewed</category>
       <category>Self-efficacy</category>
       <dc:creator>Xyle Ku, Seungju Hyun, Jakyung Seo, Yoonyoung Choi, Hyunyup Lee, 김재우</dc:creator>
-    </item>
-    <item>
-      <title>Psychological safety and infection control competency among hospital nurses: The roles of ethical sensitivity and infection control organizational culture</title>
-      <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364748&amp;type=printable</link>
-      <guid isPermaLink="false">214352fdf60a8e64</guid>
-      <pubDate>Sat, 19 Dec 2026 15:13:01 GMT</pubDate>
-      <description>Peer-reviewed · PLoS ONE · Published Dec 18, 2026 · Free to read. Topics: Psychological safety and culture.</description>
-      <category>Peer-reviewed</category>
-      <category>Psychological safety and culture</category>
-      <dc:creator>Jisoo Kim, Jinhee Kim</dc:creator>
-    </item>
-    <item>
-      <title>FROM DIGITAL CAPABILITIES TO HOSPITAL AI READINESS: A SERIAL MEDIATION STUDY</title>
-      <link>https://e-journal.unair.ac.id/JAKI/article/download/95536/43487</link>
-      <guid isPermaLink="false">03ab675dfc858c03</guid>
-      <pubDate>Sat, 19 Dec 2026 15:13:01 GMT</pubDate>
-      <description>Peer-reviewed · Jurnal Administrasi Kesehatan Indonesia · Published Dec 17, 2026 · Free to read. Topics: Change readiness, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Change readiness</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Asmuliardi Muluk, Alizar Hasan, Nilda Tri Putri, Jonrinaldi, Ibrahim Kucukkoc</dc:creator>
-    </item>
-    <item>
-      <title>Filipino engineer swaps labor camps for Dubai radio</title>
-      <link>https://www.rappler.com/people/profiles/filipino-engineer-loyd-arago-radio-jock-dubai/</link>
-      <guid isPermaLink="false">b3225a4e51c6e53a</guid>
-      <pubDate>Sat, 19 Dec 2026 07:55:17 GMT</pubDate>
-      <description>News · Rappler · Published Dec 19, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Jojo Dass</dc:creator>
-    </item>
-    <item>
-      <title>4 in 10 US workers say they’re eyeing the door going into 2027</title>
-      <link>https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/</link>
-      <guid isPermaLink="false">87aa6ce568b84ee9</guid>
-      <pubDate>Sat, 19 Dec 2026 01:21:52 GMT</pubDate>
-      <description>News · HR Dive · Published Dec 18, 2026 · Free to read. Topics: Employee well-being.</description>
-      <category>News</category>
-      <category>Employee well-being</category>
-      <dc:creator>Lara Ewen</dc:creator>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T03:23:09Z",
- "count": 754,
+ "generated": "2026-12-26T08:39:42Z",
+ "count": 758,
  "topics": [
   {
    "id": "change-readiness",
@@ -130,6 +130,132 @@
      "Rowena Mason Whitehall"
     ],
     "container": "The Guardian"
+   }
+  },
+  {
+   "id": "b782cd481a9f3d26",
+   "title": "Artificial Intelligence-Based Decision Support Systems for Workplace Mental Health: A Scoping Review",
+   "url": "https://doi.org/10.63158/journalisi.v8i6.1894",
+   "source": "Journal of Information Systems and Informatics",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-26T08:39:42Z",
+   "window_days": 60,
+   "topics": [
+    "well-being",
+    "ai-at-work"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "workplace mental health",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Sry Dhina Pohan",
+     "R. Rizal Isnanto",
+     "Maman Somantri",
+     "Kartika Sari Dewi"
+    ],
+    "container": "Journal of Information Systems and Informatics",
+    "volume": "8",
+    "issue": "6",
+    "first_page": "7183",
+    "last_page": "7219",
+    "doi": "https://doi.org/10.63158/journalisi.v8i6.1894"
+   }
+  },
+  {
+   "id": "7da05086772e942d",
+   "title": "From Principals’ Digital Leadership to Innovative Work Behavior: Mediating Role of Digital Transformation and Moderating Role of Psychological Safety",
+   "url": "https://doi.org/10.30828/real.2042973",
+   "source": "Research in Educational Administration & Leadership",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-26T08:39:42Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change",
+    "psych-safety"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Bünyamin AĞALDAY"
+    ],
+    "container": "Research in Educational Administration & Leadership",
+    "volume": "11",
+    "issue": "4",
+    "first_page": "1225",
+    "last_page": "1263",
+    "doi": "https://doi.org/10.30828/real.2042973"
+   }
+  },
+  {
+   "id": "76dd83b2e3a2bb2c",
+   "title": "How Transformational Leadership Predicts Teachers’ Contextual Performance and Job-Related Emotional Exhaustion: The Mediating Role of Resilience",
+   "url": "https://doi.org/10.30828/real.1965785",
+   "source": "Research in Educational Administration & Leadership",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-26T08:39:42Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ümit Dilekçi"
+    ],
+    "container": "Research in Educational Administration & Leadership",
+    "volume": "11",
+    "issue": "4",
+    "first_page": "1134",
+    "last_page": "1172",
+    "doi": "https://doi.org/10.30828/real.1965785"
    }
   },
   {
@@ -315,6 +441,53 @@
     "volume": "17",
     "first_page": "2058376",
     "doi": "https://doi.org/10.3389/fpsyg.2026.2058376"
+   }
+  },
+  {
+   "id": "2fdbeddddf02d8a3",
+   "title": "Nurses’ Attitudes Toward Artificial Intelligence: The Roles of Perceived Benefits, Perceived Risks, and AI-Related Anxiety",
+   "url": "https://www.mdpi.com/2039-4403/17/1/8/pdf",
+   "source": "Nursing Reports",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-24T00:00:00Z",
+   "first_seen": "2026-12-26T08:39:42Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change",
+    "ai-at-work"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "attitudes toward artificial intelligence",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ola Ali Saleh",
+     "Gizell Green",
+     "Nizar Bitar",
+     "Amira Daher",
+     "Baheeg Shicha",
+     "Jalal Tarabeia"
+    ],
+    "container": "Nursing Reports",
+    "volume": "17",
+    "issue": "1",
+    "first_page": "8",
+    "doi": "https://doi.org/10.3390/nursrep0004722699"
    }
   },
   {
@@ -730,15 +903,15 @@
    }
   },
   {
-   "id": "cc1ae3b10beb628f",
+   "id": "a600f7ae54eac269",
    "title": "E-procurement, human resource competence, and whistleblowing systems in public procurement fraud prevention: Does transformational leadership matter? Evidence from statistics Indonesia",
-   "url": "https://journal.uii.ac.id/JAAI/article/view/46990",
+   "url": "https://journal.uii.ac.id/JAAI/article/download/46990/vol30-no2-art2",
    "source": "Jurnal Akuntansi & Auditing Indonesia",
    "source_id": "core-search",
    "layer": "research",
    "type": "Peer-reviewed",
    "published": "2026-12-23T00:00:00Z",
-   "first_seen": "2026-12-25T09:00:37Z",
+   "first_seen": "2026-12-26T08:39:42Z",
    "window_days": 60,
    "topics": [
     "leadership"
@@ -1057,7 +1230,7 @@
   {
    "id": "d9a2bef75e1a90c0",
    "title": "Augmented Reality and the Transformation of Higher Education: From Classroom Technology Adoption to the Challenges of Equity and Institutional Change—A Systematic Review",
-   "url": "https://doi.org/10.3390/soc0004691590",
+   "url": "https://www.mdpi.com/2075-4698/17/1/5/pdf",
    "source": "Societies",
    "source_id": "core-search",
    "layer": "research",
@@ -4652,6 +4825,50 @@
    }
   },
   {
+   "id": "478345d80c6a1437",
+   "title": "Occupational Technostress in Healthcare Workers: Magnitude, Dimensions, and Associated Outcomes. A Systematic Review and Meta-Analysis",
+   "url": "https://doi.org/10.1177/24705470261510935",
+   "source": "Chronic Stress",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-12T00:00:00Z",
+   "first_seen": "2026-12-13T10:18:24Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "technostress",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Rodrigo Flores-Palacios",
+     "Sandra Pajares-Centeno",
+     "Víctor Chara-Saenz",
+     "Jorge Lopez-Arce",
+     "Gustavo Martin Vera Mamani",
+     "Yessenia Danidtza Gomez-Aguilar",
+     "Silvana Beatriz Cabana-Yupanqui",
+     "Israel N. Chaparro-Cruz",
+     "Andy Williams Chamoli Falcón"
+    ],
+    "container": "Chronic Stress",
+    "volume": "10",
+    "first_page": "24705470261510935",
+    "last_page": "24705470261510935",
+    "doi": "https://doi.org/10.1177/24705470261510935"
+   }
+  },
+  {
    "id": "3071d364cad4cde2",
    "title": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
    "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551",
@@ -5952,42 +6169,6 @@
    }
   },
   {
-   "id": "910af939321c7720",
-   "title": "Digital transformation and maturity levels of Turkish container ports",
-   "url": "https://www.emerald.com/mabr/article-pdf/doi/10.1108/MABR-10-2025-0108/12031687/mabr-10-2025-0108en.pdf",
-   "source": "Maritime Business Review",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-10T00:00:00Z",
-   "first_seen": "2026-12-09T14:52:51Z",
-   "window_days": 60,
-   "topics": [
-    "organizational-change"
-   ],
-   "why": {
-    "organizational-change": {
-     "phrase": "digital transformation",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Ömer CANBAZ",
-     "Murat YORULMAZ"
-    ],
-    "container": "Maritime Business Review",
-    "first_page": "1",
-    "last_page": "25",
-    "doi": "https://doi.org/10.1108/mabr-10-2025-0108"
-   }
-  },
-  {
    "id": "05b92345c87d7fca",
    "title": "Attitudes toward artificial intelligence among nursing students: Associations with psychological distress and perceptions of the educational environment",
    "url": "https://www.sciencedirect.com/science/article/pii/S0001691826021050/pdf",
@@ -6028,6 +6209,42 @@
     "first_page": "108303",
     "last_page": "108303",
     "doi": "https://doi.org/10.1016/j.actpsy.2026.108303"
+   }
+  },
+  {
+   "id": "910af939321c7720",
+   "title": "Digital transformation and maturity levels of Turkish container ports",
+   "url": "https://www.emerald.com/mabr/article-pdf/doi/10.1108/MABR-10-2025-0108/12031687/mabr-10-2025-0108en.pdf",
+   "source": "Maritime Business Review",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-09T14:52:51Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ömer CANBAZ",
+     "Murat YORULMAZ"
+    ],
+    "container": "Maritime Business Review",
+    "first_page": "1",
+    "last_page": "25",
+    "doi": "https://doi.org/10.1108/mabr-10-2025-0108"
    }
   },
   {
@@ -9507,6 +9724,46 @@
    }
   },
   {
+   "id": "31f5454441d3567d",
+   "title": "Examining the implementation and adaption of a large-scale, multi-site sustainable change initiative in diverse healthcare contexts: protocol for a mixed-methods study of European kidney centres participating as pilot sites in the KitNewCare project",
+   "url": "https://bmjopen.bmj.com/content/bmjopen/16/12/e125606.full.pdf",
+   "source": "BMJ Open",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-02T00:00:00Z",
+   "first_seen": "2026-12-05T18:26:35Z",
+   "window_days": 60,
+   "topics": [
+    "change-management"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "change initiative",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Harriet Attwell",
+     "Marlene Ockander",
+     "Boel Andersson Gäre",
+     "Frances Mortimer"
+    ],
+    "container": "BMJ Open",
+    "volume": "16",
+    "issue": "12",
+    "first_page": "e125606",
+    "last_page": "e125606",
+    "doi": "https://doi.org/10.1136/bmjopen-2026-125606"
+   }
+  },
+  {
    "id": "68f64e5620457c20",
    "title": "Transformational Leadership in Open-Source Software Projects: An Exploratory Two-Case Study",
    "url": "https://www.mdpi.com/2078-2489/17/12/1242/pdf",
@@ -10121,22 +10378,22 @@
    }
   },
   {
-   "id": "31f5454441d3567d",
-   "title": "Examining the implementation and adaption of a large-scale, multi-site sustainable change initiative in diverse healthcare contexts: protocol for a mixed-methods study of European kidney centres participating as pilot sites in the KitNewCare project",
-   "url": "https://bmjopen.bmj.com/content/bmjopen/16/12/e125606.full.pdf",
-   "source": "BMJ Open",
+   "id": "adde126244c3e9f4",
+   "title": "Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary",
+   "url": "https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481",
+   "source": "Society and Economy",
    "source_id": "core-search",
    "layer": "research",
    "type": "Peer-reviewed",
    "published": "2026-12-01T00:00:00Z",
-   "first_seen": "2026-12-05T18:26:35Z",
+   "first_seen": "2026-12-02T17:29:07Z",
    "window_days": 60,
    "topics": [
-    "change-management"
+    "future-of-work"
    ],
    "why": {
-    "change-management": {
-     "phrase": "change initiative",
+    "future-of-work": {
+     "phrase": "hybrid work",
      "kind": "strong",
      "in_title": true
     }
@@ -10147,61 +10404,13 @@
    "cite": {
     "kind": "journal",
     "authors": [
-     "Harriet Attwell",
-     "Marlene Ockander",
-     "Boel Andersson Gäre",
-     "Frances Mortimer"
+     "Levente Molnár",
+     "Zsuzsanna Eszter Tóth"
     ],
-    "container": "BMJ Open",
-    "volume": "16",
-    "issue": "12",
-    "first_page": "e125606",
-    "last_page": "e125606",
-    "doi": "https://doi.org/10.1136/bmjopen-2026-125606"
-   }
-  },
-  {
-   "id": "478345d80c6a1437",
-   "title": "Occupational Technostress in Healthcare Workers: Magnitude, Dimensions, and Associated Outcomes. A Systematic Review and Meta-Analysis",
-   "url": "https://doi.org/10.1177/24705470261510935",
-   "source": "Chronic Stress",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-01T00:00:00Z",
-   "first_seen": "2026-12-13T10:18:24Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "technostress",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Rodrigo Flores-Palacios",
-     "Sandra Pajares-Centeno",
-     "Víctor Chara-Saenz",
-     "Jorge Lopez-Arce",
-     "Gustavo Martin Vera Mamani",
-     "Yessenia Danidtza Gomez-Aguilar",
-     "Silvana Beatriz Cabana-Yupanqui",
-     "Israel N. Chaparro-Cruz",
-     "Andy Williams Chamoli Falcón"
-    ],
-    "container": "Chronic Stress",
-    "volume": "10",
-    "first_page": "24705470261510935",
-    "last_page": "24705470261510935",
-    "doi": "https://doi.org/10.1177/24705470261510935"
+    "container": "Society and Economy",
+    "first_page": "1",
+    "last_page": "32",
+    "doi": "https://doi.org/10.14267/1588970x.2026.033"
    }
   },
   {
@@ -10241,42 +10450,6 @@
     "first_page": "453",
     "last_page": "465",
     "doi": "https://doi.org/10.1037/tmb0000226"
-   }
-  },
-  {
-   "id": "adde126244c3e9f4",
-   "title": "Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary",
-   "url": "https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481",
-   "source": "Society and Economy",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-01T00:00:00Z",
-   "first_seen": "2026-12-02T17:29:07Z",
-   "window_days": 60,
-   "topics": [
-    "future-of-work"
-   ],
-   "why": {
-    "future-of-work": {
-     "phrase": "hybrid work",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Levente Molnár",
-     "Zsuzsanna Eszter Tóth"
-    ],
-    "container": "Society and Economy",
-    "first_page": "1",
-    "last_page": "32",
-    "doi": "https://doi.org/10.14267/1588970x.2026.033"
    }
   },
   {
@@ -16136,6 +16309,47 @@
    }
   },
   {
+   "id": "450deb1b8ee3bcca",
+   "title": "Cognition and Attitudes of Young and Middle-Aged Teachers Towards AI in Medical Education: A Cross-Sectional Study",
+   "url": "https://doi.org/10.1177/23821205261506802",
+   "source": "Journal of Medical Education and Curricular Development",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-18T00:00:00Z",
+   "first_seen": "2026-11-19T18:41:48Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Yao Wang",
+     "Gaojie Liu",
+     "Y. Luo",
+     "Lili Zhang",
+     "Jie Long",
+     "Hongjun Ba"
+    ],
+    "container": "Journal of Medical Education and Curricular Development",
+    "volume": "13",
+    "first_page": "23821205261506802",
+    "last_page": "23821205261506802",
+    "doi": "https://doi.org/10.1177/23821205261506802"
+   }
+  },
+  {
    "id": "0ec5da32fcbcb5ed",
    "title": "From technostress to team resilience: Artificial intelligence, health information technology, and clinician burnout",
    "url": "https://www.sciencedirect.com/science/article/pii/S2667321526002064/pdf",
@@ -19647,6 +19861,43 @@
    }
   },
   {
+   "id": "e7e4e9d4e0e888fc",
+   "title": "Hybrid work and employee performance of generation Z: A moderated mediated investigation",
+   "url": "https://journals.sagepub.com/doi/pdf/10.1177/18479790261506567",
+   "source": "International Journal of Engineering Business Management",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-10T00:00:00Z",
+   "first_seen": "2026-11-11T17:28:55Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "hybrid work",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Dung Viet Mai",
+     "Thang Nguyen Ngoc",
+     "Hakile Resulbegoviq",
+     "Mirjana Pejić Bach"
+    ],
+    "container": "International Journal of Engineering Business Management",
+    "volume": "18",
+    "doi": "https://doi.org/10.1177/18479790261506567"
+   }
+  },
+  {
    "id": "a50e6315a7fa6705",
    "title": "The relationship between surgical nurses’ attitude towards artificial intelligence and artificial intelligence dependence: a cross-sectional study",
    "url": "https://doi.org/10.1186/s12912-026-05638-0",
@@ -21730,84 +21981,6 @@
     "issue": "6",
     "first_page": "e70944",
     "doi": "https://doi.org/10.1111/hex.70944"
-   }
-  },
-  {
-   "id": "450deb1b8ee3bcca",
-   "title": "Cognition and Attitudes of Young and Middle-Aged Teachers Towards AI in Medical Education: A Cross-Sectional Study",
-   "url": "https://doi.org/10.1177/23821205261506802",
-   "source": "Journal of Medical Education and Curricular Development",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-01T00:00:00Z",
-   "first_seen": "2026-11-19T18:41:48Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Yao Wang",
-     "Gaojie Liu",
-     "Y. Luo",
-     "Lili Zhang",
-     "Jie Long",
-     "Hongjun Ba"
-    ],
-    "container": "Journal of Medical Education and Curricular Development",
-    "volume": "13",
-    "first_page": "23821205261506802",
-    "last_page": "23821205261506802",
-    "doi": "https://doi.org/10.1177/23821205261506802"
-   }
-  },
-  {
-   "id": "e7e4e9d4e0e888fc",
-   "title": "Hybrid work and employee performance of generation Z: A moderated mediated investigation",
-   "url": "https://journals.sagepub.com/doi/pdf/10.1177/18479790261506567",
-   "source": "International Journal of Engineering Business Management",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-01T00:00:00Z",
-   "first_seen": "2026-11-11T17:28:55Z",
-   "window_days": 60,
-   "topics": [
-    "future-of-work"
-   ],
-   "why": {
-    "future-of-work": {
-     "phrase": "hybrid work",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Dung Viet Mai",
-     "Thang Nguyen Ngoc",
-     "Hakile Resulbegoviq",
-     "Mirjana Pejić Bach"
-    ],
-    "container": "International Journal of Engineering Business Management",
-    "volume": "18",
-    "doi": "https://doi.org/10.1177/18479790261506567"
    }
   },
   {

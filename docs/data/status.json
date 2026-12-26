@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T03:23:09Z",
+ "generated": "2026-12-26T08:39:42Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -80,7 +80,7 @@
    "diagnostic": {
     "recent_any_type": 7,
     "recent_free": 0,
-    "latest_in_openalex": "2026-12-01"
+    "latest_in_openalex": "2026-12-22"
    }
   },
   {
@@ -156,8 +156,8 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 283,
-   "kept": 94,
+   "found": 284,
+   "kept": 96,
    "error": null,
    "results_per_phrase": {
     "readiness for change": 24,
@@ -190,9 +190,9 @@
     "job redesign": 0,
     "nudge": 25,
     "status quo bias": 3,
-    "loss aversion": 23
+    "loss aversion": 24
    },
-   "dropped_low_h_index": 153,
+   "dropped_low_h_index": 155,
    "min_h_index": 30,
    "newest_item": "2027-01-01T00:00:00Z",
    "stale": false
@@ -202,7 +202,7 @@
    "name": "Philippine research search",
    "layer": "research",
    "ok": true,
-   "found": 65,
+   "found": 67,
    "kept": 7,
    "error": null,
    "results_per_phrase": {
@@ -218,9 +218,9 @@
     "self-efficacy": 11,
     "change": 25
    },
-   "dropped_low_h_index": 58,
+   "dropped_low_h_index": 57,
    "min_h_index": 30,
-   "newest_item": "2026-12-23T00:00:00Z",
+   "newest_item": "2026-12-25T00:00:00Z",
    "stale": false
   },
   {
@@ -310,7 +310,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-25T16:00:00Z",
+   "newest_item": "2026-12-26T04:02:00Z",
    "stale": false
   },
   {
@@ -355,7 +355,7 @@
    "kept": 2,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-25T15:10:36Z",
+   "newest_item": "2026-12-26T08:08:11Z",
    "stale": false
   },
   {
@@ -370,7 +370,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-25T17:30:01Z",
+   "newest_item": "2026-12-26T08:08:11Z",
    "stale": false
   },
   {
@@ -382,7 +382,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-25T14:01:20Z",
+   "newest_item": "2026-12-26T07:11:56Z",
    "stale": false
   },
   {
@@ -402,7 +402,7 @@
    "name": "CNA (Business)",
    "layer": "news",
    "ok": true,
-   "found": 20,
+   "found": 16,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
@@ -445,7 +445,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-26T02:42:40Z",
+   "newest_item": "2026-12-26T05:51:15Z",
    "stale": false
   },
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-26T02:04:33Z",
+   "newest_item": "2026-12-26T08:33:32Z",
    "stale": false
   },
   {
@@ -477,11 +477,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 1,
+   "found": 2,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-26T01:00:00Z",
+   "newest_item": "2026-12-26T07:03:30Z",
    "stale": false
   },
   {
@@ -493,7 +493,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-26T01:36:00Z",
+   "newest_item": "2026-12-26T06:33:00Z",
    "stale": false
   }
  ]
