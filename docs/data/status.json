@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:53:13Z",
+ "generated": "2026-12-26T02:22:26Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -59,7 +59,7 @@
    "name": "Journal of Applied Psychology",
    "layer": "research",
    "ok": true,
-   "found": 12,
+   "found": 11,
    "kept": 0,
    "error": null,
    "openalex_source": "https://openalex.org/S166002381",
@@ -78,7 +78,7 @@
    "openalex_source": "https://openalex.org/S174197836",
    "journal_matched": "Asian Journal Of Social Psychology",
    "diagnostic": {
-    "recent_any_type": 8,
+    "recent_any_type": 7,
     "recent_free": 0,
     "latest_in_openalex": "2026-12-01"
    }
@@ -173,7 +173,7 @@
     "change cynicism": 0,
     "organizational change": 25,
     "change management": 25,
-    "change fatigue": 9,
+    "change fatigue": 8,
     "psychological safety": 25,
     "technostress": 25,
     "AI adoption employees": 0,
@@ -192,7 +192,7 @@
     "status quo bias": 3,
     "loss aversion": 23
    },
-   "dropped_low_h_index": 154,
+   "dropped_low_h_index": 153,
    "min_h_index": 30,
    "newest_item": "2027-01-01T00:00:00Z",
    "stale": false
@@ -228,7 +228,7 @@
    "name": "PsyArXiv",
    "layer": "preprint",
    "ok": true,
-   "found": 361,
+   "found": 325,
    "kept": 2,
    "error": null,
    "newest_item": "2026-12-03T16:46:28Z",
@@ -329,13 +329,10 @@
    "id": "inquirer-business",
    "name": "Inquirer Business",
    "layer": "news",
-   "ok": true,
-   "found": 40,
+   "ok": false,
+   "found": 0,
    "kept": 0,
-   "error": null,
-   "feed_used": "https://business.inquirer.net/feed",
-   "newest_item": "2026-12-25T04:50:00Z",
-   "stale": false
+   "error": "https://business.inquirer.net/feed: 403 Client Error: Forbidden for url: https://business.inquirer.net/feed"
   },
   {
    "id": "guardian-business",
@@ -373,7 +370,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-25T15:10:36Z",
+   "newest_item": "2026-12-25T17:30:01Z",
    "stale": false
   },
   {
@@ -385,7 +382,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-25T08:19:46Z",
+   "newest_item": "2026-12-25T14:01:20Z",
    "stale": false
   },
   {
@@ -397,7 +394,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://feeds.npr.org/1006/rss.xml",
-   "newest_item": "2026-12-25T12:00:00Z",
+   "newest_item": "2026-12-26T00:01:13Z",
    "stale": false
   },
   {
@@ -409,7 +406,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-25T16:34:33Z",
+   "newest_item": "2026-12-26T00:13:00Z",
    "stale": false
   },
   {
@@ -448,7 +445,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-25T13:52:26Z",
+   "newest_item": "2026-12-26T01:50:36Z",
    "stale": false
   },
   {
@@ -463,29 +460,29 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-25T16:21:49Z",
+   "newest_item": "2026-12-26T02:04:33Z",
    "stale": false
   },
   {
    "id": "inquirer-news",
    "name": "Inquirer News",
    "layer": "news",
-   "ok": true,
-   "found": 40,
+   "ok": false,
+   "found": 0,
    "kept": 0,
-   "error": null,
-   "feed_used": "https://newsinfo.inquirer.net/feed",
-   "newest_item": "2026-12-25T22:20:18Z",
-   "stale": false
+   "error": "https://newsinfo.inquirer.net/feed: 403 Client Error: Forbidden for url: https://newsinfo.inquirer.net/feed"
   },
   {
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 1,
    "kept": 0,
-   "error": "no entries found (not a valid feed?)"
+   "error": null,
+   "feed_used": "https://www.sunstar.com.ph/feed",
+   "newest_item": "2026-12-26T01:00:00Z",
+   "stale": false
   },
   {
    "id": "malay-mail",
@@ -496,7 +493,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-25T10:23:00Z",
+   "newest_item": "2026-12-26T01:36:00Z",
    "stale": false
   }
  ]

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T16:53:13Z",
- "count": 753,
+ "generated": "2026-12-26T02:22:26Z",
+ "count": 754,
  "topics": [
   {
    "id": "change-readiness",
@@ -7682,6 +7682,44 @@
     "first_page": "838",
     "last_page": "852",
     "doi": "https://doi.org/10.31538/ndhq.v11i3.460"
+   }
+  },
+  {
+   "id": "c04d78a16e324954",
+   "title": "Generative Artificial Intelligence Technostress: Predictors and Classification among Indonesian Thesis-Stage Undergraduates",
+   "url": "https://jurnal.polibatam.ac.id/index.php/JAIC/article/download/14353/4162",
+   "source": "Journal of Applied Informatics and Computing",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-26T02:22:26Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "technostress",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Rayna Shera Chang",
+     "Kartika Gianina Tileng"
+    ],
+    "container": "Journal of Applied Informatics and Computing",
+    "volume": "10",
+    "issue": "6",
+    "first_page": "5891",
+    "last_page": "5902",
+    "doi": "https://doi.org/10.30871/jaic.v10i6.14353"
    }
   },
   {

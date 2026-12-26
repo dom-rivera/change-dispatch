@@ -6,13 +6,24 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:53:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:22:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Generative Artificial Intelligence Technostress: Predictors and Classification among Indonesian Thesis-Stage Undergraduates</title>
+      <link>https://jurnal.polibatam.ac.id/index.php/JAIC/article/download/14353/4162</link>
+      <guid isPermaLink="false">c04d78a16e324954</guid>
+      <pubDate>Sat, 26 Dec 2026 02:22:26 GMT</pubDate>
+      <description>Peer-reviewed · Journal of Applied Informatics and Computing · Published Dec 7, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Rayna Shera Chang, Kartika Gianina Tileng</dc:creator>
+    </item>
     <item>
       <title>Former head of civil service says he is ‘big into’ power of AI to transform state</title>
       <link>https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai</link>
@@ -634,16 +645,6 @@
       <category>News</category>
       <category>Employee well-being</category>
       <dc:creator>Lara Ewen</dc:creator>
-    </item>
-    <item>
-      <title>IEE inaugurates new training facility to strengthen Filipino workforce</title>
-      <link>https://www.philstar.com/business/2026/12/19/2577704/iee-inaugurates-new-training-facility-strengthen-filipino-workforce</link>
-      <guid isPermaLink="false">719db58d94ba1e5b</guid>
-      <pubDate>Sat, 19 Dec 2026 01:21:52 GMT</pubDate>
-      <description>News · Philstar Business · Published Dec 18, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
     </item>
   </channel>
 </rss>
