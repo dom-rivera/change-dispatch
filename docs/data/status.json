@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T01:36:03Z",
+ "generated": "2026-12-27T02:52:11Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-27T01:24:36Z",
+   "newest_item": "2026-12-27T02:05:33Z",
    "stale": false
   },
   {
