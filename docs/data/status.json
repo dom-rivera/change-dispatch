@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:55:41Z",
+ "generated": "2026-12-27T01:36:03Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "layer": "research",
    "ok": true,
    "found": 2,
-   "kept": 2,
+   "kept": 1,
    "error": null,
    "openalex_source": "https://openalex.org/S38613568",
    "journal_matched": "Journal of Change Management",
@@ -104,7 +104,7 @@
    "name": "Frontiers in Organizational Psychology",
    "layer": "research",
    "ok": true,
-   "found": 17,
+   "found": 16,
    "kept": 5,
    "error": null,
    "openalex_source": "https://openalex.org/S4387291118",
@@ -156,7 +156,7 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 284,
+   "found": 282,
    "kept": 96,
    "error": null,
    "results_per_phrase": {
@@ -184,8 +184,8 @@
     "transformational leadership": 25,
     "leadership development": 25,
     "remote work": 25,
-    "hybrid work": 24,
-    "reskilling": 18,
+    "hybrid work": 23,
+    "reskilling": 17,
     "upskilling": 25,
     "job redesign": 0,
     "nudge": 25,
@@ -228,7 +228,7 @@
    "name": "PsyArXiv",
    "layer": "preprint",
    "ok": true,
-   "found": 325,
+   "found": 322,
    "kept": 2,
    "error": null,
    "newest_item": "2026-12-03T16:46:28Z",
@@ -310,7 +310,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-26T04:02:00Z",
+   "newest_item": "2026-12-26T16:00:00Z",
    "stale": false
   },
   {
@@ -355,7 +355,7 @@
    "kept": 3,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-26T15:00:25Z",
+   "newest_item": "2026-12-26T16:00:26Z",
    "stale": false
   },
   {
@@ -370,7 +370,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-26T13:00:23Z",
+   "newest_item": "2026-12-26T16:00:26Z",
    "stale": false
   },
   {
@@ -382,7 +382,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-26T13:45:48Z",
+   "newest_item": "2026-12-26T18:08:04Z",
    "stale": false
   },
   {
@@ -402,11 +402,11 @@
    "name": "CNA (Business)",
    "layer": "news",
    "ok": true,
-   "found": 11,
+   "found": 9,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-26T00:13:00Z",
+   "newest_item": "2026-12-27T00:12:14Z",
    "stale": false
   },
   {
@@ -445,7 +445,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-26T12:36:48Z",
+   "newest_item": "2026-12-27T01:15:00Z",
    "stale": false
   },
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-26T15:18:55Z",
+   "newest_item": "2026-12-27T01:24:36Z",
    "stale": false
   },
   {
@@ -476,10 +476,13 @@
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 36,
    "kept": 0,
-   "error": "no entries found (not a valid feed?)"
+   "error": null,
+   "feed_used": "https://www.sunstar.com.ph/feed",
+   "newest_item": "2026-12-27T01:00:00Z",
+   "stale": false
   },
   {
    "id": "malay-mail",

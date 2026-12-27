@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:55:41Z",
+ "generated": "2026-12-27T01:36:03Z",
  "count": 758,
  "topics": [
   {
@@ -22727,6 +22727,39 @@
    }
   },
   {
+   "id": "0d7e6c8a1ff1ad1b",
+   "title": "Quiet coping and mental health disclosure among university employees in the Philippines",
+   "url": "https://www.nature.com/articles/s41598-026-74347-0_reference.pdf",
+   "source": "Scientific Reports",
+   "source_id": "ph-research",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-10-28T00:00:00Z",
+   "first_seen": "2026-11-10T05:10:30Z",
+   "window_days": 90,
+   "topics": [
+    "well-being"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "mental health",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Brix Mirote"
+    ],
+    "container": "Scientific Reports",
+    "doi": "https://doi.org/10.1038/s41598-026-74347-0"
+   }
+  },
+  {
    "id": "be2d5ad5e86caa24",
    "title": "An Accountability Matrix for Organizational Change: Navigating Transitions from Individual Blame to Organizational Learning in the Swedish Police",
    "url": "https://www.tandfonline.com/doi/pdf/10.1080/14697017.2026.2742144?needAccess=true",
@@ -22759,39 +22792,6 @@
     "first_page": "1",
     "last_page": "23",
     "doi": "https://doi.org/10.1080/14697017.2026.2742144"
-   }
-  },
-  {
-   "id": "0d7e6c8a1ff1ad1b",
-   "title": "Quiet coping and mental health disclosure among university employees in the Philippines",
-   "url": "https://www.nature.com/articles/s41598-026-74347-0_reference.pdf",
-   "source": "Scientific Reports",
-   "source_id": "ph-research",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-10-28T00:00:00Z",
-   "first_seen": "2026-11-10T05:10:30Z",
-   "window_days": 90,
-   "topics": [
-    "well-being"
-   ],
-   "why": {
-    "well-being": {
-     "phrase": "mental health",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Brix Mirote"
-    ],
-    "container": "Scientific Reports",
-    "doi": "https://doi.org/10.1038/s41598-026-74347-0"
    }
   },
   {
