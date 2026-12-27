@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T02:52:11Z",
- "count": 758,
+ "generated": "2026-12-27T08:50:09Z",
+ "count": 759,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,41 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "327b3ef0cef95ab8",
+   "title": "Navigating Dialectical Tensions During Radical Organizational Change",
+   "url": "https://journals.sagepub.com/doi/pdf/10.1177/00218863261516489?download=true",
+   "source": "Journal of Applied Behavioral Science",
+   "source_id": "jabs",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-26T00:00:00Z",
+   "first_seen": "2026-12-27T08:50:09Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "organizational change",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "J.M. Bartunek",
+     "A. Hajro",
+     "C.B. Gibson"
+    ],
+    "container": "The Journal of Applied Behavioral Science",
+    "doi": "https://doi.org/10.1177/00218863261516489"
+   }
+  },
   {
    "id": "abb58e3f562bf2aa",
    "title": "DOLE: Christmas Day workers get double pay",
@@ -4790,41 +4825,6 @@
    }
   },
   {
-   "id": "cc310db648c401ee",
-   "title": "Digital Transformation in Islamic Education: Reconstructing Data-Driven Governance Based on Islamic Values and the SDGs",
-   "url": "https://doi.org/10.17613/14ajg-zcc42",
-   "source": "Profetika: Jurnal Studi Islam",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-12T00:00:00Z",
-   "first_seen": "2026-12-17T08:27:25Z",
-   "window_days": 60,
-   "topics": [
-    "organizational-change"
-   ],
-   "why": {
-    "organizational-change": {
-     "phrase": "digital transformation",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Edy Muslimin",
-     "Achmad Husaen Sastra Negara",
-     "Baidar Mohammed Mohammed Hasan"
-    ],
-    "container": "Profetika: Jurnal Studi Islam",
-    "doi": "https://doi.org/10.17613/p0kpd-8zn13"
-   }
-  },
-  {
    "id": "478345d80c6a1437",
    "title": "Occupational Technostress in Healthcare Workers: Magnitude, Dimensions, and Associated Outcomes. A Systematic Review and Meta-Analysis",
    "url": "https://doi.org/10.1177/24705470261510935",
@@ -4866,6 +4866,41 @@
     "first_page": "24705470261510935",
     "last_page": "24705470261510935",
     "doi": "https://doi.org/10.1177/24705470261510935"
+   }
+  },
+  {
+   "id": "cc310db648c401ee",
+   "title": "Digital Transformation in Islamic Education: Reconstructing Data-Driven Governance Based on Islamic Values and the SDGs",
+   "url": "https://doi.org/10.17613/14ajg-zcc42",
+   "source": "Profetika: Jurnal Studi Islam",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-12T00:00:00Z",
+   "first_seen": "2026-12-17T08:27:25Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Edy Muslimin",
+     "Achmad Husaen Sastra Negara",
+     "Baidar Mohammed Mohammed Hasan"
+    ],
+    "container": "Profetika: Jurnal Studi Islam",
+    "doi": "https://doi.org/10.17613/p0kpd-8zn13"
    }
   },
   {
@@ -16272,43 +16307,6 @@
    }
   },
   {
-   "id": "a192cfdc00d79970",
-   "title": "Digital responsibility convergence and technostress among Chinese homeroom teachers: a qualitative study",
-   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1988832/pdf",
-   "source": "Frontiers in Psychology",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-18T00:00:00Z",
-   "first_seen": "2026-11-19T18:41:48Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "technostress",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Xinghua Li",
-     "Chong Wang"
-    ],
-    "container": "Frontiers in Psychology",
-    "volume": "17",
-    "first_page": "1988832",
-    "last_page": "1988832",
-    "doi": "https://doi.org/10.3389/fpsyg.2026.1988832"
-   }
-  },
-  {
    "id": "450deb1b8ee3bcca",
    "title": "Cognition and Attitudes of Young and Middle-Aged Teachers Towards AI in Medical Education: A Cross-Sectional Study",
    "url": "https://doi.org/10.1177/23821205261506802",
@@ -16347,6 +16345,43 @@
     "first_page": "23821205261506802",
     "last_page": "23821205261506802",
     "doi": "https://doi.org/10.1177/23821205261506802"
+   }
+  },
+  {
+   "id": "a192cfdc00d79970",
+   "title": "Digital responsibility convergence and technostress among Chinese homeroom teachers: a qualitative study",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1988832/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-18T00:00:00Z",
+   "first_seen": "2026-11-19T18:41:48Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "technostress",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Xinghua Li",
+     "Chong Wang"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "1988832",
+    "last_page": "1988832",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1988832"
    }
   },
   {

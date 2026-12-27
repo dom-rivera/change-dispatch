@@ -6,13 +6,23 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:52:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:50:09 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Navigating Dialectical Tensions During Radical Organizational Change</title>
+      <link>https://journals.sagepub.com/doi/pdf/10.1177/00218863261516489?download=true</link>
+      <guid isPermaLink="false">327b3ef0cef95ab8</guid>
+      <pubDate>Sun, 27 Dec 2026 08:50:09 GMT</pubDate>
+      <description>Peer-reviewed · Journal of Applied Behavioral Science · Published Dec 26, 2026 · Free to read. Topics: Organizational change.</description>
+      <category>Peer-reviewed</category>
+      <category>Organizational change</category>
+      <dc:creator>J.M. Bartunek, A. Hajro, C.B. Gibson</dc:creator>
+    </item>
     <item>
       <title>Artificial Intelligence-Based Decision Support Systems for Workplace Mental Health: A Scoping Review</title>
       <link>https://doi.org/10.63158/journalisi.v8i6.1894</link>
@@ -637,16 +647,6 @@
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Gene Marks</dc:creator>
-    </item>
-    <item>
-      <title>Leader identity and changes in leadership self-efficacy during intensive military training</title>
-      <link>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364462&amp;type=printable</link>
-      <guid isPermaLink="false">bd2cf3d5a6232c8f</guid>
-      <pubDate>Sat, 19 Dec 2026 15:13:01 GMT</pubDate>
-      <description>Peer-reviewed · PLoS ONE · Published Dec 18, 2026 · Free to read. Topics: Self-efficacy.</description>
-      <category>Peer-reviewed</category>
-      <category>Self-efficacy</category>
-      <dc:creator>Xyle Ku, Seungju Hyun, Jakyung Seo, Yoonyoung Choi, Hyunyup Lee, 김재우</dc:creator>
     </item>
   </channel>
 </rss>
