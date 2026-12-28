@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T09:49:58Z",
- "count": 759,
+ "generated": "2026-12-28T20:22:45Z",
+ "count": 763,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,132 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "6900d5b1babdf396",
+   "title": "BSP rolls out support for rural bank mergers",
+   "url": "https://www.philstar.com/business/2026/12/29/2579638/bsp-rolls-out-support-rural-bank-mergers",
+   "source": "Philstar Business",
+   "source_id": "philstar-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-28T16:00:00Z",
+   "first_seen": "2026-12-28T20:22:45Z",
+   "window_days": 7,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "mergers and acquisitions",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Keisha Ta-Asan"
+    ],
+    "container": "Philstar Business"
+   }
+  },
+  {
+   "id": "189f2ddb6334428f",
+   "title": "What are the pay rules for Dec. 30 and Dec. 31, 2026 and Jan. 1, 2027?",
+   "url": "https://www.gmanetwork.com/news/money/economy/1013949/what-are-the-pay-rules-for-dec-30-and-dec-31-2026-and-jan-1-2027/story/",
+   "source": "GMA News",
+   "source_id": "gma-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-28T13:29:34Z",
+   "first_seen": "2026-12-28T20:22:45Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "GMA News",
+    "authors": []
+   }
+  },
+  {
+   "id": "8f57400b309a357a",
+   "title": "DoLE settles Coca-Cola labor dispute in Pampanga",
+   "url": "https://bworldonline.com/the-nation/2026/12/28/803600/dole-settles-coca-cola-labor-dispute-in-pampanga/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-28T13:07:43Z",
+   "first_seen": "2026-12-28T20:22:45Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "08d82f4717845621",
+   "title": "AirAsia pilots vote in favor of strike over planned job cuts",
+   "url": "https://bworldonline.com/corporate/2026/12/28/803580/airasia-pilots-vote-in-favor-of-strike-over-planned-job-cuts/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-28T12:56:37Z",
+   "first_seen": "2026-12-28T20:22:45Z",
+   "window_days": 7,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "job cuts",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
   {
    "id": "327b3ef0cef95ab8",
    "title": "Navigating Dialectical Tensions During Radical Organizational Change",
