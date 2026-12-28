@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T16:40:05Z",
+ "generated": "2026-12-28T02:11:30Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "name": "Journal of Change Management",
    "layer": "research",
    "ok": true,
-   "found": 2,
+   "found": 1,
    "kept": 1,
    "error": null,
    "openalex_source": "https://openalex.org/S38613568",
@@ -228,7 +228,7 @@
    "name": "PsyArXiv",
    "layer": "preprint",
    "ok": true,
-   "found": 322,
+   "found": 240,
    "kept": 2,
    "error": null,
    "newest_item": "2026-12-03T16:46:28Z",
@@ -322,7 +322,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-27T16:05:53Z",
+   "newest_item": "2026-12-28T01:35:17Z",
    "stale": false
   },
   {
@@ -370,7 +370,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-27T16:03:10Z",
+   "newest_item": "2026-12-28T00:39:46Z",
    "stale": false
   },
   {
@@ -378,11 +378,11 @@
    "name": "BBC News (Business)",
    "layer": "news",
    "ok": true,
-   "found": 50,
+   "found": 49,
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-27T14:00:47Z",
+   "newest_item": "2026-12-28T00:45:30Z",
    "stale": false
   },
   {
@@ -402,11 +402,11 @@
    "name": "CNA (Business)",
    "layer": "news",
    "ok": true,
-   "found": 8,
+   "found": 14,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-27T15:38:30Z",
+   "newest_item": "2026-12-28T02:06:12Z",
    "stale": false
   },
   {
@@ -445,7 +445,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-27T12:30:00Z",
+   "newest_item": "2026-12-28T01:18:47Z",
    "stale": false
   },
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-27T16:36:01Z",
+   "newest_item": "2026-12-28T01:56:35Z",
    "stale": false
   },
   {
@@ -476,13 +476,10 @@
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": true,
-   "found": 20,
+   "ok": false,
+   "found": 0,
    "kept": 0,
-   "error": null,
-   "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-27T13:11:01Z",
-   "stale": false
+   "error": "no entries found (not a valid feed?)"
   },
   {
    "id": "malay-mail",
@@ -493,7 +490,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-27T11:14:00Z",
+   "newest_item": "2026-12-28T01:19:00Z",
    "stale": false
   }
  ]
