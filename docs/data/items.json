@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T03:20:32Z",
+ "generated": "2026-12-28T09:49:58Z",
  "count": 759,
  "topics": [
   {
@@ -170,7 +170,7 @@
   {
    "id": "b782cd481a9f3d26",
    "title": "Artificial Intelligence-Based Decision Support Systems for Workplace Mental Health: A Scoping Review",
-   "url": "https://doi.org/10.63158/journalisi.v8i6.1894",
+   "url": "https://journal-isi.org/index.php/isi/article/download/1894/1119",
    "source": "Journal of Information Systems and Informatics",
    "source_id": "core-search",
    "layer": "research",
@@ -4825,6 +4825,41 @@
    }
   },
   {
+   "id": "cc310db648c401ee",
+   "title": "Digital Transformation in Islamic Education: Reconstructing Data-Driven Governance Based on Islamic Values and the SDGs",
+   "url": "https://doi.org/10.17613/14ajg-zcc42",
+   "source": "Profetika: Jurnal Studi Islam",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-12T00:00:00Z",
+   "first_seen": "2026-12-17T08:27:25Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Edy Muslimin",
+     "Achmad Husaen Sastra Negara",
+     "Baidar Mohammed Mohammed Hasan"
+    ],
+    "container": "Profetika: Jurnal Studi Islam",
+    "doi": "https://doi.org/10.17613/p0kpd-8zn13"
+   }
+  },
+  {
    "id": "478345d80c6a1437",
    "title": "Occupational Technostress in Healthcare Workers: Magnitude, Dimensions, and Associated Outcomes. A Systematic Review and Meta-Analysis",
    "url": "https://doi.org/10.1177/24705470261510935",
@@ -4866,41 +4901,6 @@
     "first_page": "24705470261510935",
     "last_page": "24705470261510935",
     "doi": "https://doi.org/10.1177/24705470261510935"
-   }
-  },
-  {
-   "id": "cc310db648c401ee",
-   "title": "Digital Transformation in Islamic Education: Reconstructing Data-Driven Governance Based on Islamic Values and the SDGs",
-   "url": "https://doi.org/10.17613/14ajg-zcc42",
-   "source": "Profetika: Jurnal Studi Islam",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-12T00:00:00Z",
-   "first_seen": "2026-12-17T08:27:25Z",
-   "window_days": 60,
-   "topics": [
-    "organizational-change"
-   ],
-   "why": {
-    "organizational-change": {
-     "phrase": "digital transformation",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Edy Muslimin",
-     "Achmad Husaen Sastra Negara",
-     "Baidar Mohammed Mohammed Hasan"
-    ],
-    "container": "Profetika: Jurnal Studi Islam",
-    "doi": "https://doi.org/10.17613/p0kpd-8zn13"
    }
   },
   {
@@ -6204,6 +6204,42 @@
    }
   },
   {
+   "id": "910af939321c7720",
+   "title": "Digital transformation and maturity levels of Turkish container ports",
+   "url": "https://www.emerald.com/mabr/article-pdf/doi/10.1108/MABR-10-2025-0108/12031687/mabr-10-2025-0108en.pdf",
+   "source": "Maritime Business Review",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-09T14:52:51Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ömer CANBAZ",
+     "Murat YORULMAZ"
+    ],
+    "container": "Maritime Business Review",
+    "first_page": "1",
+    "last_page": "25",
+    "doi": "https://doi.org/10.1108/mabr-10-2025-0108"
+   }
+  },
+  {
    "id": "05b92345c87d7fca",
    "title": "Attitudes toward artificial intelligence among nursing students: Associations with psychological distress and perceptions of the educational environment",
    "url": "https://www.sciencedirect.com/science/article/pii/S0001691826021050/pdf",
@@ -6244,42 +6280,6 @@
     "first_page": "108303",
     "last_page": "108303",
     "doi": "https://doi.org/10.1016/j.actpsy.2026.108303"
-   }
-  },
-  {
-   "id": "910af939321c7720",
-   "title": "Digital transformation and maturity levels of Turkish container ports",
-   "url": "https://www.emerald.com/mabr/article-pdf/doi/10.1108/MABR-10-2025-0108/12031687/mabr-10-2025-0108en.pdf",
-   "source": "Maritime Business Review",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-10T00:00:00Z",
-   "first_seen": "2026-12-09T14:52:51Z",
-   "window_days": 60,
-   "topics": [
-    "organizational-change"
-   ],
-   "why": {
-    "organizational-change": {
-     "phrase": "digital transformation",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Ömer CANBAZ",
-     "Murat YORULMAZ"
-    ],
-    "container": "Maritime Business Review",
-    "first_page": "1",
-    "last_page": "25",
-    "doi": "https://doi.org/10.1108/mabr-10-2025-0108"
    }
   },
   {
@@ -6886,6 +6886,43 @@
    }
   },
   {
+   "id": "ace310f2d7a7fb44",
+   "title": "AI capabilities and digital transformation: the mediating role of learning from failures and the moderating role of cognitive style",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1999218/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-10T10:27:44Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Yongzhi Shi",
+     "Chaoyong Tang"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "1999218",
+    "last_page": "1999218",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1999218"
+   }
+  },
+  {
    "id": "a9b639d4e5c0362c",
    "title": "A compartmental model of artificial intelligence-induced career anxiety dynamics among university students in Bangladesh",
    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0356216&type=printable",
@@ -6922,42 +6959,6 @@
     "first_page": "e0356216",
     "last_page": "e0356216",
     "doi": "https://doi.org/10.1371/journal.pone.0356216"
-   }
-  },
-  {
-   "id": "ace310f2d7a7fb44",
-   "title": "AI capabilities and digital transformation: the mediating role of learning from failures and the moderating role of cognitive style",
-   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1999218/pdf",
-   "source": "Frontiers in Psychology",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-09T00:00:00Z",
-   "first_seen": "2026-12-10T10:27:44Z",
-   "window_days": 60,
-   "topics": [
-    "organizational-change"
-   ],
-   "why": {
-    "organizational-change": {
-     "phrase": "digital transformation",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Yongzhi Shi",
-     "Chaoyong Tang"
-    ],
-    "container": "Frontiers in Psychology",
-    "volume": "17",
-    "first_page": "1999218",
-    "doi": "https://doi.org/10.3389/fpsyg.2026.1999218"
    }
   },
   {
@@ -10413,42 +10414,6 @@
    }
   },
   {
-   "id": "adde126244c3e9f4",
-   "title": "Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary",
-   "url": "https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481",
-   "source": "Society and Economy",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-01T00:00:00Z",
-   "first_seen": "2026-12-02T17:29:07Z",
-   "window_days": 60,
-   "topics": [
-    "future-of-work"
-   ],
-   "why": {
-    "future-of-work": {
-     "phrase": "hybrid work",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Levente Molnár",
-     "Zsuzsanna Eszter Tóth"
-    ],
-    "container": "Society and Economy",
-    "first_page": "1",
-    "last_page": "32",
-    "doi": "https://doi.org/10.14267/1588970x.2026.033"
-   }
-  },
-  {
    "id": "f77fb2bd0c4229d8",
    "title": "Beyond good and bad: An in-depth study of student and teacher views on generative AI in high school.",
    "url": "https://psycnet.apa.org/fulltext/2028-44794-001.pdf",
@@ -10485,6 +10450,42 @@
     "first_page": "453",
     "last_page": "465",
     "doi": "https://doi.org/10.1037/tmb0000226"
+   }
+  },
+  {
+   "id": "adde126244c3e9f4",
+   "title": "Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary",
+   "url": "https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481",
+   "source": "Society and Economy",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "hybrid work",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Levente Molnár",
+     "Zsuzsanna Eszter Tóth"
+    ],
+    "container": "Society and Economy",
+    "first_page": "1",
+    "last_page": "32",
+    "doi": "https://doi.org/10.14267/1588970x.2026.033"
    }
   },
   {
@@ -16307,47 +16308,6 @@
    }
   },
   {
-   "id": "450deb1b8ee3bcca",
-   "title": "Cognition and Attitudes of Young and Middle-Aged Teachers Towards AI in Medical Education: A Cross-Sectional Study",
-   "url": "https://doi.org/10.1177/23821205261506802",
-   "source": "Journal of Medical Education and Curricular Development",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-18T00:00:00Z",
-   "first_seen": "2026-11-19T18:41:48Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Yao Wang",
-     "Gaojie Liu",
-     "Y. Luo",
-     "Lili Zhang",
-     "Jie Long",
-     "Hongjun Ba"
-    ],
-    "container": "Journal of Medical Education and Curricular Development",
-    "volume": "13",
-    "first_page": "23821205261506802",
-    "last_page": "23821205261506802",
-    "doi": "https://doi.org/10.1177/23821205261506802"
-   }
-  },
-  {
    "id": "a192cfdc00d79970",
    "title": "Digital responsibility convergence and technostress among Chinese homeroom teachers: a qualitative study",
    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1988832/pdf",
@@ -16426,6 +16386,47 @@
     "first_page": "100902",
     "last_page": "100902",
     "doi": "https://doi.org/10.1016/j.ssmqr.2026.100902"
+   }
+  },
+  {
+   "id": "450deb1b8ee3bcca",
+   "title": "Cognition and Attitudes of Young and Middle-Aged Teachers Towards AI in Medical Education: A Cross-Sectional Study",
+   "url": "https://doi.org/10.1177/23821205261506802",
+   "source": "Journal of Medical Education and Curricular Development",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-18T00:00:00Z",
+   "first_seen": "2026-11-19T18:41:48Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Yao Wang",
+     "Gaojie Liu",
+     "Y. Luo",
+     "Lili Zhang",
+     "Jie Long",
+     "Hongjun Ba"
+    ],
+    "container": "Journal of Medical Education and Curricular Development",
+    "volume": "13",
+    "first_page": "23821205261506802",
+    "last_page": "23821205261506802",
+    "doi": "https://doi.org/10.1177/23821205261506802"
    }
   },
   {
