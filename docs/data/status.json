@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T02:11:30Z",
+ "generated": "2026-12-28T03:20:32Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -370,7 +370,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-28T00:39:46Z",
+   "newest_item": "2026-12-28T03:00:08Z",
    "stale": false
   },
   {
@@ -382,7 +382,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-28T00:45:30Z",
+   "newest_item": "2026-12-28T02:47:31Z",
    "stale": false
   },
   {
@@ -402,11 +402,11 @@
    "name": "CNA (Business)",
    "layer": "news",
    "ok": true,
-   "found": 14,
+   "found": 15,
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-28T02:06:12Z",
+   "newest_item": "2026-12-28T02:49:10Z",
    "stale": false
   },
   {
@@ -438,14 +438,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 20,
+   "found": 19,
    "kept": 0,
    "error": null,
    "feed_used": [
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-28T01:18:47Z",
+   "newest_item": "2026-12-28T02:49:29Z",
    "stale": false
   },
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-28T01:56:35Z",
+   "newest_item": "2026-12-28T02:37:43Z",
    "stale": false
   },
   {
@@ -476,10 +476,13 @@
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 4,
    "kept": 0,
-   "error": "no entries found (not a valid feed?)"
+   "error": null,
+   "feed_used": "https://www.sunstar.com.ph/feed",
+   "newest_item": "2026-12-28T02:58:33Z",
+   "stale": false
   },
   {
    "id": "malay-mail",
@@ -490,7 +493,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-28T01:19:00Z",
+   "newest_item": "2026-12-28T02:53:00Z",
    "stale": false
   }
  ]
