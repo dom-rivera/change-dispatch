@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T04:58:17Z",
- "count": 763,
+ "generated": "2026-12-29T09:36:54Z",
+ "count": 766,
  "topics": [
   {
    "id": "change-readiness",
@@ -107,6 +107,74 @@
     "first_page": "2919",
     "last_page": "2933",
     "doi": "https://doi.org/10.30892/gtg.68426-1907"
+   }
+  },
+  {
+   "id": "e927cafedb244b11",
+   "title": "DOLE halts AirAsia Philippines job cuts, bars pilots' strike",
+   "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike",
+   "source": "Philstar Business",
+   "source_id": "philstar-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-29T08:47:00Z",
+   "first_seen": "2026-12-29T09:36:54Z",
+   "window_days": 7,
+   "topics": [
+    "organizational-change",
+    "labor-economics"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "job cuts",
+     "kind": "strong",
+     "in_title": true
+    },
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Cristina Chi"
+    ],
+    "container": "Philstar Business"
+   }
+  },
+  {
+   "id": "beab5a3a93b0dc07",
+   "title": "DOLE suspends termination of over 200 AirAsia workers",
+   "url": "https://www.gmanetwork.com/news/money/companies/1014036/dole-suspends-termination-of-over-200-airasia-workers/story/",
+   "source": "GMA News",
+   "source_id": "gma-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-29T08:31:18Z",
+   "first_seen": "2026-12-29T09:36:54Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "GMA News",
+    "authors": []
    }
   },
   {
@@ -233,6 +301,56 @@
      "CEDTyClea"
     ],
     "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "04c34a499a828d01",
+   "title": "Organizational trust, psychological safety, and attitudes toward artificial intelligence in educational organizations: a mixed-methods study",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2008022/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-29T09:36:54Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change",
+    "psych-safety",
+    "ai-at-work"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "attitudes toward artificial intelligence",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Arslan Bayram",
+     "Aydın Balyer",
+     "Püren Akçay",
+     "Kenan Özcan"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "2008022",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.2008022"
    }
   },
   {
@@ -4992,41 +5110,6 @@
    }
   },
   {
-   "id": "cc310db648c401ee",
-   "title": "Digital Transformation in Islamic Education: Reconstructing Data-Driven Governance Based on Islamic Values and the SDGs",
-   "url": "https://doi.org/10.17613/14ajg-zcc42",
-   "source": "Profetika: Jurnal Studi Islam",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-12T00:00:00Z",
-   "first_seen": "2026-12-17T08:27:25Z",
-   "window_days": 60,
-   "topics": [
-    "organizational-change"
-   ],
-   "why": {
-    "organizational-change": {
-     "phrase": "digital transformation",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Edy Muslimin",
-     "Achmad Husaen Sastra Negara",
-     "Baidar Mohammed Mohammed Hasan"
-    ],
-    "container": "Profetika: Jurnal Studi Islam",
-    "doi": "https://doi.org/10.17613/p0kpd-8zn13"
-   }
-  },
-  {
    "id": "478345d80c6a1437",
    "title": "Occupational Technostress in Healthcare Workers: Magnitude, Dimensions, and Associated Outcomes. A Systematic Review and Meta-Analysis",
    "url": "https://doi.org/10.1177/24705470261510935",
@@ -5068,6 +5151,41 @@
     "first_page": "24705470261510935",
     "last_page": "24705470261510935",
     "doi": "https://doi.org/10.1177/24705470261510935"
+   }
+  },
+  {
+   "id": "cc310db648c401ee",
+   "title": "Digital Transformation in Islamic Education: Reconstructing Data-Driven Governance Based on Islamic Values and the SDGs",
+   "url": "https://doi.org/10.17613/14ajg-zcc42",
+   "source": "Profetika: Jurnal Studi Islam",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-12T00:00:00Z",
+   "first_seen": "2026-12-17T08:27:25Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Edy Muslimin",
+     "Achmad Husaen Sastra Negara",
+     "Baidar Mohammed Mohammed Hasan"
+    ],
+    "container": "Profetika: Jurnal Studi Islam",
+    "doi": "https://doi.org/10.17613/p0kpd-8zn13"
    }
   },
   {
@@ -7053,43 +7171,6 @@
    }
   },
   {
-   "id": "ace310f2d7a7fb44",
-   "title": "AI capabilities and digital transformation: the mediating role of learning from failures and the moderating role of cognitive style",
-   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1999218/pdf",
-   "source": "Frontiers in Psychology",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-09T00:00:00Z",
-   "first_seen": "2026-12-10T10:27:44Z",
-   "window_days": 60,
-   "topics": [
-    "organizational-change"
-   ],
-   "why": {
-    "organizational-change": {
-     "phrase": "digital transformation",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Yongzhi Shi",
-     "Chaoyong Tang"
-    ],
-    "container": "Frontiers in Psychology",
-    "volume": "17",
-    "first_page": "1999218",
-    "last_page": "1999218",
-    "doi": "https://doi.org/10.3389/fpsyg.2026.1999218"
-   }
-  },
-  {
    "id": "a9b639d4e5c0362c",
    "title": "A compartmental model of artificial intelligence-induced career anxiety dynamics among university students in Bangladesh",
    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0356216&type=printable",
@@ -7126,6 +7207,43 @@
     "first_page": "e0356216",
     "last_page": "e0356216",
     "doi": "https://doi.org/10.1371/journal.pone.0356216"
+   }
+  },
+  {
+   "id": "ace310f2d7a7fb44",
+   "title": "AI capabilities and digital transformation: the mediating role of learning from failures and the moderating role of cognitive style",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1999218/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-10T10:27:44Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Yongzhi Shi",
+     "Chaoyong Tang"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "1999218",
+    "last_page": "1999218",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1999218"
    }
   },
   {
@@ -10581,6 +10699,42 @@
    }
   },
   {
+   "id": "adde126244c3e9f4",
+   "title": "Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary",
+   "url": "https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481",
+   "source": "Society and Economy",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-02T17:29:07Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "hybrid work",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Levente Molnár",
+     "Zsuzsanna Eszter Tóth"
+    ],
+    "container": "Society and Economy",
+    "first_page": "1",
+    "last_page": "32",
+    "doi": "https://doi.org/10.14267/1588970x.2026.033"
+   }
+  },
+  {
    "id": "f77fb2bd0c4229d8",
    "title": "Beyond good and bad: An in-depth study of student and teacher views on generative AI in high school.",
    "url": "https://psycnet.apa.org/fulltext/2028-44794-001.pdf",
@@ -10617,42 +10771,6 @@
     "first_page": "453",
     "last_page": "465",
     "doi": "https://doi.org/10.1037/tmb0000226"
-   }
-  },
-  {
-   "id": "adde126244c3e9f4",
-   "title": "Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary",
-   "url": "https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481",
-   "source": "Society and Economy",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-01T00:00:00Z",
-   "first_seen": "2026-12-02T17:29:07Z",
-   "window_days": 60,
-   "topics": [
-    "future-of-work"
-   ],
-   "why": {
-    "future-of-work": {
-     "phrase": "hybrid work",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Levente Molnár",
-     "Zsuzsanna Eszter Tóth"
-    ],
-    "container": "Society and Economy",
-    "first_page": "1",
-    "last_page": "32",
-    "doi": "https://doi.org/10.14267/1588970x.2026.033"
    }
   },
   {

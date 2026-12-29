@@ -6,13 +6,47 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:58:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:36:54 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>DOLE halts AirAsia Philippines job cuts, bars pilots' strike</title>
+      <link>https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike</link>
+      <guid isPermaLink="false">e927cafedb244b11</guid>
+      <pubDate>Tue, 29 Dec 2026 09:36:54 GMT</pubDate>
+      <description>News · Philstar Business · Published Dec 29, 2026 · Free to read. Topics: Organizational change, Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Organizational change</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Cristina Chi</dc:creator>
+    </item>
+    <item>
+      <title>DOLE suspends termination of over 200 AirAsia workers</title>
+      <link>https://www.gmanetwork.com/news/money/companies/1014036/dole-suspends-termination-of-over-200-airasia-workers/story/</link>
+      <guid isPermaLink="false">beab5a3a93b0dc07</guid>
+      <pubDate>Tue, 29 Dec 2026 09:36:54 GMT</pubDate>
+      <description>News · GMA News · Published Dec 29, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
+    <item>
+      <title>Organizational trust, psychological safety, and attitudes toward artificial intelligence in educational organizations: a mixed-methods study</title>
+      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2008022/pdf</link>
+      <guid isPermaLink="false">04c34a499a828d01</guid>
+      <pubDate>Tue, 29 Dec 2026 09:36:54 GMT</pubDate>
+      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 28, 2026 · Free to read. Topics: Openness to change, Psychological safety and culture, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Openness to change</category>
+      <category>Psychological safety and culture</category>
+      <category>AI at work</category>
+      <dc:creator>Arslan Bayram, Aydın Balyer, Püren Akçay, Kenan Özcan</dc:creator>
+    </item>
     <item>
       <title>BSP rolls out support for rural bank mergers</title>
       <link>https://www.philstar.com/business/2026/12/29/2579638/bsp-rolls-out-support-rural-bank-mergers</link>
@@ -617,37 +651,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>RGEntRibirthFURD</dc:creator>
-    </item>
-    <item>
-      <title>Prevalence and development of remote work in Germany between 2018 and 2025: a secondary analysis of cross-sectional data over time for sociodemographic, employment-related and occupational characteristics</title>
-      <link>https://doi.org/10.1186/s12995-026-00543-3</link>
-      <guid isPermaLink="false">f24e8e42032a0da8</guid>
-      <pubDate>Mon, 21 Dec 2026 19:29:57 GMT</pubDate>
-      <description>Peer-reviewed · Journal of Occupational Medicine and Toxicology · Published Dec 20, 2026 · Free to read. Topics: Future of work.</description>
-      <category>Peer-reviewed</category>
-      <category>Future of work</category>
-      <dc:creator>Marius Quernes, Matthias Nübling, Hans-Joachim Lincke, Susan Garthus‐Niegel, Andreas Seidler</dc:creator>
-    </item>
-    <item>
-      <title>The mental health imperative: Unlocking workplace productivity and safeguarding the future of the Philippine economy</title>
-      <link>https://business.inquirer.net/627445/the-mental-health-imperative-unlocking-workplace-productivity-and-safeguarding-the-future-of-the-philippine-economy-2</link>
-      <guid isPermaLink="false">837fcba60f766f2f</guid>
-      <pubDate>Mon, 21 Dec 2026 01:18:24 GMT</pubDate>
-      <description>News · Inquirer Business · Published Dec 21, 2026 · Free to read. Topics: Employee well-being, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Employee well-being</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>NewsPublish</dc:creator>
-    </item>
-    <item>
-      <title>Disparities in household incomes in OECD countries: A regional perspective</title>
-      <link>https://doi.org/10.1787/aa9ff815-en</link>
-      <guid isPermaLink="false">835081ff12bdb79c</guid>
-      <pubDate>Sun, 20 Dec 2026 15:27:22 GMT</pubDate>
-      <description>Institutional · OECD (Employment &amp; Social) · Published Dec 21, 2026 · Free to read. Topics: Labor economics.</description>
-      <category>Institutional</category>
-      <category>Labor economics</category>
-      <dc:creator>OECD</dc:creator>
     </item>
   </channel>
 </rss>
