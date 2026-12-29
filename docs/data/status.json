@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T09:36:54Z",
+ "generated": "2026-12-29T17:34:26Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -307,10 +307,10 @@
    "layer": "news",
    "ok": true,
    "found": 20,
-   "kept": 2,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-29T08:47:00Z",
+   "newest_item": "2026-12-29T16:00:00Z",
    "stale": false
   },
   {
@@ -322,7 +322,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-29T07:59:11Z",
+   "newest_item": "2026-12-29T16:02:11Z",
    "stale": false
   },
   {
@@ -352,10 +352,10 @@
    "layer": "news",
    "ok": true,
    "found": 36,
-   "kept": 2,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-29T05:00:40Z",
+   "newest_item": "2026-12-29T17:00:03Z",
    "stale": false
   },
   {
@@ -363,14 +363,14 @@
    "name": "The Guardian (Work & careers)",
    "layer": "news",
    "ok": true,
-   "found": 40,
-   "kept": 1,
+   "found": 39,
+   "kept": 3,
    "error": null,
    "feed_used": [
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-29T03:00:37Z",
+   "newest_item": "2026-12-29T17:23:37Z",
    "stale": false
   },
   {
@@ -382,7 +382,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-29T07:10:17Z",
+   "newest_item": "2026-12-29T16:18:28Z",
    "stale": false
   },
   {
@@ -391,10 +391,10 @@
    "layer": "news",
    "ok": true,
    "found": 10,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "feed_used": "https://feeds.npr.org/1006/rss.xml",
-   "newest_item": "2026-12-26T00:01:13Z",
+   "newest_item": "2026-12-29T10:00:00Z",
    "stale": false
   },
   {
@@ -406,7 +406,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-29T09:00:29Z",
+   "newest_item": "2026-12-29T16:16:44Z",
    "stale": false
   },
   {
@@ -438,14 +438,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 16,
-   "kept": 0,
+   "found": 17,
+   "kept": 1,
    "error": null,
    "feed_used": [
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-29T09:00:00Z",
+   "newest_item": "2026-12-29T14:00:00Z",
    "stale": false
   },
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-29T09:31:37Z",
+   "newest_item": "2026-12-29T17:06:49Z",
    "stale": false
   },
   {
@@ -477,11 +477,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 4,
-   "kept": 0,
+   "found": 29,
+   "kept": 2,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-29T08:15:24Z",
+   "newest_item": "2026-12-29T16:55:59Z",
    "stale": false
   },
   {
@@ -493,7 +493,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-29T08:16:00Z",
+   "newest_item": "2026-12-29T11:52:00Z",
    "stale": false
   }
  ]

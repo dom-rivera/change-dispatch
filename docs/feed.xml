@@ -6,13 +6,77 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:36:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:34:26 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Do you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain future</title>
+      <link>https://www.theguardian.com/business/2026/dec/29/do-you-work-for-poundstretcher-tell-us-how-youre-affected</link>
+      <guid isPermaLink="false">efbd2d2e10ff2cf0</guid>
+      <pubDate>Tue, 29 Dec 2026 17:34:26 GMT</pubDate>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 29, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Guardian community team</dc:creator>
+    </item>
+    <item>
+      <title>Over 4,300 get livelihood aid from Dole-Davao’s DILP</title>
+      <link>https://www.sunstar.com.ph/davao/business/over-4300-get-livelihood-aid-from-dole-davaos-dilp</link>
+      <guid isPermaLink="false">4f5f08fa8680078b</guid>
+      <pubDate>Tue, 29 Dec 2026 17:34:26 GMT</pubDate>
+      <description>News · SunStar · Published Dec 29, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Sun Star Davao Digital</dc:creator>
+    </item>
+    <item>
+      <title>Dole misusi sa mamuhatay og pabuto sa nasod</title>
+      <link>https://www.sunstar.com.ph/superbalita-cebu/dole-misusi-sa-mamuhatay-og-pabuto-sa-nasod</link>
+      <guid isPermaLink="false">a88d615cea0a00c9</guid>
+      <pubDate>Tue, 29 Dec 2026 17:34:26 GMT</pubDate>
+      <description>News · SunStar · Published Dec 29, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Philippine News Agency</dc:creator>
+    </item>
+    <item>
+      <title>DoLE assumes jurisdiction over AirAsia dispute to avert disruptions</title>
+      <link>https://bworldonline.com/the-nation/2026/12/29/803834/dole-assumes-jurisdiction-over-airasia-dispute-to-avert-disruptions/</link>
+      <guid isPermaLink="false">4f5b7c003760dcd0</guid>
+      <pubDate>Tue, 29 Dec 2026 17:34:26 GMT</pubDate>
+      <description>News · BusinessWorld · Published Dec 29, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>CEDTyClea</dc:creator>
+    </item>
+    <item>
+      <title>DOLE chief Tolentino takes jurisdiction over AirAsia labor dispute</title>
+      <link>https://www.rappler.com/business/labor-secretary-francis-tolentino-jurisdiction-airasia-labor-dispute/</link>
+      <guid isPermaLink="false">73396fdf85ce8d4c</guid>
+      <pubDate>Tue, 29 Dec 2026 17:34:26 GMT</pubDate>
+      <description>News · Rappler · Published Dec 29, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Gelo Gonzales</dc:creator>
+    </item>
+    <item>
+      <title>UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed</title>
+      <link>https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed</link>
+      <guid isPermaLink="false">24ef65fa53ee87f4</guid>
+      <pubDate>Tue, 29 Dec 2026 17:34:26 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 29, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Julia Kollewe</dc:creator>
+    </item>
     <item>
       <title>DOLE halts AirAsia Philippines job cuts, bars pilots' strike</title>
       <link>https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike</link>
@@ -586,71 +650,6 @@
       <category>Peer-reviewed</category>
       <category>Self-efficacy</category>
       <dc:creator>Zane Asher Green, Murat Yıldırım, Zafer Güney Çağış, Farzana Ashraf, Carlos Laranjeira, Juan Camilo Gómez-Salgado</dc:creator>
-    </item>
-    <item>
-      <title>Leadership, support, and collaboration in university teachers' AI competence self-efficacy: Organisational pathways and disciplinary differences</title>
-      <link>https://doi.org/10.1016/j.actpsy.2026.108312</link>
-      <guid isPermaLink="false">a7bc8e8ac37b9e08</guid>
-      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
-      <description>Peer-reviewed · Acta Psychologica · Published Dec 21, 2026 · Free to read. Topics: Self-efficacy, AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>Self-efficacy</category>
-      <category>AI at work</category>
-      <dc:creator>Ni Zhang, Wenbing Yan, Xiangyuan Feng, Hanchu Gao</dc:creator>
-    </item>
-    <item>
-      <title>Transformational Leadership, Teacher Empowerment, and Conflict Management in Realizing an Adiwiyata School</title>
-      <link>https://ejournal.insuriponorogo.ac.id/index.php/scaffolding/article/view/11242/6729</link>
-      <guid isPermaLink="false">e52b74ff66b78f65</guid>
-      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
-      <description>Peer-reviewed · SCAFFOLDING: Jurnal Pendidikan Islam dan Multikulturalisme · Published Dec 21, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Meilani Bekti Hartanti, Lilik Ariyanto, Wiyaka Wiyaka</dc:creator>
-    </item>
-    <item>
-      <title>AI upskilling, human–AI collaboration and sustainable supply chain performance in Jordanian logistics and industrial SMEs</title>
-      <link>https://doi.org/10.1007/s43621-026-05494-7</link>
-      <guid isPermaLink="false">1915b7995a6cd549</guid>
-      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
-      <description>Peer-reviewed · Discover Sustainability · Published Dec 21, 2026 · Free to read. Topics: Future of work.</description>
-      <category>Peer-reviewed</category>
-      <category>Future of work</category>
-      <dc:creator>Muna Bassam Gharaibeh, Mo'’ath Naser Magableh, Aladeen Yousef Rashid Hmoud, Jamal Daoud Abu-Doleh</dc:creator>
-    </item>
-    <item>
-      <title>Prompt engineering as pedagogical practice: AI literacy development in pre-service science teacher education</title>
-      <link>https://doi.org/10.14742/ajet.12268</link>
-      <guid isPermaLink="false">73f2a8b87a460102</guid>
-      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
-      <description>Peer-reviewed · Australasian Journal of Educational Technology · Published Nov 27, 2026 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>King Ian Bondoc, Joshua Cas, Devo Mae Lazaro, Allen A. Espinosa</dc:creator>
-    </item>
-    <item>
-      <title>Dole Caraga urges employers to release 13th month pay early</title>
-      <link>https://newsinfo.inquirer.net/2361289/dole-caraga-urges-employers-to-release-13th-month-pay-early</link>
-      <guid isPermaLink="false">cf1ed9fd0533ebcd</guid>
-      <pubDate>Mon, 21 Dec 2026 19:29:57 GMT</pubDate>
-      <description>News · Inquirer News · Published Dec 21, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>mmercado</dc:creator>
-    </item>
-    <item>
-      <title>22 OFWs back from Malaysia</title>
-      <link>https://bworldonline.com/the-nation/2026/12/21/802708/22-ofws-back-from-malaysia/</link>
-      <guid isPermaLink="false">6a4f693a69b1e258</guid>
-      <pubDate>Mon, 21 Dec 2026 19:29:57 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 21, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>RGEntRibirthFURD</dc:creator>
     </item>
   </channel>
 </rss>

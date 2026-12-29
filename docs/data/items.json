@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T09:36:54Z",
- "count": 766,
+ "generated": "2026-12-29T17:34:26Z",
+ "count": 772,
  "topics": [
   {
    "id": "change-readiness",
@@ -107,6 +107,198 @@
     "first_page": "2919",
     "last_page": "2933",
     "doi": "https://doi.org/10.30892/gtg.68426-1907"
+   }
+  },
+  {
+   "id": "efbd2d2e10ff2cf0",
+   "title": "Do you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain future",
+   "url": "https://www.theguardian.com/business/2026/dec/29/do-you-work-for-poundstretcher-tell-us-how-youre-affected",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-29T15:28:46Z",
+   "first_seen": "2026-12-29T17:34:26Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "job losses",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Guardian community team"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "4f5f08fa8680078b",
+   "title": "Over 4,300 get livelihood aid from Dole-Davao’s DILP",
+   "url": "https://www.sunstar.com.ph/davao/business/over-4300-get-livelihood-aid-from-dole-davaos-dilp",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-29T14:13:13Z",
+   "first_seen": "2026-12-29T17:34:26Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Sun Star Davao Digital"
+    ],
+    "container": "SunStar"
+   }
+  },
+  {
+   "id": "a88d615cea0a00c9",
+   "title": "Dole misusi sa mamuhatay og pabuto sa nasod",
+   "url": "https://www.sunstar.com.ph/superbalita-cebu/dole-misusi-sa-mamuhatay-og-pabuto-sa-nasod",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-29T14:11:35Z",
+   "first_seen": "2026-12-29T17:34:26Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Philippine News Agency"
+    ],
+    "container": "SunStar"
+   }
+  },
+  {
+   "id": "4f5b7c003760dcd0",
+   "title": "DoLE assumes jurisdiction over AirAsia dispute to avert disruptions",
+   "url": "https://bworldonline.com/the-nation/2026/12/29/803834/dole-assumes-jurisdiction-over-airasia-dispute-to-avert-disruptions/",
+   "source": "BusinessWorld",
+   "source_id": "businessworld",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-29T12:40:29Z",
+   "first_seen": "2026-12-29T17:34:26Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "CEDTyClea"
+    ],
+    "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "73396fdf85ce8d4c",
+   "title": "DOLE chief Tolentino takes jurisdiction over AirAsia labor dispute",
+   "url": "https://www.rappler.com/business/labor-secretary-francis-tolentino-jurisdiction-airasia-labor-dispute/",
+   "source": "Rappler",
+   "source_id": "rappler",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-29T10:55:37Z",
+   "first_seen": "2026-12-29T17:34:26Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Gelo Gonzales"
+    ],
+    "container": "Rappler"
+   }
+  },
+  {
+   "id": "24ef65fa53ee87f4",
+   "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-29T10:09:46Z",
+   "first_seen": "2026-12-29T17:34:26Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Julia Kollewe"
+    ],
+    "container": "The Guardian"
    }
   },
   {
