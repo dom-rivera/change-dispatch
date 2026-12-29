@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:22:45Z",
+ "generated": "2026-12-29T04:14:36Z",
  "count": 763,
  "topics": [
   {
@@ -68,6 +68,47 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "74bea2d2f1fede6a",
+   "title": "SUSTAINABLE E-LEADERSHIP AND ORGANIZATIONAL TRANSFORMATION: THE ROLES OF FLEXIBILITY, DIGITALIZATION, AND CULTURE IN ENHANCING OPERATIONAL EFFICIENCY",
+   "url": "https://doi.org/10.30892/gtg.68426-1907",
+   "source": "GeoJournal of Tourism and Geosites",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-31T00:00:00Z",
+   "first_seen": "2026-11-10T02:31:16Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "organizational transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Khaled Al-Darabah",
+     "Amer Zaid ALQUDAH",
+     "Mahmoud Izzat Allahham",
+     "Nidal ALQUDAH",
+     "A. Muhammad ALQUDAH"
+    ],
+    "container": "GeoJournal of Tourism and Geosites",
+    "volume": "68",
+    "issue": "4",
+    "first_page": "2919",
+    "last_page": "2933",
+    "doi": "https://doi.org/10.30892/gtg.68426-1907"
+   }
+  },
   {
    "id": "6900d5b1babdf396",
    "title": "BSP rolls out support for rural bank mergers",
@@ -23978,47 +24019,6 @@
     "first_page": "e0359313",
     "last_page": "e0359313",
     "doi": "https://doi.org/10.1371/journal.pone.0359313"
-   }
-  },
-  {
-   "id": "74bea2d2f1fede6a",
-   "title": "SUSTAINABLE E-LEADERSHIP AND ORGANIZATIONAL TRANSFORMATION: THE ROLES OF FLEXIBILITY, DIGITALIZATION, AND CULTURE IN ENHANCING OPERATIONAL EFFICIENCY",
-   "url": "https://doi.org/10.30892/gtg.68426-1907",
-   "source": "GeoJournal of Tourism and Geosites",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-10-21T00:00:00Z",
-   "first_seen": "2026-11-10T02:31:16Z",
-   "window_days": 60,
-   "topics": [
-    "organizational-change"
-   ],
-   "why": {
-    "organizational-change": {
-     "phrase": "organizational transformation",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Khaled ALDARABAH",
-     "Amer Zaid ALQUDAH",
-     "Mahmoud Allahham",
-     "Nidal ALQUDAH",
-     "A. Muhammad ALQUDAH"
-    ],
-    "container": "GeoJournal of Tourism and Geosites",
-    "volume": "68",
-    "issue": "4",
-    "first_page": "2919",
-    "last_page": "2933",
-    "doi": "https://doi.org/10.30892/gtg.68426-1907"
    }
   },
   {
