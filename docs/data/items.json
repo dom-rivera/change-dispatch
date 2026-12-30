@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T09:20:47Z",
- "count": 778,
+ "generated": "2026-12-30T17:19:42Z",
+ "count": 783,
  "topics": [
   {
    "id": "change-readiness",
@@ -107,6 +107,136 @@
     "first_page": "2919",
     "last_page": "2933",
     "doi": "https://doi.org/10.30892/gtg.68426-1907"
+   }
+  },
+  {
+   "id": "7e49eb9a819453b0",
+   "title": "DILG, DavNor dispute Panabo Mayor Relampagos' return",
+   "url": "https://www.sunstar.com.ph/davao/dilg-davnor-dispute-panabo-mayor-relampagos-return",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-30T13:52:22Z",
+   "first_seen": "2026-12-30T17:19:42Z",
+   "window_days": 7,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "return to office",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "David Ezra M. Francisquete"
+    ],
+    "container": "SunStar"
+   }
+  },
+  {
+   "id": "23e3c4642174cb99",
+   "title": "#wegotmail: Coca-Cola strike settlement welcomed, but Dole must answer for its intervention",
+   "url": "https://www.sunstar.com.ph/davao/wegotmail-coca-cola-strike-settlement-welcomed-but-dole-must-answer-for-its-intervention",
+   "source": "SunStar",
+   "source_id": "sunstar",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-30T13:43:35Z",
+   "first_seen": "2026-12-30T17:19:42Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "dole",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [
+    "Opinion"
+   ],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Sun Star Davao Digital"
+    ],
+    "container": "SunStar"
+   }
+  },
+  {
+   "id": "782e88b45adc2b97",
+   "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+   "source": "The Guardian (Technology)",
+   "source_id": "guardian-technology",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-30T12:00:20Z",
+   "first_seen": "2026-12-30T17:19:42Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Kari Paul"
+    ],
+    "container": "The Guardian"
+   }
+  },
+  {
+   "id": "b1f697dfa8adcfda",
+   "title": "Forget the corporate ladder: gen Zers are building careers through content creation",
+   "url": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+   "source": "The Guardian (Business)",
+   "source_id": "guardian-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-30T11:00:18Z",
+   "first_seen": "2026-12-30T17:19:42Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "unemployment",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Jenna Zaza"
+    ],
+    "container": "The Guardian"
    }
   },
   {
@@ -374,6 +504,38 @@
      "CEDTyClea"
     ],
     "container": "BusinessWorld"
+   }
+  },
+  {
+   "id": "c57244ab944d0416",
+   "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+   "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+   "source": "The Guardian (Business)",
+   "source_id": "guardian-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-29T11:00:50Z",
+   "first_seen": "2026-12-30T17:19:42Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "wages",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Lauren Aratani with graphics by Aliya Uteuova"
+    ],
+    "container": "The Guardian"
    }
   },
   {
@@ -11838,49 +12000,6 @@
    }
   },
   {
-   "id": "90990ba025a92c77",
-   "title": "Readiness for change as a mediator between telenursing implementation and nursing performance: A cross-sectional study",
-   "url": "https://e-journal.unair.ac.id/JNERS/article/download/91694/42553",
-   "source": "Jurnal NERS",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-30T00:00:00Z",
-   "first_seen": "2026-12-12T11:52:07Z",
-   "window_days": 60,
-   "topics": [
-    "change-readiness"
-   ],
-   "why": {
-    "change-readiness": {
-     "phrase": "readiness for change",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Reni Asmara Ariga",
-     "Selviani Ariga",
-     "Fajar Amanah Ariga",
-     "Tiki Anugraini Pasaribu",
-     "Sri Budi Astuti",
-     "Dian Maya Sari",
-     "Hijrah Purnama Sari Ariga"
-    ],
-    "container": "Jurnal NERS",
-    "volume": "21",
-    "issue": "4",
-    "first_page": "510",
-    "last_page": "520",
-    "doi": "https://doi.org/10.20473/jn.v21i4.91694"
-   }
-  },
-  {
    "id": "03c569385088f0e2",
    "title": "Organisational readiness, facilitators and barriers to the uptake of intravenous iron for the treatment of maternal anaemia in Nigeria: A mixed-methods pre-implementation assessment",
    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0355760&type=printable",
@@ -12035,6 +12154,49 @@
     "first_page": "1963486",
     "last_page": "1963486",
     "doi": "https://doi.org/10.3389/fpubh.2026.1963486"
+   }
+  },
+  {
+   "id": "90990ba025a92c77",
+   "title": "Readiness for change as a mediator between telenursing implementation and nursing performance: A cross-sectional study",
+   "url": "https://e-journal.unair.ac.id/JNERS/article/download/91694/42553",
+   "source": "Jurnal NERS",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-12T11:52:07Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "readiness for change",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Reni Asmara Ariga",
+     "Selviani Ariga",
+     "Fajar Amanah Ariga",
+     "Tiki Anugraini Pasaribu",
+     "Sri Budi Astuti",
+     "Dian Maya Sari",
+     "Hijrah Purnama Sari Ariga"
+    ],
+    "container": "Jurnal NERS",
+    "volume": "21",
+    "issue": "4",
+    "first_page": "510",
+    "last_page": "520",
+    "doi": "https://doi.org/10.20473/jn.v21i4.91694"
    }
   },
   {

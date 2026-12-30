@@ -6,13 +6,65 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:20:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:19:42 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>DILG, DavNor dispute Panabo Mayor Relampagos' return</title>
+      <link>https://www.sunstar.com.ph/davao/dilg-davnor-dispute-panabo-mayor-relampagos-return</link>
+      <guid isPermaLink="false">7e49eb9a819453b0</guid>
+      <pubDate>Wed, 30 Dec 2026 17:19:42 GMT</pubDate>
+      <description>News · SunStar · Published Dec 30, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Future of work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>David Ezra M. Francisquete</dc:creator>
+    </item>
+    <item>
+      <title>#wegotmail: Coca-Cola strike settlement welcomed, but Dole must answer for its intervention</title>
+      <link>https://www.sunstar.com.ph/davao/wegotmail-coca-cola-strike-settlement-welcomed-but-dole-must-answer-for-its-intervention</link>
+      <guid isPermaLink="false">23e3c4642174cb99</guid>
+      <pubDate>Wed, 30 Dec 2026 17:19:42 GMT</pubDate>
+      <description>News · SunStar · Published Dec 30, 2026 · Free to read · Opinion. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Sun Star Davao Digital</dc:creator>
+    </item>
+    <item>
+      <title>Gigs, AI and the hellish job hunt in today’s San Francisco</title>
+      <link>https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco</link>
+      <guid isPermaLink="false">782e88b45adc2b97</guid>
+      <pubDate>Wed, 30 Dec 2026 17:19:42 GMT</pubDate>
+      <description>News · The Guardian (Technology) · Published Dec 30, 2026 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Kari Paul</dc:creator>
+    </item>
+    <item>
+      <title>Forget the corporate ladder: gen Zers are building careers through content creation</title>
+      <link>https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators</link>
+      <guid isPermaLink="false">b1f697dfa8adcfda</guid>
+      <pubDate>Wed, 30 Dec 2026 17:19:42 GMT</pubDate>
+      <description>News · The Guardian (Business) · Published Dec 30, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Jenna Zaza</dc:creator>
+    </item>
+    <item>
+      <title>Record-high gas prices, AI and inflation: the 2026 US economy in six charts</title>
+      <link>https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026</link>
+      <guid isPermaLink="false">c57244ab944d0416</guid>
+      <pubDate>Wed, 30 Dec 2026 17:19:42 GMT</pubDate>
+      <description>News · The Guardian (Business) · Published Dec 29, 2026 · Free to read. Topics: Labor economics.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <dc:creator>Lauren Aratani with graphics by Aliya Uteuova</dc:creator>
+    </item>
     <item>
       <title>Mapping Digital Transformation, AI-Enabled HRM, and Employee Well-Being in Banking and Financial Services: A Bibliometric Analysis</title>
       <link>https://f1000research.com/articles/15-2126/pdf</link>
@@ -598,60 +650,6 @@
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Taylor Telford</dc:creator>
-    </item>
-    <item>
-      <title>APECO, TESDA partner for future-ready workforce</title>
-      <link>https://www.philstar.com/business/2026/12/23/2578511/apeco-tesda-partner-future-ready-workforce</link>
-      <guid isPermaLink="false">638f36f14571a998</guid>
-      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
-      <description>News · Philstar Business · Published Dec 22, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Louella Desiderio</dc:creator>
-    </item>
-    <item>
-      <title>AI changed work in 2026 – just not how most predicted</title>
-      <link>https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs</link>
-      <guid isPermaLink="false">32d0850393166b95</guid>
-      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Danielle Abril</dc:creator>
-    </item>
-    <item>
-      <title>How to enjoy the season without starting New Year in debt</title>
-      <link>https://www.sunstar.com.ph/davao/how-to-enjoy-the-season-without-starting-new-year-in-debt</link>
-      <guid isPermaLink="false">44a975a3c255ef39</guid>
-      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
-      <description>News · SunStar · Published Dec 22, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Sun Star Davao Digital</dc:creator>
-    </item>
-    <item>
-      <title>Pueblo de Oro sees overseas buyer share rise to 47%</title>
-      <link>https://bworldonline.com/corporate/2026/12/22/803020/pueblo-de-oro-sees-overseas-buyer-share-rise-to-47/</link>
-      <guid isPermaLink="false">8cf38505122dd5d8</guid>
-      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 22, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Coca-Cola bottler ordered to resume operations as DoLE steps into labor disputes</title>
-      <link>https://bworldonline.com/corporate/2026/12/22/803017/coca-cola-bottler-ordered-to-resume-operations-as-dole-steps-into-labor-disputes/</link>
-      <guid isPermaLink="false">ad48e0dbfe4cb7ca</guid>
-      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 22, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
     </item>
   </channel>
 </rss>
