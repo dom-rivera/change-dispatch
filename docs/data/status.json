@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T02:44:48Z",
+ "generated": "2026-12-30T03:44:50Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -370,7 +370,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-29T22:09:49Z",
+   "newest_item": "2026-12-30T03:00:09Z",
    "stale": false
   },
   {
@@ -382,7 +382,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-30T02:07:18Z",
+   "newest_item": "2026-12-30T03:43:45Z",
    "stale": false
   },
   {
@@ -406,7 +406,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-30T02:07:00Z",
+   "newest_item": "2026-12-30T03:02:52Z",
    "stale": false
   },
   {
@@ -445,7 +445,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-30T01:57:44Z",
+   "newest_item": "2026-12-30T03:22:43Z",
    "stale": false
   },
   {
@@ -454,13 +454,13 @@
    "layer": "news",
    "ok": true,
    "found": 30,
-   "kept": 2,
+   "kept": 3,
    "error": null,
    "feed_used": [
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-30T02:41:15Z",
+   "newest_item": "2026-12-30T03:35:23Z",
    "stale": false
   },
   {

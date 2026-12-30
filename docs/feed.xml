@@ -6,13 +6,23 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:44:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:44:50 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>DOLE to employers: Release 13th month pay or face penalties</title>
+      <link>https://www.gmanetwork.com/news/money/companies/1014103/dole-to-employers-release-13th-month-pay-or-face-penalties/story/</link>
+      <guid isPermaLink="false">2e8da92819f50720</guid>
+      <pubDate>Wed, 30 Dec 2026 03:44:50 GMT</pubDate>
+      <description>News · GMA News · Published Dec 30, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
     <item>
       <title>Do you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain future</title>
       <link>https://www.theguardian.com/business/2026/dec/29/do-you-work-for-poundstretcher-tell-us-how-youre-affected</link>
@@ -640,16 +650,6 @@
       <category>AI at work</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Hou Yue, Mohd Ali Samsudin, Kok Ming Goh, Junaidi Abdullah</dc:creator>
-    </item>
-    <item>
-      <title>Career Adaptation Perspective on Policing: Occupational Self-Efficacy as an Indirect Link and Psychological Capital as a Moderator of the Association Between Career Adaptability and Meaningful Work</title>
-      <link>https://www.mdpi.com/2076-328X/16/12/2456/pdf</link>
-      <guid isPermaLink="false">4678aa4995f9605b</guid>
-      <pubDate>Tue, 22 Dec 2026 08:54:46 GMT</pubDate>
-      <description>Peer-reviewed · Behavioral Sciences · Published Dec 21, 2026 · Free to read. Topics: Self-efficacy.</description>
-      <category>Peer-reviewed</category>
-      <category>Self-efficacy</category>
-      <dc:creator>Zane Asher Green, Murat Yıldırım, Zafer Güney Çağış, Farzana Ashraf, Carlos Laranjeira, Juan Camilo Gómez-Salgado</dc:creator>
     </item>
   </channel>
 </rss>

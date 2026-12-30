@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T02:44:48Z",
- "count": 772,
+ "generated": "2026-12-30T03:44:50Z",
+ "count": 773,
  "topics": [
   {
    "id": "change-readiness",
@@ -107,6 +107,36 @@
     "first_page": "2919",
     "last_page": "2933",
     "doi": "https://doi.org/10.30892/gtg.68426-1907"
+   }
+  },
+  {
+   "id": "2e8da92819f50720",
+   "title": "DOLE to employers: Release 13th month pay or face penalties",
+   "url": "https://www.gmanetwork.com/news/money/companies/1014103/dole-to-employers-release-13th-month-pay-or-face-penalties/story/",
+   "source": "GMA News",
+   "source_id": "gma-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-30T03:29:38Z",
+   "first_seen": "2026-12-30T03:44:50Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "13th month pay",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "GMA News",
+    "authors": []
    }
   },
   {
