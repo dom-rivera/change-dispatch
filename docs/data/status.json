@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T03:44:50Z",
+ "generated": "2026-12-30T09:20:47Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -156,8 +156,8 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 271,
-   "kept": 97,
+   "found": 273,
+   "kept": 98,
    "error": null,
    "results_per_phrase": {
     "readiness for change": 24,
@@ -165,11 +165,11 @@
     "organizational readiness": 25,
     "commitment to change": 3,
     "change self-efficacy": 3,
-    "change efficacy": 2,
+    "change efficacy": 3,
     "occupational self-efficacy": 6,
-    "openness to change": 9,
+    "openness to change": 10,
     "resistance to change": 25,
-    "attitudes toward change": 2,
+    "attitudes toward change": 3,
     "change cynicism": 0,
     "organizational change": 25,
     "change management": 25,
@@ -185,14 +185,14 @@
     "leadership development": 25,
     "remote work": 25,
     "hybrid work": 25,
-    "reskilling": 17,
+    "reskilling": 18,
     "upskilling": 25,
     "job redesign": 0,
     "nudge": 25,
     "status quo bias": 3,
     "loss aversion": 23
    },
-   "dropped_low_h_index": 164,
+   "dropped_low_h_index": 166,
    "min_h_index": 30,
    "newest_item": "2027-01-01T00:00:00Z",
    "stale": false
@@ -202,7 +202,7 @@
    "name": "Philippine research search",
    "layer": "research",
    "ok": true,
-   "found": 57,
+   "found": 58,
    "kept": 6,
    "error": null,
    "results_per_phrase": {
@@ -220,7 +220,7 @@
    },
    "dropped_low_h_index": 63,
    "min_h_index": 30,
-   "newest_item": "2026-12-25T00:00:00Z",
+   "newest_item": "2026-12-30T00:00:00Z",
    "stale": false
   },
   {
@@ -310,7 +310,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2026-12-29T16:00:00Z",
+   "newest_item": "2026-12-30T07:58:00Z",
    "stale": false
   },
   {
@@ -322,7 +322,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.bworldonline.com/feed/",
-   "newest_item": "2026-12-29T16:02:11Z",
+   "newest_item": "2026-12-30T05:18:09Z",
    "stale": false
   },
   {
@@ -355,7 +355,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-29T22:09:49Z",
+   "newest_item": "2026-12-30T08:00:16Z",
    "stale": false
   },
   {
@@ -370,7 +370,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-30T03:00:09Z",
+   "newest_item": "2026-12-30T08:00:16Z",
    "stale": false
   },
   {
@@ -382,7 +382,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-30T03:43:45Z",
+   "newest_item": "2026-12-30T06:38:21Z",
    "stale": false
   },
   {
@@ -406,7 +406,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-30T03:02:52Z",
+   "newest_item": "2026-12-30T09:00:10Z",
    "stale": false
   },
   {
@@ -438,14 +438,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 17,
+   "found": 18,
    "kept": 1,
    "error": null,
    "feed_used": [
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-30T03:22:43Z",
+   "newest_item": "2026-12-30T08:55:14Z",
    "stale": false
   },
   {
@@ -454,13 +454,13 @@
    "layer": "news",
    "ok": true,
    "found": 30,
-   "kept": 3,
+   "kept": 2,
    "error": null,
    "feed_used": [
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-30T03:35:23Z",
+   "newest_item": "2026-12-30T09:10:29Z",
    "stale": false
   },
   {
@@ -477,11 +477,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 7,
-   "kept": 1,
+   "found": 4,
+   "kept": 0,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-30T02:16:25Z",
+   "newest_item": "2026-12-30T08:58:38Z",
    "stale": false
   },
   {

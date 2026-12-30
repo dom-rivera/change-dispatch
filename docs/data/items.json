@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T03:44:50Z",
- "count": 773,
+ "generated": "2026-12-30T09:20:47Z",
+ "count": 778,
  "topics": [
   {
    "id": "change-readiness",
@@ -137,6 +137,115 @@
     "kind": "news",
     "container": "GMA News",
     "authors": []
+   }
+  },
+  {
+   "id": "d4f9d638f8e0e75e",
+   "title": "Mapping interdependencies among challenges to artificial intelligence adoption in drug discovery",
+   "url": "https://www.nature.com/articles/s41599-026-08833-1_reference.pdf",
+   "source": "Humanities and Social Sciences Communications",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-30T00:00:00Z",
+   "first_seen": "2026-11-10T05:10:30Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "artificial intelligence adoption",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Lara Alhajj",
+     "Labaran Isiaku",
+     "Abubakar Sadiq Muhammad",
+     "Jana Alhajj",
+     "Abdillahi Mohamoud Sheikh Muse"
+    ],
+    "container": "Humanities and Social Sciences Communications",
+    "first_page": "2860",
+    "doi": "https://doi.org/10.1057/s41599-026-08833-1"
+   }
+  },
+  {
+   "id": "679b879e078dec17",
+   "title": "Workforce reskilling and training-finance optimization for Laem Chabang Port Phase 3: a scenario-based MILP framework",
+   "url": "https://www.nature.com/articles/s41599-026-09549-y_reference.pdf",
+   "source": "Humanities and Social Sciences Communications",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-30T00:00:00Z",
+   "first_seen": "2026-11-17T18:46:45Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "reskilling",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Taisith Kruasom",
+     "Sumalee Ngeoywijit",
+     "Jarun Bootdachi"
+    ],
+    "container": "Humanities and Social Sciences Communications",
+    "first_page": "3279",
+    "doi": "https://doi.org/10.1057/s41599-026-09549-y"
+   }
+  },
+  {
+   "id": "929aef30611690d3",
+   "title": "Generative AI and journalistic practices in China: individual choices, organisational attitudes, and the media environment",
+   "url": "https://www.nature.com/articles/s41599-026-09746-9_reference.pdf",
+   "source": "Humanities and Social Sciences Communications",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-30T00:00:00Z",
+   "first_seen": "2026-12-05T18:26:35Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "generative ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Eugene Ch’ng",
+     "Yibing You"
+    ],
+    "container": "Humanities and Social Sciences Communications",
+    "first_page": "3418",
+    "doi": "https://doi.org/10.1057/s41599-026-09746-9"
    }
   },
   {
@@ -400,6 +509,141 @@
    }
   },
   {
+   "id": "e789e04da87dbe24",
+   "title": "Mapping Digital Transformation, AI-Enabled HRM, and Employee Well-Being in Banking and Financial Services: A Bibliometric Analysis",
+   "url": "https://f1000research.com/articles/15-2126/pdf",
+   "source": "F1000Research",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-30T09:20:47Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change",
+    "well-being",
+    "ai-at-work"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    },
+    "well-being": {
+     "phrase": "employee well-being",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Thanh Hung Pham",
+     "Thi-Yen Do",
+     "Thien-Ly Duong-Vo",
+     "Hsin‐Kuang Chi",
+     "Kuo-Chung Huang"
+    ],
+    "container": "F1000Research",
+    "volume": "15",
+    "first_page": "2126",
+    "doi": "https://doi.org/10.12688/f1000research.195788.1"
+   }
+  },
+  {
+   "id": "42396932000dd5ef",
+   "title": "Expected or volunteered? Job satisfaction matters less for innovative work behaviour under perceived transformational leadership",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0001691826022262/pdf",
+   "source": "Acta Psychologica",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-30T09:20:47Z",
+   "window_days": 60,
+   "topics": [
+    "leadership",
+    "well-being"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    },
+    "well-being": {
+     "phrase": "job satisfaction",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Tong Wang",
+     "Kuah Yoke Chin",
+     "Zi Wen Vivien Wong",
+     "Lai Soon Wong"
+    ],
+    "container": "Acta Psychologica",
+    "volume": "272",
+    "first_page": "108424",
+    "last_page": "108424",
+    "doi": "https://doi.org/10.1016/j.actpsy.2026.108424"
+   }
+  },
+  {
+   "id": "fe3c768c5e3bed88",
+   "title": "Transformational leadership on frugal innovation: the mediating role of knowledge management processes and moderating role of market turbulence in emerging markets",
+   "url": "https://doi.org/10.1080/23311975.2026.2779404",
+   "source": "Cogent Business & Management",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-30T09:20:47Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Mohammad Khaleel Okour",
+     "Mohammad O. Al-Smadi",
+     "Muneer Alrwashdeh",
+     "Lu’ay Al-Mu’ani"
+    ],
+    "container": "Cogent Business & Management",
+    "volume": "13",
+    "issue": "1",
+    "first_page": "2779404",
+    "doi": "https://doi.org/10.1080/23311975.2026.2779404"
+   }
+  },
+  {
    "id": "6900d5b1babdf396",
    "title": "BSP rolls out support for rural bank mergers",
    "url": "https://www.philstar.com/business/2026/12/29/2579638/bsp-rolls-out-support-rural-bank-mergers",
@@ -573,6 +817,47 @@
     "volume": "17",
     "first_page": "2008022",
     "doi": "https://doi.org/10.3389/fpsyg.2026.2008022"
+   }
+  },
+  {
+   "id": "59638897aaf771dd",
+   "title": "PENGEMBANGAN KOMPETENSI PENDIDIK MELALUI ANALISIS KEBUTUHAN PELATIHAN, METODE PELATIHAN, SERTA PROGRAM UPSKILLING DAN RESKILLING",
+   "url": "https://journal.unpas.ac.id/index.php/pendas/article/view/79319",
+   "source": "Pendas: Jurnal Ilmiah Pendidikan Dasar",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-30T09:20:47Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "reskilling",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Nanang Kosim",
+     "Siti Sari Fitriani",
+     "Kurnia Setia Sari",
+     "Tita Perianti",
+     "Muhyidin"
+    ],
+    "container": "Pendas: Jurnal Ilmiah Pendidikan Dasar",
+    "volume": "11",
+    "issue": "4",
+    "first_page": "501",
+    "last_page": "515",
+    "doi": "https://doi.org/10.23969/jp.v11i04.79319"
    }
   },
   {
@@ -761,6 +1046,50 @@
     "first_page": "1225",
     "last_page": "1263",
     "doi": "https://doi.org/10.30828/real.2042973"
+   }
+  },
+  {
+   "id": "0a1398e0972bc837",
+   "title": "AI Use and Innovative Work Behavior Among Rural Teachers: The Roles of Creative Self-Efficacy, Technostress, and AI Literacy",
+   "url": "https://www.mdpi.com/2076-328X/17/1/31/pdf",
+   "source": "Behavioral Sciences",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-30T09:20:47Z",
+   "window_days": 60,
+   "topics": [
+    "self-efficacy",
+    "ai-at-work"
+   ],
+   "why": {
+    "self-efficacy": {
+     "phrase": "self-efficacy",
+     "kind": "weak",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "technostress",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Zicheng Wang",
+     "Sizhen Chen",
+     "Huiting Liu"
+    ],
+    "container": "Behavioral Sciences",
+    "volume": "17",
+    "issue": "1",
+    "first_page": "31",
+    "doi": "https://doi.org/10.3390/bs0004777031"
    }
   },
   {
@@ -1852,47 +2181,6 @@
    }
   },
   {
-   "id": "12c694d975c81dd0",
-   "title": "Humble leadership and employee deviant innovation: the roles of psychological safety, work engagement, and attribution tendency",
-   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1961703/pdf",
-   "source": "Frontiers in Psychology",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-22T00:00:00Z",
-   "first_seen": "2026-12-23T16:53:12Z",
-   "window_days": 60,
-   "topics": [
-    "well-being",
-    "psych-safety"
-   ],
-   "why": {
-    "well-being": {
-     "phrase": "work engagement",
-     "kind": "strong",
-     "in_title": true
-    },
-    "psych-safety": {
-     "phrase": "psychological safety",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Jianing Dong"
-    ],
-    "container": "Frontiers in Psychology",
-    "volume": "17",
-    "first_page": "1961703",
-    "doi": "https://doi.org/10.3389/fpsyg.2026.1961703"
-   }
-  },
-  {
    "id": "c2c3276a245a690d",
    "title": "Latent profiles of artificial intelligence ethical awareness among clinical nurses: a cross-sectional study",
    "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2038909/pdf",
@@ -2090,6 +2378,47 @@
     "volume": "17",
     "first_page": "1905265",
     "doi": "https://doi.org/10.3389/fpsyg.2026.1905265"
+   }
+  },
+  {
+   "id": "12c694d975c81dd0",
+   "title": "Humble leadership and employee deviant innovation: the roles of psychological safety, work engagement, and attribution tendency",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1961703/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-23T16:53:12Z",
+   "window_days": 60,
+   "topics": [
+    "well-being",
+    "psych-safety"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "work engagement",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Jianing Dong"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "1961703",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1961703"
    }
   },
   {
@@ -2393,6 +2722,42 @@
    }
   },
   {
+   "id": "1915b7995a6cd549",
+   "title": "AI upskilling, human–AI collaboration and sustainable supply chain performance in Jordanian logistics and industrial SMEs",
+   "url": "https://doi.org/10.1007/s43621-026-05494-7",
+   "source": "Discover Sustainability",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-22T08:54:46Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "upskilling",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Muna Bassam Gharaibeh",
+     "Mo'’ath Naser Magableh",
+     "Aladeen Yousef Rashid Hmoud",
+     "Jamal Daoud Abu-Doleh"
+    ],
+    "container": "Discover Sustainability",
+    "doi": "https://doi.org/10.1007/s43621-026-05494-7"
+   }
+  },
+  {
    "id": "61dc0164b174cb08",
    "title": "Principal transformational Leadership and Digital Literacy as Determinants of Improved Elementary School Teacher Performance",
    "url": "https://doi.org/10.25217/ji.v11i3.8400",
@@ -2429,42 +2794,6 @@
     "first_page": "267",
     "last_page": "282",
     "doi": "https://doi.org/10.25217/ji.v11i3.8400"
-   }
-  },
-  {
-   "id": "1915b7995a6cd549",
-   "title": "AI upskilling, human–AI collaboration and sustainable supply chain performance in Jordanian logistics and industrial SMEs",
-   "url": "https://doi.org/10.1007/s43621-026-05494-7",
-   "source": "Discover Sustainability",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-21T00:00:00Z",
-   "first_seen": "2026-12-22T08:54:46Z",
-   "window_days": 60,
-   "topics": [
-    "future-of-work"
-   ],
-   "why": {
-    "future-of-work": {
-     "phrase": "upskilling",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Muna Bassam Gharaibeh",
-     "Mo'’ath Naser Magableh",
-     "Aladeen Yousef Rashid Hmoud",
-     "Jamal Daoud Abu-Doleh"
-    ],
-    "container": "Discover Sustainability",
-    "doi": "https://doi.org/10.1007/s43621-026-05494-7"
    }
   },
   {
@@ -4030,45 +4359,6 @@
    }
   },
   {
-   "id": "0e429f1b0552fbd2",
-   "title": "Perceived teacher leadership and university students’ AI use: integrating leadership theory and the technology acceptance model",
-   "url": "https://www.nature.com/articles/s41598-026-83395-5_reference.pdf",
-   "source": "Scientific Reports",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-16T00:00:00Z",
-   "first_seen": "2026-12-17T08:27:25Z",
-   "window_days": 60,
-   "topics": [
-    "openness-to-change",
-    "ai-at-work"
-   ],
-   "why": {
-    "openness-to-change": {
-     "phrase": "technology acceptance",
-     "kind": "strong",
-     "in_title": true
-    },
-    "ai-at-work": {
-     "phrase": "ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Jun Cao"
-    ],
-    "container": "Scientific Reports",
-    "doi": "https://doi.org/10.1038/s41598-026-83395-5"
-   }
-  },
-  {
    "id": "7ee54241b4460f9e",
    "title": "A necessary condition analysis of project success: the role of authentic leadership, team psychological safety, and entrepreneurial self-efficacy",
    "url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2778125?needAccess=true",
@@ -4164,6 +4454,45 @@
     "volume": "13",
     "first_page": "2037539",
     "doi": "https://doi.org/10.3389/fmed.2026.2037539"
+   }
+  },
+  {
+   "id": "0e429f1b0552fbd2",
+   "title": "Perceived teacher leadership and university students’ AI use: integrating leadership theory and the technology acceptance model",
+   "url": "https://www.nature.com/articles/s41598-026-83395-5_reference.pdf",
+   "source": "Scientific Reports",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-17T08:27:25Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change",
+    "ai-at-work"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "technology acceptance",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Jun Cao"
+    ],
+    "container": "Scientific Reports",
+    "doi": "https://doi.org/10.1038/s41598-026-83395-5"
    }
   },
   {
@@ -5831,6 +6160,7 @@
     "container": "Frontiers in Psychology",
     "volume": "17",
     "first_page": "2029702",
+    "last_page": "2029702",
     "doi": "https://doi.org/10.3389/fpsyg.2026.2029702"
    }
   },
@@ -5985,6 +6315,7 @@
     "container": "Frontiers in Psychiatry",
     "volume": "17",
     "first_page": "1999176",
+    "last_page": "1999176",
     "doi": "https://doi.org/10.3389/fpsyt.2026.1999176"
    }
   },
@@ -6021,6 +6352,7 @@
     "container": "Frontiers in Psychology",
     "volume": "17",
     "first_page": "2032816",
+    "last_page": "2032816",
     "doi": "https://doi.org/10.3389/fpsyg.2026.2032816"
    }
   },
@@ -9392,40 +9724,6 @@
    }
   },
   {
-   "id": "929aef30611690d3",
-   "title": "Generative AI and journalistic practices in China: individual choices, organisational attitudes, and the media environment",
-   "url": "https://www.nature.com/articles/s41599-026-09746-9_reference.pdf",
-   "source": "Humanities and Social Sciences Communications",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-04T00:00:00Z",
-   "first_seen": "2026-12-05T18:26:35Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "generative ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Eugene Ch’ng",
-     "Yibing You"
-    ],
-    "container": "Humanities and Social Sciences Communications",
-    "doi": "https://doi.org/10.1057/s41599-026-09746-9"
-   }
-  },
-  {
    "id": "39a3c476bb592b9a",
    "title": "AI as a New Voice in the Multidisciplinary Team: An Interpretative Phenomenological Study of Interprofessional Collaboration in Mental Health Practice",
    "url": "https://www.mdpi.com/2039-4403/16/12/449/pdf",
@@ -9760,6 +10058,45 @@
    }
   },
   {
+   "id": "bc0ae4e1bcb57ca3",
+   "title": "Generative AI Acceptance for Learning-Material Design Across Three Disciplinary–Institutional Contexts: Symmetric, Configurational and Predictive Evidence",
+   "url": "https://www.mdpi.com/2227-7102/16/12/2080/pdf",
+   "source": "Education Sciences",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-03T00:00:00Z",
+   "first_seen": "2026-12-04T11:04:53Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "ai acceptance",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Dang-Nhac Lu",
+     "Nhat-Quang Le",
+     "Gia-Bao Lu",
+     "Tuan-Ha Vu"
+    ],
+    "container": "Education Sciences",
+    "volume": "16",
+    "issue": "12",
+    "first_page": "2080",
+    "doi": "https://doi.org/10.3390/educsci16122080"
+   }
+  },
+  {
    "id": "192bf6a6e9281f92",
    "title": "Acceptance of artificial intelligence techniques for evaluating mind maps by secondary and higher education teachers in the Moroccan context",
    "url": "https://link.springer.com/content/pdf/10.1007/s44217-026-02533-3.pdf",
@@ -9802,45 +10139,6 @@
     "issue": "1",
     "first_page": "1441",
     "doi": "https://doi.org/10.1007/s44217-026-02533-3"
-   }
-  },
-  {
-   "id": "bc0ae4e1bcb57ca3",
-   "title": "Generative AI Acceptance for Learning-Material Design Across Three Disciplinary–Institutional Contexts: Symmetric, Configurational and Predictive Evidence",
-   "url": "https://www.mdpi.com/2227-7102/16/12/2080/pdf",
-   "source": "Education Sciences",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-03T00:00:00Z",
-   "first_seen": "2026-12-04T11:04:53Z",
-   "window_days": 60,
-   "topics": [
-    "openness-to-change"
-   ],
-   "why": {
-    "openness-to-change": {
-     "phrase": "ai acceptance",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Dang-Nhac Lu",
-     "Nhat-Quang Le",
-     "Gia-Bao Lu",
-     "Tuan-Ha Vu"
-    ],
-    "container": "Education Sciences",
-    "volume": "16",
-    "issue": "12",
-    "first_page": "2080",
-    "doi": "https://doi.org/10.3390/educsci16122080"
    }
   },
   {
@@ -16815,6 +17113,47 @@
    }
   },
   {
+   "id": "450deb1b8ee3bcca",
+   "title": "Cognition and Attitudes of Young and Middle-Aged Teachers Towards AI in Medical Education: A Cross-Sectional Study",
+   "url": "https://doi.org/10.1177/23821205261506802",
+   "source": "Journal of Medical Education and Curricular Development",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-18T00:00:00Z",
+   "first_seen": "2026-11-19T18:41:48Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Yao Wang",
+     "Gaojie Liu",
+     "Y. Luo",
+     "Lili Zhang",
+     "Jie Long",
+     "Hongjun Ba"
+    ],
+    "container": "Journal of Medical Education and Curricular Development",
+    "volume": "13",
+    "first_page": "23821205261506802",
+    "last_page": "23821205261506802",
+    "doi": "https://doi.org/10.1177/23821205261506802"
+   }
+  },
+  {
    "id": "a192cfdc00d79970",
    "title": "Digital responsibility convergence and technostress among Chinese homeroom teachers: a qualitative study",
    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1988832/pdf",
@@ -16893,47 +17232,6 @@
     "first_page": "100902",
     "last_page": "100902",
     "doi": "https://doi.org/10.1016/j.ssmqr.2026.100902"
-   }
-  },
-  {
-   "id": "450deb1b8ee3bcca",
-   "title": "Cognition and Attitudes of Young and Middle-Aged Teachers Towards AI in Medical Education: A Cross-Sectional Study",
-   "url": "https://doi.org/10.1177/23821205261506802",
-   "source": "Journal of Medical Education and Curricular Development",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-18T00:00:00Z",
-   "first_seen": "2026-11-19T18:41:48Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Yao Wang",
-     "Gaojie Liu",
-     "Y. Luo",
-     "Lili Zhang",
-     "Jie Long",
-     "Hongjun Ba"
-    ],
-    "container": "Journal of Medical Education and Curricular Development",
-    "volume": "13",
-    "first_page": "23821205261506802",
-    "last_page": "23821205261506802",
-    "doi": "https://doi.org/10.1177/23821205261506802"
    }
   },
   {
@@ -17695,41 +17993,6 @@
     "kind": "news",
     "container": "CNA",
     "authors": []
-   }
-  },
-  {
-   "id": "679b879e078dec17",
-   "title": "Workforce reskilling and training-finance optimization for Laem Chabang Port Phase 3: a scenario-based MILP framework",
-   "url": "https://www.nature.com/articles/s41599-026-09549-y_reference.pdf",
-   "source": "Humanities and Social Sciences Communications",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-16T00:00:00Z",
-   "first_seen": "2026-11-17T18:46:45Z",
-   "window_days": 60,
-   "topics": [
-    "future-of-work"
-   ],
-   "why": {
-    "future-of-work": {
-     "phrase": "reskilling",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Taisith Kruasom",
-     "Sumalee Ngeoywijit",
-     "Jarun Bootdachi"
-    ],
-    "container": "Humanities and Social Sciences Communications",
-    "doi": "https://doi.org/10.1057/s41599-026-09549-y"
    }
   },
   {
@@ -23820,43 +24083,6 @@
     "first_page": "1999813",
     "last_page": "1999813",
     "doi": "https://doi.org/10.3389/fpsyg.2026.1999813"
-   }
-  },
-  {
-   "id": "d4f9d638f8e0e75e",
-   "title": "Mapping interdependencies among challenges to artificial intelligence adoption in drug discovery",
-   "url": "https://www.nature.com/articles/s41599-026-08833-1_reference.pdf",
-   "source": "Humanities and Social Sciences Communications",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-10-26T00:00:00Z",
-   "first_seen": "2026-11-10T05:10:30Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "artificial intelligence adoption",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Lara Alhajj",
-     "Labaran Isiaku",
-     "Abubakar Sadiq Muhammad",
-     "Jana Alhajj",
-     "Abdillahi Mohamoud Sheikh Muse"
-    ],
-    "container": "Humanities and Social Sciences Communications",
-    "doi": "https://doi.org/10.1057/s41599-026-08833-1"
    }
   },
   {
