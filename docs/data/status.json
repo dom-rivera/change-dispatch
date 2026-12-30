@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T17:34:26Z",
+ "generated": "2026-12-30T02:44:48Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -156,31 +156,31 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 273,
+   "found": 271,
    "kept": 97,
    "error": null,
    "results_per_phrase": {
-    "readiness for change": 25,
+    "readiness for change": 24,
     "change readiness": 7,
     "organizational readiness": 25,
     "commitment to change": 3,
     "change self-efficacy": 3,
     "change efficacy": 2,
     "occupational self-efficacy": 6,
-    "openness to change": 10,
+    "openness to change": 9,
     "resistance to change": 25,
     "attitudes toward change": 2,
     "change cynicism": 0,
     "organizational change": 25,
     "change management": 25,
-    "change fatigue": 8,
+    "change fatigue": 7,
     "psychological safety": 25,
     "technostress": 25,
     "AI adoption employees": 0,
     "attitudes toward AI": 25,
     "AI acceptance": 25,
     "technology acceptance employees": 1,
-    "change leadership": 8,
+    "change leadership": 7,
     "transformational leadership": 25,
     "leadership development": 25,
     "remote work": 25,
@@ -192,7 +192,7 @@
     "status quo bias": 3,
     "loss aversion": 23
    },
-   "dropped_low_h_index": 165,
+   "dropped_low_h_index": 164,
    "min_h_index": 30,
    "newest_item": "2027-01-01T00:00:00Z",
    "stale": false
@@ -202,23 +202,23 @@
    "name": "Philippine research search",
    "layer": "research",
    "ok": true,
-   "found": 58,
+   "found": 57,
    "kept": 6,
    "error": null,
    "results_per_phrase": {
-    "employees": 17,
-    "workplace": 15,
+    "employees": 16,
+    "workplace": 13,
     "organizational": 25,
     "work engagement": 1,
-    "burnout": 2,
+    "burnout": 1,
     "leadership": 25,
     "job satisfaction": 4,
     "teachers": 25,
-    "nurses": 20,
+    "nurses": 19,
     "self-efficacy": 10,
     "change": 25
    },
-   "dropped_low_h_index": 65,
+   "dropped_low_h_index": 63,
    "min_h_index": 30,
    "newest_item": "2026-12-25T00:00:00Z",
    "stale": false
@@ -228,7 +228,7 @@
    "name": "PsyArXiv",
    "layer": "preprint",
    "ok": true,
-   "found": 222,
+   "found": 175,
    "kept": 2,
    "error": null,
    "newest_item": "2026-12-03T16:46:28Z",
@@ -298,7 +298,7 @@
     "https://theconversation.com/topics/automation-4443/articles.atom",
     "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"
    ],
-   "newest_item": "2026-12-28T23:34:29Z",
+   "newest_item": "2026-12-29T18:38:14Z",
    "stale": false
   },
   {
@@ -355,7 +355,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2026-12-29T17:00:03Z",
+   "newest_item": "2026-12-29T22:09:49Z",
    "stale": false
   },
   {
@@ -370,7 +370,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-29T17:23:37Z",
+   "newest_item": "2026-12-29T22:09:49Z",
    "stale": false
   },
   {
@@ -382,7 +382,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2026-12-29T16:18:28Z",
+   "newest_item": "2026-12-30T02:07:18Z",
    "stale": false
   },
   {
@@ -394,7 +394,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.npr.org/1006/rss.xml",
-   "newest_item": "2026-12-29T10:00:00Z",
+   "newest_item": "2026-12-29T21:44:59Z",
    "stale": false
   },
   {
@@ -406,7 +406,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-29T16:16:44Z",
+   "newest_item": "2026-12-30T02:07:00Z",
    "stale": false
   },
   {
@@ -445,7 +445,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-29T14:00:00Z",
+   "newest_item": "2026-12-30T01:57:44Z",
    "stale": false
   },
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-29T17:06:49Z",
+   "newest_item": "2026-12-30T02:41:15Z",
    "stale": false
   },
   {
@@ -477,11 +477,11 @@
    "name": "SunStar",
    "layer": "news",
    "ok": true,
-   "found": 29,
-   "kept": 2,
+   "found": 7,
+   "kept": 1,
    "error": null,
    "feed_used": "https://www.sunstar.com.ph/feed",
-   "newest_item": "2026-12-29T16:55:59Z",
+   "newest_item": "2026-12-30T02:16:25Z",
    "stale": false
   },
   {
@@ -493,7 +493,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2026-12-29T11:52:00Z",
+   "newest_item": "2026-12-30T01:59:00Z",
    "stale": false
   }
  ]
