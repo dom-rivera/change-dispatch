@@ -6,13 +6,23 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:19:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:48:12 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Fed warns of persistent US inflation as further rate hikes loom in 2027</title>
+      <link>https://www.malaymail.com/news/money/2026/12/31/fed-warns-of-persistent-us-inflation-as-further-rate-hikes-loom-in-2027/249037</link>
+      <guid isPermaLink="false">6c5319470657ecfd</guid>
+      <pubDate>Thu, 31 Dec 2026 02:48:12 GMT</pubDate>
+      <description>News · Malay Mail (Money) · Published Dec 31, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+    </item>
     <item>
       <title>DILG, DavNor dispute Panabo Mayor Relampagos' return</title>
       <link>https://www.sunstar.com.ph/davao/dilg-davnor-dispute-panabo-mayor-relampagos-return</link>
@@ -640,16 +650,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>ctulipat</dc:creator>
-    </item>
-    <item>
-      <title>‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’</title>
-      <link>https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai</link>
-      <guid isPermaLink="false">f6b4cd6634bd208b</guid>
-      <pubDate>Tue, 22 Dec 2026 17:16:04 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
-      <category>News</category>
-      <category>AI at work</category>
-      <dc:creator>Taylor Telford</dc:creator>
     </item>
   </channel>
 </rss>

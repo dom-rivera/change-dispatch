@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T17:19:42Z",
- "count": 783,
+ "generated": "2026-12-31T02:48:12Z",
+ "count": 784,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,36 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "6c5319470657ecfd",
+   "title": "Fed warns of persistent US inflation as further rate hikes loom in 2027",
+   "url": "https://www.malaymail.com/news/money/2026/12/31/fed-warns-of-persistent-us-inflation-as-further-rate-hikes-loom-in-2027/249037",
+   "source": "Malay Mail (Money)",
+   "source_id": "malay-mail",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-31T02:36:00Z",
+   "first_seen": "2026-12-31T02:48:12Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "labour market",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "container": "Malay Mail",
+    "authors": []
+   }
+  },
   {
    "id": "74bea2d2f1fede6a",
    "title": "SUSTAINABLE E-LEADERSHIP AND ORGANIZATIONAL TRANSFORMATION: THE ROLES OF FLEXIBILITY, DIGITALIZATION, AND CULTURE IN ENHANCING OPERATIONAL EFFICIENCY",
