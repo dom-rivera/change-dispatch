@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T02:48:12Z",
+ "generated": "2026-12-31T03:53:52Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -370,7 +370,7 @@
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2026-12-31T00:01:34Z",
+   "newest_item": "2026-12-31T03:00:38Z",
    "stale": false
   },
   {
@@ -406,7 +406,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2026-12-31T01:53:02Z",
+   "newest_item": "2026-12-31T03:13:07Z",
    "stale": false
   },
   {
@@ -438,14 +438,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 10,
-   "kept": 0,
+   "found": 17,
+   "kept": 1,
    "error": null,
-   "feed_used": "https://www.rappler.com/feed/",
-   "feeds_failed": [
-    "https://www.rappler.com/business/feed/: 403 Client Error: Forbidden for url: https://www.rappler.com/business/feed/"
+   "feed_used": [
+    "https://www.rappler.com/feed/",
+    "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2026-12-31T02:37:27Z",
+   "newest_item": "2026-12-31T03:23:56Z",
    "stale": false
   },
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2026-12-31T02:09:48Z",
+   "newest_item": "2026-12-31T03:11:30Z",
    "stale": false
   },
   {
