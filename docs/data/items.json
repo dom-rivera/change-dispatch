@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T03:53:52Z",
- "count": 784,
+ "generated": "2026-12-31T09:26:56Z",
+ "count": 788,
  "topics": [
   {
    "id": "change-readiness",
@@ -137,6 +137,48 @@
     "first_page": "2919",
     "last_page": "2933",
     "doi": "https://doi.org/10.30892/gtg.68426-1907"
+   }
+  },
+  {
+   "id": "03d3fe9adfda4c0a",
+   "title": "Generation Z Nurses’ Readiness for Nurse Manager Roles in Indonesia: A Cross-Sectional Study",
+   "url": "https://ejournal.undip.ac.id/index.php/medianers/article/view/78751",
+   "source": "Nurse Media Journal of Nursing",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-31T00:00:00Z",
+   "first_seen": "2026-12-31T09:26:56Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "readiness",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Kholid Rosyidi Muhammad Nur",
+     "Nurfika Asmaningrum",
+     "Dodi Wijaya",
+     "Yulia Kurniawati",
+     "Murni Hermawaty Sitanggang",
+     "Dicky Endrian Kurniawan",
+     "Charuwan Kritpracha",
+     "Muhammad Kamil Che Hasan"
+    ],
+    "container": "Nurse Media Journal of Nursing",
+    "volume": "16",
+    "issue": "3",
+    "doi": "https://doi.org/10.14710/nmjn.v16i3.78751"
    }
   },
   {
@@ -300,6 +342,44 @@
    }
   },
   {
+   "id": "cfae1c05d998a347",
+   "title": "Developing a context-specific model of organizational readiness for implementing knowledge translation in leading Iranian medical universities: a three-round Delphi study",
+   "url": "https://doi.org/10.1186/s12961-026-01548-4",
+   "source": "Health Research Policy and Systems",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-30T00:00:00Z",
+   "first_seen": "2026-11-28T17:49:35Z",
+   "window_days": 60,
+   "topics": [
+    "change-readiness"
+   ],
+   "why": {
+    "change-readiness": {
+     "phrase": "organizational readiness",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ali Sadatmoosavi",
+     "Hamed Hosseinzadeh",
+     "Oranus Tajedini",
+     "Asghar Tavan",
+     "Mohammad Azami"
+    ],
+    "container": "Health Research Policy and Systems",
+    "first_page": "237",
+    "doi": "https://doi.org/10.1186/s12961-026-01548-4"
+   }
+  },
+  {
    "id": "d4f9d638f8e0e75e",
    "title": "Mapping interdependencies among challenges to artificial intelligence adoption in drug discovery",
    "url": "https://www.nature.com/articles/s41599-026-08833-1_reference.pdf",
@@ -335,6 +415,81 @@
     "container": "Humanities and Social Sciences Communications",
     "first_page": "2860",
     "doi": "https://doi.org/10.1057/s41599-026-08833-1"
+   }
+  },
+  {
+   "id": "953f56cdc3070dd9",
+   "title": "EXPERIENCE-BASED EVALUATIONS OF ACADEMIC STAFF IN ORGANIZATIONAL CHANGE PROCESSES",
+   "url": "https://doi.org/10.17679/inuefd.1811104",
+   "source": "İnönü Üniversitesi Eğitim Fakültesi Dergisi",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-30T00:00:00Z",
+   "first_seen": "2026-12-31T09:26:56Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "organizational change",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ahmet Canan Karakaş",
+     "Necdet Konan"
+    ],
+    "container": "İnönü Üniversitesi Eğitim Fakültesi Dergisi",
+    "volume": "27",
+    "issue": "3",
+    "first_page": "1211",
+    "last_page": "1235",
+    "doi": "https://doi.org/10.17679/inuefd.1811104"
+   }
+  },
+  {
+   "id": "6b10f20ebfa081fb",
+   "title": "From spatial control to structural authority: reconceptualising the legal workplace for a decent remote working environment",
+   "url": "https://doi.org/10.1080/23311886.2026.2783738",
+   "source": "Cogent Social Sciences",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-30T00:00:00Z",
+   "first_seen": "2026-12-31T09:26:56Z",
+   "window_days": 60,
+   "topics": [
+    "future-of-work"
+   ],
+   "why": {
+    "future-of-work": {
+     "phrase": "remote working",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Dao Thi Thu Hang",
+     "Minh Hoang Dang"
+    ],
+    "container": "Cogent Social Sciences",
+    "volume": "12",
+    "issue": "1",
+    "first_page": "2783738",
+    "doi": "https://doi.org/10.1080/23311886.2026.2783738"
    }
   },
   {
@@ -799,7 +954,7 @@
   {
    "id": "fe3c768c5e3bed88",
    "title": "Transformational leadership on frugal innovation: the mediating role of knowledge management processes and moderating role of market turbulence in emerging markets",
-   "url": "https://doi.org/10.1080/23311975.2026.2779404",
+   "url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2026.2779404?needAccess=true",
    "source": "Cogent Business & Management",
    "source_id": "core-search",
    "layer": "research",
@@ -1014,7 +1169,7 @@
   {
    "id": "59638897aaf771dd",
    "title": "PENGEMBANGAN KOMPETENSI PENDIDIK MELALUI ANALISIS KEBUTUHAN PELATIHAN, METODE PELATIHAN, SERTA PROGRAM UPSKILLING DAN RESKILLING",
-   "url": "https://journal.unpas.ac.id/index.php/pendas/article/view/79319",
+   "url": "https://journal.unpas.ac.id/index.php/pendas/article/download/79319/47859",
    "source": "Pendas: Jurnal Ilmiah Pendidikan Dasar",
    "source_id": "core-search",
    "layer": "research",
@@ -1893,6 +2048,44 @@
    }
   },
   {
+   "id": "7a6d34094ed1bdaf",
+   "title": "E-procurement, human resource competence, and whistleblowing systems in public procurement fraud prevention: Does transformational leadership matter? Evidence from statistics Indonesia",
+   "url": "https://journal.uii.ac.id/JAAI/article/download/46990/vol30-no2-art2",
+   "source": "Jurnal Akuntansi & Auditing Indonesia",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-23T00:00:00Z",
+   "first_seen": "2026-12-31T09:26:56Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Karno Karno",
+     "Sri Ningsih"
+    ],
+    "container": "Jurnal Akuntansi & Auditing Indonesia",
+    "volume": "30",
+    "issue": "2",
+    "first_page": "288",
+    "last_page": "302",
+    "doi": "https://doi.org/10.20885/jaai.vol30.iss2.art2"
+   }
+  },
+  {
    "id": "c76668d709e3311f",
    "title": "Beyond the blame reflex: intraoperative stress, responsibility shifting, and psychological safety in the operating room",
    "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.2022709/pdf",
@@ -1963,43 +2156,6 @@
     "volume": "11",
     "first_page": "1935768",
     "doi": "https://doi.org/10.3389/feduc.2026.1935768"
-   }
-  },
-  {
-   "id": "a600f7ae54eac269",
-   "title": "E-procurement, human resource competence, and whistleblowing systems in public procurement fraud prevention: Does transformational leadership matter? Evidence from statistics Indonesia",
-   "url": "https://journal.uii.ac.id/JAAI/article/download/46990/vol30-no2-art2",
-   "source": "Jurnal Akuntansi & Auditing Indonesia",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-23T00:00:00Z",
-   "first_seen": "2026-12-26T08:39:42Z",
-   "window_days": 60,
-   "topics": [
-    "leadership"
-   ],
-   "why": {
-    "leadership": {
-     "phrase": "transformational leadership",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Karno Karno",
-     "Sri Ningsih"
-    ],
-    "container": "Jurnal Akuntansi & Auditing Indonesia",
-    "volume": "30",
-    "issue": "2",
-    "first_page": "288",
-    "last_page": "302"
    }
   },
   {
@@ -2875,45 +3031,6 @@
    }
   },
   {
-   "id": "e52b74ff66b78f65",
-   "title": "Transformational Leadership, Teacher Empowerment, and Conflict Management in Realizing an Adiwiyata School",
-   "url": "https://ejournal.insuriponorogo.ac.id/index.php/scaffolding/article/view/11242/6729",
-   "source": "SCAFFOLDING: Jurnal Pendidikan Islam dan Multikulturalisme",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-21T00:00:00Z",
-   "first_seen": "2026-12-22T08:54:46Z",
-   "window_days": 60,
-   "topics": [
-    "leadership"
-   ],
-   "why": {
-    "leadership": {
-     "phrase": "transformational leadership",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Meilani Bekti Hartanti",
-     "Lilik Ariyanto",
-     "Wiyaka Wiyaka"
-    ],
-    "container": "SCAFFOLDING: Jurnal Pendidikan Islam dan Multikulturalisme",
-    "volume": "8",
-    "issue": "3",
-    "first_page": "718",
-    "last_page": "735",
-    "doi": "https://doi.org/10.37680/scaffolding.v8i3.11242"
-   }
-  },
-  {
    "id": "1915b7995a6cd549",
    "title": "AI upskilling, human–AI collaboration and sustainable supply chain performance in Jordanian logistics and industrial SMEs",
    "url": "https://doi.org/10.1007/s43621-026-05494-7",
@@ -3052,6 +3169,45 @@
     ],
     "container": "OECD social employment and migration working papers",
     "doi": "https://doi.org/10.1787/e292ed1e-en"
+   }
+  },
+  {
+   "id": "e52b74ff66b78f65",
+   "title": "Transformational Leadership, Teacher Empowerment, and Conflict Management in Realizing an Adiwiyata School",
+   "url": "https://ejournal.insuriponorogo.ac.id/index.php/scaffolding/article/view/11242/6729",
+   "source": "SCAFFOLDING: Jurnal Pendidikan Islam dan Multikulturalisme",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-22T08:54:46Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Meilani Bekti Hartanti",
+     "Lilik Ariyanto",
+     "Wiyaka Wiyaka"
+    ],
+    "container": "SCAFFOLDING: Jurnal Pendidikan Islam dan Multikulturalisme",
+    "volume": "8",
+    "issue": "3",
+    "first_page": "718",
+    "last_page": "735",
+    "doi": "https://doi.org/10.37680/scaffolding.v8i3.11242"
    }
   },
   {
@@ -4930,6 +5086,7 @@
     "container": "Frontiers in Artificial Intelligence",
     "volume": "9",
     "first_page": "1971197",
+    "last_page": "1971197",
     "doi": "https://doi.org/10.3389/frai.2026.1971197"
    }
   },
@@ -7235,42 +7392,6 @@
    }
   },
   {
-   "id": "910af939321c7720",
-   "title": "Digital transformation and maturity levels of Turkish container ports",
-   "url": "https://www.emerald.com/mabr/article-pdf/doi/10.1108/MABR-10-2025-0108/12031687/mabr-10-2025-0108en.pdf",
-   "source": "Maritime Business Review",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-10T00:00:00Z",
-   "first_seen": "2026-12-09T14:52:51Z",
-   "window_days": 60,
-   "topics": [
-    "organizational-change"
-   ],
-   "why": {
-    "organizational-change": {
-     "phrase": "digital transformation",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Ömer CANBAZ",
-     "Murat YORULMAZ"
-    ],
-    "container": "Maritime Business Review",
-    "first_page": "1",
-    "last_page": "25",
-    "doi": "https://doi.org/10.1108/mabr-10-2025-0108"
-   }
-  },
-  {
    "id": "05b92345c87d7fca",
    "title": "Attitudes toward artificial intelligence among nursing students: Associations with psychological distress and perceptions of the educational environment",
    "url": "https://www.sciencedirect.com/science/article/pii/S0001691826021050/pdf",
@@ -7311,6 +7432,42 @@
     "first_page": "108303",
     "last_page": "108303",
     "doi": "https://doi.org/10.1016/j.actpsy.2026.108303"
+   }
+  },
+  {
+   "id": "910af939321c7720",
+   "title": "Digital transformation and maturity levels of Turkish container ports",
+   "url": "https://www.emerald.com/mabr/article-pdf/doi/10.1108/MABR-10-2025-0108/12031687/mabr-10-2025-0108en.pdf",
+   "source": "Maritime Business Review",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-09T14:52:51Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ömer CANBAZ",
+     "Murat YORULMAZ"
+    ],
+    "container": "Maritime Business Review",
+    "first_page": "1",
+    "last_page": "25",
+    "doi": "https://doi.org/10.1108/mabr-10-2025-0108"
    }
   },
   {
@@ -11411,6 +11568,49 @@
    }
   },
   {
+   "id": "a7262b4efc2eebfe",
+   "title": "Artificial Intelligence: Uses, Perceptions, and Links to Well-Being Amongst Older Adult Employees",
+   "url": "https://doi.org/10.1093/geroni/igag127.2667",
+   "source": "Innovation in Aging",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-31T09:26:56Z",
+   "window_days": 60,
+   "topics": [
+    "well-being",
+    "ai-at-work"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "well-being",
+     "kind": "weak",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Laurel Mertz",
+     "Jennifer Smith"
+    ],
+    "container": "Innovation in Aging",
+    "volume": "10",
+    "issue": "Supplement_1",
+    "first_page": "igag127.2667",
+    "doi": "https://doi.org/10.1093/geroni/igag127.2667"
+   }
+  },
+  {
    "id": "adde126244c3e9f4",
    "title": "Perceived Productivity in Hybrid Work Arrangements : Evidence from Employees in Hungary",
    "url": "https://journals.lib.uni-corvinus.hu/index.php/SocEc/article/download/4281/3481",
@@ -13152,43 +13352,6 @@
     ],
     "container": "BMC Nursing",
     "doi": "https://doi.org/10.1186/s12912-026-05534-7"
-   }
-  },
-  {
-   "id": "cfae1c05d998a347",
-   "title": "Developing a context-specific model of organizational readiness for implementing knowledge translation in leading Iranian medical universities: a three-round Delphi study",
-   "url": "https://doi.org/10.1186/s12961-026-01548-4",
-   "source": "Health Research Policy and Systems",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-27T00:00:00Z",
-   "first_seen": "2026-11-28T17:49:35Z",
-   "window_days": 60,
-   "topics": [
-    "change-readiness"
-   ],
-   "why": {
-    "change-readiness": {
-     "phrase": "organizational readiness",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Ali Sadatmoosavi",
-     "Hamed Hosseinzadeh",
-     "Oranus Tajedini",
-     "Asghar Tavan",
-     "Mohammad Azami"
-    ],
-    "container": "Health Research Policy and Systems",
-    "doi": "https://doi.org/10.1186/s12961-026-01548-4"
    }
   },
   {
@@ -22675,47 +22838,6 @@
    }
   },
   {
-   "id": "6eac422144193060",
-   "title": "Teachers’ attitudes and behavioural intentions towards AI integration in Chinese higher education: a qualitative interview study",
-   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1968803/pdf",
-   "source": "Frontiers in Psychology",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-02T00:00:00Z",
-   "first_seen": "2026-11-10T05:10:30Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Jing Xiong",
-     "Wei Zhang",
-     "Sha Ouyang",
-     "Fengmei Zhu",
-     "Siwen Zhang",
-     "Qianqian Jin"
-    ],
-    "container": "Frontiers in Psychology",
-    "volume": "17",
-    "first_page": "1968803",
-    "last_page": "1968803",
-    "doi": "https://doi.org/10.3389/fpsyg.2026.1968803"
-   }
-  },
-  {
    "id": "c61d41e8ebee567d",
    "title": "AI Adoption at Higher Education Institutions: A Call for Designated AI Management",
    "url": "https://www.mdpi.com/2227-7102/16/11/1839/pdf",
@@ -22784,6 +22906,47 @@
     ],
     "container": "OECD social employment and migration working papers",
     "doi": "https://doi.org/10.1787/cf1c621f-en"
+   }
+  },
+  {
+   "id": "6eac422144193060",
+   "title": "Teachers’ attitudes and behavioural intentions towards AI integration in Chinese higher education: a qualitative interview study",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1968803/pdf",
+   "source": "Frontiers in Psychology",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-02T00:00:00Z",
+   "first_seen": "2026-11-10T05:10:30Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Jing Xiong",
+     "Wei Zhang",
+     "Sha Ouyang",
+     "Fengmei Zhu",
+     "Siwen Zhang",
+     "Qianqian Jin"
+    ],
+    "container": "Frontiers in Psychology",
+    "volume": "17",
+    "first_page": "1968803",
+    "last_page": "1968803",
+    "doi": "https://doi.org/10.3389/fpsyg.2026.1968803"
    }
   },
   {
