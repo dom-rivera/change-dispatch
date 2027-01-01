@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T17:32:11Z",
- "count": 789,
+ "generated": "2027-01-01T04:57:58Z",
+ "count": 791,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,70 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "486740961c6a436e",
+   "title": "New year wish for 2027: Happy na ba tayo sa bilog?",
+   "url": "https://www.rappler.com/voices/thought-leaders/happy-new-year-2027-wish-2028-elections/",
+   "source": "Rappler",
+   "source_id": "rappler",
+   "layer": "news",
+   "type": "News",
+   "published": "2027-01-01T03:31:11Z",
+   "first_seen": "2027-01-01T04:57:58Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "wages",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Vince Rodriguez"
+    ],
+    "container": "Rappler"
+   }
+  },
+  {
+   "id": "e6cb78c67cbc6ee0",
+   "title": "‘Philippines firms must improve readiness for Al adoption’",
+   "url": "https://www.philstar.com/business/2027/01/01/2580230/philippines-firms-must-improve-readiness-al-adoption",
+   "source": "Philstar Business",
+   "source_id": "philstar-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2026-12-31T16:00:00Z",
+   "first_seen": "2027-01-01T04:57:58Z",
+   "window_days": 7,
+   "topics": [
+    "change-management"
+   ],
+   "why": {
+    "change-management": {
+     "phrase": "change management",
+     "kind": "strong",
+     "in_title": false
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Adrian Kenneth Halili"
+    ],
+    "container": "Philstar Business"
+   }
+  },
   {
    "id": "9d3ed31cd4e933e6",
    "title": "‘Philippines firms must improve readiness for Al adoption’ billion",

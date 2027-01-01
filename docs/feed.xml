@@ -6,13 +6,35 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:32:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:57:58 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>New year wish for 2027: Happy na ba tayo sa bilog?</title>
+      <link>https://www.rappler.com/voices/thought-leaders/happy-new-year-2027-wish-2028-elections/</link>
+      <guid isPermaLink="false">486740961c6a436e</guid>
+      <pubDate>Fri, 01 Jan 2027 04:57:58 GMT</pubDate>
+      <description>News · Rappler · Published Jan 1, 2027 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Vince Rodriguez</dc:creator>
+    </item>
+    <item>
+      <title>‘Philippines firms must improve readiness for Al adoption’</title>
+      <link>https://www.philstar.com/business/2027/01/01/2580230/philippines-firms-must-improve-readiness-al-adoption</link>
+      <guid isPermaLink="false">e6cb78c67cbc6ee0</guid>
+      <pubDate>Fri, 01 Jan 2027 04:57:58 GMT</pubDate>
+      <description>News · Philstar Business · Published Dec 31, 2026 · Free to read. Topics: Change management, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Change management</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Adrian Kenneth Halili</dc:creator>
+    </item>
     <item>
       <title>‘Philippines firms must improve readiness for Al adoption’ billion</title>
       <link>https://www.philstar.com/business/2027/01/01/2580230/philippines-firms-must-improve-readiness-al-adoption-billion</link>
@@ -630,26 +652,6 @@
       <category>Leadership and change communication</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>Theresia Dewi Sulistyorini, Nunuk Hariyati, Syunu Trihantoyo, Amrozi Khamidi, Supriyanto Supriyanto, Andi Kristanto</dc:creator>
-    </item>
-    <item>
-      <title>Fostering green citizenship in special economic zones: the roles of green human resource management, green psychological climate and green transformational leadership</title>
-      <link>https://www.frontiersin.org/journals/sustainability/articles/10.3389/frsus.2026.1949759/pdf</link>
-      <guid isPermaLink="false">6c037f53b9e876bb</guid>
-      <pubDate>Wed, 23 Dec 2026 16:53:12 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Sustainability · Published Dec 22, 2026 · Free to read. Topics: Leadership and change communication.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <dc:creator>Md Muzakkir R, N Saravanabhavan</dc:creator>
-    </item>
-    <item>
-      <title>Psychological capital, psychological contract, and leader wellbeing: the mediating role of psychological contract between PsyCap and leader wellbeing by using structural equation modeling approach</title>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1905265/pdf</link>
-      <guid isPermaLink="false">73ca2fc5a2d6453e</guid>
-      <pubDate>Wed, 23 Dec 2026 16:53:12 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 22, 2026 · Free to read. Topics: Employee well-being.</description>
-      <category>Peer-reviewed</category>
-      <category>Employee well-being</category>
-      <dc:creator>Syed Khalid Perwez, Gaddam Rahul Paul</dc:creator>
     </item>
   </channel>
 </rss>
