@@ -119,9 +119,12 @@ def test_undated_feed_uses_first_seen_and_keeps_it():
     src = dict(PRE, date_fallback="first_seen")
     [item] = build([("Labor market effects of AI", "https://example.org/m", "", None)], src)
     assert item is not None and item["date_estimated"]
-    earlier = dict(item, published="2026-01-01T00:00:00Z", first_seen="2026-01-01T00:00:00Z")
+    # a date relative to today, so the test doesn't expire once a fixed
+    # date falls outside the one-year archive
+    ten_days_ago = fetch.iso(NOW - timedelta(days=10))
+    earlier = dict(item, published=ten_days_ago, first_seen=ten_days_ago)
     [merged] = fetch.merge([earlier], [item], {"p"})
-    assert merged["published"] == "2026-01-01T00:00:00Z"
+    assert merged["published"] == ten_days_ago
 
 
 def test_edition_snapshot(tmp_path, monkeypatch):
