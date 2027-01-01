@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:47:06Z",
+ "generated": "2027-01-01T17:46:07Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -307,10 +307,10 @@
    "layer": "news",
    "ok": true,
    "found": 20,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "feed_used": "https://www.philstar.com/rss/business",
-   "newest_item": "2027-01-01T08:28:00Z",
+   "newest_item": "2027-01-01T16:00:00Z",
    "stale": false
   },
   {
@@ -339,7 +339,7 @@
    "name": "The Guardian (Business)",
    "layer": "news",
    "ok": true,
-   "found": 20,
+   "found": 19,
    "kept": 2,
    "error": null,
    "feed_used": "https://www.theguardian.com/business/rss",
@@ -355,7 +355,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.theguardian.com/technology/rss",
-   "newest_item": "2027-01-01T09:00:16Z",
+   "newest_item": "2027-01-01T15:00:23Z",
    "stale": false
   },
   {
@@ -364,13 +364,13 @@
    "layer": "news",
    "ok": true,
    "found": 40,
-   "kept": 3,
+   "kept": 2,
    "error": null,
    "feed_used": [
     "https://www.theguardian.com/money/work-and-careers/rss",
     "https://www.theguardian.com/technology/artificialintelligenceai/rss"
    ],
-   "newest_item": "2027-01-01T06:00:11Z",
+   "newest_item": "2027-01-01T16:13:51Z",
    "stale": false
   },
   {
@@ -382,7 +382,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "newest_item": "2027-01-01T09:24:42Z",
+   "newest_item": "2027-01-01T10:43:50Z",
    "stale": false
   },
   {
@@ -406,7 +406,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2027-01-01T03:14:23Z",
+   "newest_item": "2027-01-01T16:38:27Z",
    "stale": false
   },
   {
@@ -438,14 +438,14 @@
    "name": "Rappler",
    "layer": "news",
    "ok": true,
-   "found": 18,
-   "kept": 1,
+   "found": 19,
+   "kept": 0,
    "error": null,
    "feed_used": [
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2027-01-01T09:15:19Z",
+   "newest_item": "2027-01-01T14:00:00Z",
    "stale": false
   },
   {
@@ -460,7 +460,7 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2027-01-01T08:42:22Z",
+   "newest_item": "2027-01-01T17:18:40Z",
    "stale": false
   },
   {
@@ -490,7 +490,7 @@
    "kept": 1,
    "error": null,
    "feed_used": "https://www.malaymail.com/feed/rss/money",
-   "newest_item": "2027-01-01T09:14:00Z",
+   "newest_item": "2027-01-01T10:51:00Z",
    "stale": false
   }
  ]
