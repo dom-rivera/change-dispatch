@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T04:57:58Z",
- "count": 791,
+ "generated": "2027-01-01T09:47:06Z",
+ "count": 794,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,38 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "4543d02476714a80",
+   "title": "How is AI adoption impacting jobs?",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs",
+   "source": "NPR (Business)",
+   "source_id": "npr-business",
+   "layer": "news",
+   "type": "News",
+   "published": "2027-01-01T09:12:44Z",
+   "first_seen": "2027-01-01T09:47:06Z",
+   "window_days": 7,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "ai adoption",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "Andrea Hsu"
+    ],
+    "container": "NPR"
+   }
+  },
   {
    "id": "486740961c6a436e",
    "title": "New year wish for 2027: Happy na ba tayo sa bilog?",
@@ -552,9 +584,55 @@
    }
   },
   {
+   "id": "1b973899027590d0",
+   "title": "Employee Responses to Responsible Artificial Intelligence: The Roles of Technostress, Work Engagement, Work Exhaustion, and Organizational Support",
+   "url": "https://jurnaljam.ub.ac.id/index.php/jam/article/view/9974",
+   "source": "Jurnal Aplikasi Manajemen",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-30T00:00:00Z",
+   "first_seen": "2027-01-01T09:47:06Z",
+   "window_days": 60,
+   "topics": [
+    "well-being",
+    "ai-at-work"
+   ],
+   "why": {
+    "well-being": {
+     "phrase": "work engagement",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "technostress",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Nurul Khaira",
+     "Jovi Sulistiawan",
+     "Phima Ruthia Dwikesumasari",
+     "Dunga Dwi Barinta",
+     "Zainul Musthofa",
+     "Biliza Namira Fani",
+     "Deby Febriana Mandagi"
+    ],
+    "container": "Jurnal Aplikasi Manajemen",
+    "volume": "24",
+    "issue": "3"
+   }
+  },
+  {
    "id": "6b10f20ebfa081fb",
    "title": "From spatial control to structural authority: reconceptualising the legal workplace for a decent remote working environment",
-   "url": "https://doi.org/10.1080/23311886.2026.2783738",
+   "url": "https://www.tandfonline.com/doi/pdf/10.1080/23311886.2026.2783738?needAccess=true",
    "source": "Cogent Social Sciences",
    "source_id": "core-search",
    "layer": "research",
@@ -855,8 +933,8 @@
    "id": "24ef65fa53ee87f4",
    "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-   "source": "The Guardian (Technology)",
-   "source_id": "guardian-technology",
+   "source": "The Guardian (Work & careers)",
+   "source_id": "guardian-work",
    "layer": "news",
    "type": "News",
    "published": "2026-12-29T10:09:46Z",
@@ -1449,49 +1527,6 @@
    }
   },
   {
-   "id": "7da05086772e942d",
-   "title": "From Principals’ Digital Leadership to Innovative Work Behavior: Mediating Role of Digital Transformation and Moderating Role of Psychological Safety",
-   "url": "https://doi.org/10.30828/real.2042973",
-   "source": "Research in Educational Administration & Leadership",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-25T00:00:00Z",
-   "first_seen": "2026-12-26T08:39:42Z",
-   "window_days": 60,
-   "topics": [
-    "organizational-change",
-    "psych-safety"
-   ],
-   "why": {
-    "organizational-change": {
-     "phrase": "digital transformation",
-     "kind": "strong",
-     "in_title": true
-    },
-    "psych-safety": {
-     "phrase": "psychological safety",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Bünyamin AĞALDAY"
-    ],
-    "container": "Research in Educational Administration & Leadership",
-    "volume": "11",
-    "issue": "4",
-    "first_page": "1225",
-    "last_page": "1263",
-    "doi": "https://doi.org/10.30828/real.2042973"
-   }
-  },
-  {
    "id": "0a1398e0972bc837",
    "title": "AI Use and Innovative Work Behavior Among Rural Teachers: The Roles of Creative Self-Efficacy, Technostress, and AI Literacy",
    "url": "https://www.mdpi.com/2076-328X/17/1/31/pdf",
@@ -1536,9 +1571,52 @@
    }
   },
   {
+   "id": "f4794d7144713531",
+   "title": "Russian adaptation of the Teachers’ AI Acceptance Instrument (TAAI): Evaluation of its psychometric properties",
+   "url": "https://doi.org/10.17759/pse.2026310607",
+   "source": "Psychological Science and Education",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2027-01-01T09:47:06Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change",
+    "ai-at-work"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "ai acceptance",
+     "kind": "strong",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "P.P. Dvoynikov"
+    ],
+    "container": "Psychological Science and Education",
+    "volume": "31",
+    "issue": "6",
+    "first_page": "116",
+    "last_page": "132",
+    "doi": "https://doi.org/10.17759/pse.2026310607"
+   }
+  },
+  {
    "id": "76dd83b2e3a2bb2c",
    "title": "How Transformational Leadership Predicts Teachers’ Contextual Performance and Job-Related Emotional Exhaustion: The Mediating Role of Resilience",
-   "url": "https://doi.org/10.30828/real.1965785",
+   "url": "https://dergipark.org.tr/en/download/article-file/6084708",
    "source": "Research in Educational Administration & Leadership",
    "source_id": "core-search",
    "layer": "research",
@@ -1570,6 +1648,49 @@
     "first_page": "1134",
     "last_page": "1172",
     "doi": "https://doi.org/10.30828/real.1965785"
+   }
+  },
+  {
+   "id": "7da05086772e942d",
+   "title": "From Principals’ Digital Leadership to Innovative Work Behavior: Mediating Role of Digital Transformation and Moderating Role of Psychological Safety",
+   "url": "https://doi.org/10.30828/real.2042973",
+   "source": "Research in Educational Administration & Leadership",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-26T08:39:42Z",
+   "window_days": 60,
+   "topics": [
+    "organizational-change",
+    "psych-safety"
+   ],
+   "why": {
+    "organizational-change": {
+     "phrase": "digital transformation",
+     "kind": "strong",
+     "in_title": true
+    },
+    "psych-safety": {
+     "phrase": "psychological safety",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Bünyamin AĞALDAY"
+    ],
+    "container": "Research in Educational Administration & Leadership",
+    "volume": "11",
+    "issue": "4",
+    "first_page": "1225",
+    "last_page": "1263",
+    "doi": "https://doi.org/10.30828/real.2042973"
    }
   },
   {
@@ -2753,42 +2874,6 @@
    }
   },
   {
-   "id": "6c037f53b9e876bb",
-   "title": "Fostering green citizenship in special economic zones: the roles of green human resource management, green psychological climate and green transformational leadership",
-   "url": "https://www.frontiersin.org/journals/sustainability/articles/10.3389/frsus.2026.1949759/pdf",
-   "source": "Frontiers in Sustainability",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-22T00:00:00Z",
-   "first_seen": "2026-12-23T16:53:12Z",
-   "window_days": 60,
-   "topics": [
-    "leadership"
-   ],
-   "why": {
-    "leadership": {
-     "phrase": "transformational leadership",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Md Muzakkir R",
-     "N Saravanabhavan"
-    ],
-    "container": "Frontiers in Sustainability",
-    "volume": "7",
-    "first_page": "1949759",
-    "doi": "https://doi.org/10.3389/frsus.2026.1949759"
-   }
-  },
-  {
    "id": "73ca2fc5a2d6453e",
    "title": "Psychological capital, psychological contract, and leader wellbeing: the mediating role of psychological contract between PsyCap and leader wellbeing by using structural equation modeling approach",
    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1905265/pdf",
@@ -2822,6 +2907,42 @@
     "volume": "17",
     "first_page": "1905265",
     "doi": "https://doi.org/10.3389/fpsyg.2026.1905265"
+   }
+  },
+  {
+   "id": "6c037f53b9e876bb",
+   "title": "Fostering green citizenship in special economic zones: the roles of green human resource management, green psychological climate and green transformational leadership",
+   "url": "https://www.frontiersin.org/journals/sustainability/articles/10.3389/frsus.2026.1949759/pdf",
+   "source": "Frontiers in Sustainability",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-23T16:53:12Z",
+   "window_days": 60,
+   "topics": [
+    "leadership"
+   ],
+   "why": {
+    "leadership": {
+     "phrase": "transformational leadership",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Md Muzakkir R",
+     "N Saravanabhavan"
+    ],
+    "container": "Frontiers in Sustainability",
+    "volume": "7",
+    "first_page": "1949759",
+    "doi": "https://doi.org/10.3389/frsus.2026.1949759"
    }
   },
   {
@@ -3082,51 +3203,6 @@
    }
   },
   {
-   "id": "a7bc8e8ac37b9e08",
-   "title": "Leadership, support, and collaboration in university teachers' AI competence self-efficacy: Organisational pathways and disciplinary differences",
-   "url": "https://doi.org/10.1016/j.actpsy.2026.108312",
-   "source": "Acta Psychologica",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-21T00:00:00Z",
-   "first_seen": "2026-12-22T08:54:46Z",
-   "window_days": 60,
-   "topics": [
-    "self-efficacy",
-    "ai-at-work"
-   ],
-   "why": {
-    "self-efficacy": {
-     "phrase": "self-efficacy",
-     "kind": "weak",
-     "in_title": true
-    },
-    "ai-at-work": {
-     "phrase": "ai",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Ni Zhang",
-     "Wenbing Yan",
-     "Xiangyuan Feng",
-     "Hanchu Gao"
-    ],
-    "container": "Acta Psychologica",
-    "volume": "272",
-    "first_page": "108312",
-    "last_page": "108312",
-    "doi": "https://doi.org/10.1016/j.actpsy.2026.108312"
-   }
-  },
-  {
    "id": "1915b7995a6cd549",
    "title": "AI upskilling, human–AI collaboration and sustainable supply chain performance in Jordanian logistics and industrial SMEs",
    "url": "https://doi.org/10.1007/s43621-026-05494-7",
@@ -3268,6 +3344,51 @@
    }
   },
   {
+   "id": "a7bc8e8ac37b9e08",
+   "title": "Leadership, support, and collaboration in university teachers' AI competence self-efficacy: Organisational pathways and disciplinary differences",
+   "url": "https://doi.org/10.1016/j.actpsy.2026.108312",
+   "source": "Acta Psychologica",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-22T08:54:46Z",
+   "window_days": 60,
+   "topics": [
+    "self-efficacy",
+    "ai-at-work"
+   ],
+   "why": {
+    "self-efficacy": {
+     "phrase": "self-efficacy",
+     "kind": "weak",
+     "in_title": true
+    },
+    "ai-at-work": {
+     "phrase": "ai",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Ni Zhang",
+     "Wenbing Yan",
+     "Xiangyuan Feng",
+     "Hanchu Gao"
+    ],
+    "container": "Acta Psychologica",
+    "volume": "272",
+    "first_page": "108312",
+    "last_page": "108312",
+    "doi": "https://doi.org/10.1016/j.actpsy.2026.108312"
+   }
+  },
+  {
    "id": "e52b74ff66b78f65",
    "title": "Transformational Leadership, Teacher Empowerment, and Conflict Management in Realizing an Adiwiyata School",
    "url": "https://ejournal.insuriponorogo.ac.id/index.php/scaffolding/article/view/11242/6729",
@@ -3373,7 +3494,7 @@
   {
    "id": "f24e8e42032a0da8",
    "title": "Prevalence and development of remote work in Germany between 2018 and 2025: a secondary analysis of cross-sectional data over time for sociodemographic, employment-related and occupational characteristics",
-   "url": "https://doi.org/10.1186/s12995-026-00543-3",
+   "url": "https://link.springer.com/content/pdf/10.1186/s12995-026-00543-3.pdf",
    "source": "Journal of Occupational Medicine and Toxicology",
    "source_id": "core-search",
    "layer": "research",
@@ -4799,7 +4920,58 @@
     "container": "Frontiers in Public Health",
     "volume": "14",
     "first_page": "2056461",
+    "last_page": "2056461",
     "doi": "https://doi.org/10.3389/fpubh.2026.2056461"
+   }
+  },
+  {
+   "id": "002713966e040276",
+   "title": "Artificial intelligence anxiety, moral sensitivity, and professional moral courage among nurses: a cross-sectional study",
+   "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.2037539/pdf",
+   "source": "Frontiers in Medicine",
+   "source_id": "ph-research",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-17T08:27:25Z",
+   "window_days": 90,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Sandro Costanilla Villareal",
+     "Eddieson Pasay an",
+     "Richard Balacuit Maestrado",
+     "Joyce Batuyog Buta",
+     "Bradley Goldie Loo",
+     "Wireen Leila Dator",
+     "Jennifer Joy R. Olivar",
+     "Jeneth Gutierrez",
+     "Sumathi Robert Shanmugam",
+     "Ohood Ali Alkaabi",
+     "Sahar Hamdy El-Sayed",
+     "Ayman Ateq Alamri",
+     "Ferdinand Gonzales",
+     "Eric Anies",
+     "Benito Areola"
+    ],
+    "container": "Frontiers in Medicine",
+    "volume": "13",
+    "first_page": "2037539",
+    "last_page": "2037539",
+    "doi": "https://doi.org/10.3389/fmed.2026.2037539"
    }
   },
   {
@@ -4849,55 +5021,6 @@
     "issue": "1",
     "first_page": "2778125",
     "doi": "https://doi.org/10.1080/23311975.2026.2778125"
-   }
-  },
-  {
-   "id": "002713966e040276",
-   "title": "Artificial intelligence anxiety, moral sensitivity, and professional moral courage among nurses: a cross-sectional study",
-   "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.2037539/pdf",
-   "source": "Frontiers in Medicine",
-   "source_id": "ph-research",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-16T00:00:00Z",
-   "first_seen": "2026-12-17T08:27:25Z",
-   "window_days": 90,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "artificial intelligence",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": true,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Sandro Costanilla Villareal",
-     "Eddieson Pasay an",
-     "Richard Balacuit Maestrado",
-     "Joyce Batuyog Buta",
-     "Bradley Goldie Loo",
-     "Wireen Leila Dator",
-     "Jennifer Joy R. Olivar",
-     "Jeneth Gutierrez",
-     "Sumathi Robert Shanmugam",
-     "Ohood Ali Alkaabi",
-     "Sahar Hamdy El-Sayed",
-     "Ayman Ateq Alamri",
-     "Ferdinand Gonzales",
-     "Eric Anies",
-     "Benito Areola"
-    ],
-    "container": "Frontiers in Medicine",
-    "volume": "13",
-    "first_page": "2037539",
-    "doi": "https://doi.org/10.3389/fmed.2026.2037539"
    }
   },
   {
@@ -6072,40 +6195,6 @@
    }
   },
   {
-   "id": "f3f15641c6fad3a2",
-   "title": "Determinants and impacts of information technology adoption among private sector firms in Mogadishu Somalia",
-   "url": "https://doi.org/10.1007/s43621-026-05231-0",
-   "source": "Discover Sustainability",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-12-12T00:00:00Z",
-   "first_seen": "2026-12-13T09:41:12Z",
-   "window_days": 60,
-   "topics": [
-    "openness-to-change"
-   ],
-   "why": {
-    "openness-to-change": {
-     "phrase": "technology adoption",
-     "kind": "strong",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Sayidcali Abubakar Sheikh Ahmed",
-     "Abdullahi Mohamud Omar"
-    ],
-    "container": "Discover Sustainability",
-    "doi": "https://doi.org/10.1007/s43621-026-05231-0"
-   }
-  },
-  {
    "id": "478345d80c6a1437",
    "title": "Occupational Technostress in Healthcare Workers: Magnitude, Dimensions, and Associated Outcomes. A Systematic Review and Meta-Analysis",
    "url": "https://doi.org/10.1177/24705470261510935",
@@ -6147,6 +6236,40 @@
     "first_page": "24705470261510935",
     "last_page": "24705470261510935",
     "doi": "https://doi.org/10.1177/24705470261510935"
+   }
+  },
+  {
+   "id": "f3f15641c6fad3a2",
+   "title": "Determinants and impacts of information technology adoption among private sector firms in Mogadishu Somalia",
+   "url": "https://doi.org/10.1007/s43621-026-05231-0",
+   "source": "Discover Sustainability",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-12-12T00:00:00Z",
+   "first_seen": "2026-12-13T09:41:12Z",
+   "window_days": 60,
+   "topics": [
+    "openness-to-change"
+   ],
+   "why": {
+    "openness-to-change": {
+     "phrase": "technology adoption",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Sayidcali Abubakar Sheikh Ahmed",
+     "Abdullahi Mohamud Omar"
+    ],
+    "container": "Discover Sustainability",
+    "doi": "https://doi.org/10.1007/s43621-026-05231-0"
    }
   },
   {
@@ -11666,7 +11789,7 @@
   {
    "id": "a7262b4efc2eebfe",
    "title": "Artificial Intelligence: Uses, Perceptions, and Links to Well-Being Amongst Older Adult Employees",
-   "url": "https://doi.org/10.1093/geroni/igag127.2667",
+   "url": "https://academic.oup.com/innovateage/article-pdf/10/Supplement_1/igag127.2667/75527042/igag127.2667.pdf",
    "source": "Innovation in Aging",
    "source_id": "core-search",
    "layer": "research",
@@ -13412,6 +13535,10 @@
      "Allen A. Espinosa"
     ],
     "container": "Australasian Journal of Educational Technology",
+    "volume": "42",
+    "issue": "6",
+    "first_page": "41",
+    "last_page": "55",
     "doi": "https://doi.org/10.14742/ajet.12268"
    }
   },
@@ -14841,47 +14968,6 @@
    }
   },
   {
-   "id": "b201f64423e3b4b6",
-   "title": "Factors associated with attitudes toward generative artificial intelligence among healthcare professionals: a cross-sectional survey using multi-group structural equation modeling",
-   "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1997260/pdf",
-   "source": "Frontiers in Psychiatry",
-   "source_id": "core-search",
-   "layer": "research",
-   "type": "Peer-reviewed",
-   "published": "2026-11-25T00:00:00Z",
-   "first_seen": "2026-11-26T19:18:18Z",
-   "window_days": 60,
-   "topics": [
-    "ai-at-work"
-   ],
-   "why": {
-    "ai-at-work": {
-     "phrase": "artificial intelligence",
-     "kind": "weak",
-     "in_title": true
-    }
-   },
-   "region": false,
-   "labels": [],
-   "access": "Free to read",
-   "cite": {
-    "kind": "journal",
-    "authors": [
-     "Yanyan Liu",
-     "葛志勤",
-     "Jiaqi Shi",
-     "Wenjing Li",
-     "Guo Zhang",
-     "Yuya Song"
-    ],
-    "container": "Frontiers in Psychiatry",
-    "volume": "17",
-    "first_page": "1997260",
-    "last_page": "1997260",
-    "doi": "https://doi.org/10.3389/fpsyt.2026.1997260"
-   }
-  },
-  {
    "id": "d964b6f2697ef613",
    "title": "Digital drains: the role of IT-related mental fatigue in the relationship between remote work stressors and psychological detachment",
    "url": "https://www.emerald.com/rausp/article-pdf/doi/10.1108/RAUSP-12-2025-0285/12003869/rausp-12-2025-0285en.pdf",
@@ -14925,6 +15011,47 @@
     "first_page": "254",
     "last_page": "270",
     "doi": "https://doi.org/10.1108/rausp-12-2025-0285"
+   }
+  },
+  {
+   "id": "b201f64423e3b4b6",
+   "title": "Factors associated with attitudes toward generative artificial intelligence among healthcare professionals: a cross-sectional survey using multi-group structural equation modeling",
+   "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1997260/pdf",
+   "source": "Frontiers in Psychiatry",
+   "source_id": "core-search",
+   "layer": "research",
+   "type": "Peer-reviewed",
+   "published": "2026-11-25T00:00:00Z",
+   "first_seen": "2026-11-26T19:18:18Z",
+   "window_days": 60,
+   "topics": [
+    "ai-at-work"
+   ],
+   "why": {
+    "ai-at-work": {
+     "phrase": "artificial intelligence",
+     "kind": "weak",
+     "in_title": true
+    }
+   },
+   "region": false,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "journal",
+    "authors": [
+     "Yanyan Liu",
+     "葛志勤",
+     "Jiaqi Shi",
+     "Wenjing Li",
+     "Guo Zhang",
+     "Yuya Song"
+    ],
+    "container": "Frontiers in Psychiatry",
+    "volume": "17",
+    "first_page": "1997260",
+    "last_page": "1997260",
+    "doi": "https://doi.org/10.3389/fpsyt.2026.1997260"
    }
   },
   {

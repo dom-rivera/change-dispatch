@@ -6,13 +6,46 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:57:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:47:06 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>How is AI adoption impacting jobs?</title>
+      <link>https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs</link>
+      <guid isPermaLink="false">4543d02476714a80</guid>
+      <pubDate>Fri, 01 Jan 2027 09:47:06 GMT</pubDate>
+      <description>News · NPR (Business) · Published Jan 1, 2027 · Free to read. Topics: AI at work.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <dc:creator>Andrea Hsu</dc:creator>
+    </item>
+    <item>
+      <title>Employee Responses to Responsible Artificial Intelligence: The Roles of Technostress, Work Engagement, Work Exhaustion, and Organizational Support</title>
+      <link>https://jurnaljam.ub.ac.id/index.php/jam/article/view/9974</link>
+      <guid isPermaLink="false">1b973899027590d0</guid>
+      <pubDate>Fri, 01 Jan 2027 09:47:06 GMT</pubDate>
+      <description>Peer-reviewed · Jurnal Aplikasi Manajemen · Published Dec 30, 2026 · Free to read. Topics: Employee well-being, AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>Peer-reviewed</category>
+      <category>Employee well-being</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>Nurul Khaira, Jovi Sulistiawan, Phima Ruthia Dwikesumasari, Dunga Dwi Barinta, Zainul Musthofa, Biliza Namira Fani</dc:creator>
+    </item>
+    <item>
+      <title>Russian adaptation of the Teachers’ AI Acceptance Instrument (TAAI): Evaluation of its psychometric properties</title>
+      <link>https://doi.org/10.17759/pse.2026310607</link>
+      <guid isPermaLink="false">f4794d7144713531</guid>
+      <pubDate>Fri, 01 Jan 2027 09:47:06 GMT</pubDate>
+      <description>Peer-reviewed · Psychological Science and Education · Published Dec 25, 2026 · Free to read. Topics: Openness to change, AI at work.</description>
+      <category>Peer-reviewed</category>
+      <category>Openness to change</category>
+      <category>AI at work</category>
+      <dc:creator>P.P. Dvoynikov</dc:creator>
+    </item>
     <item>
       <title>New year wish for 2027: Happy na ba tayo sa bilog?</title>
       <link>https://www.rappler.com/voices/thought-leaders/happy-new-year-2027-wish-2028-elections/</link>
@@ -69,7 +102,7 @@
     </item>
     <item>
       <title>From spatial control to structural authority: reconceptualising the legal workplace for a decent remote working environment</title>
-      <link>https://doi.org/10.1080/23311886.2026.2783738</link>
+      <link>https://www.tandfonline.com/doi/pdf/10.1080/23311886.2026.2783738?needAccess=true</link>
       <guid isPermaLink="false">6b10f20ebfa081fb</guid>
       <pubDate>Thu, 31 Dec 2026 09:26:56 GMT</pubDate>
       <description>Peer-reviewed · Cogent Social Sciences · Published Dec 30, 2026 · Free to read. Topics: Future of work, Philippines &amp; Southeast Asia.</description>
@@ -91,7 +124,7 @@
     </item>
     <item>
       <title>Artificial Intelligence: Uses, Perceptions, and Links to Well-Being Amongst Older Adult Employees</title>
-      <link>https://doi.org/10.1093/geroni/igag127.2667</link>
+      <link>https://academic.oup.com/innovateage/article-pdf/10/Supplement_1/igag127.2667/75527042/igag127.2667.pdf</link>
       <guid isPermaLink="false">a7262b4efc2eebfe</guid>
       <pubDate>Thu, 31 Dec 2026 09:26:56 GMT</pubDate>
       <description>Peer-reviewed · Innovation in Aging · Published Dec 1, 2026 · Free to read. Topics: Employee well-being, AI at work.</description>
@@ -286,7 +319,7 @@
       <link>https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed</link>
       <guid isPermaLink="false">24ef65fa53ee87f4</guid>
       <pubDate>Tue, 29 Dec 2026 17:34:26 GMT</pubDate>
-      <description>News · The Guardian (Technology) · Published Dec 29, 2026 · Free to read. Topics: AI at work.</description>
+      <description>News · The Guardian (Work &amp; careers) · Published Dec 29, 2026 · Free to read. Topics: AI at work.</description>
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Julia Kollewe</dc:creator>
@@ -391,6 +424,16 @@
       <dc:creator>Sry Dhina Pohan, R. Rizal Isnanto, Maman Somantri, Kartika Sari Dewi</dc:creator>
     </item>
     <item>
+      <title>How Transformational Leadership Predicts Teachers’ Contextual Performance and Job-Related Emotional Exhaustion: The Mediating Role of Resilience</title>
+      <link>https://dergipark.org.tr/en/download/article-file/6084708</link>
+      <guid isPermaLink="false">76dd83b2e3a2bb2c</guid>
+      <pubDate>Sat, 26 Dec 2026 08:39:42 GMT</pubDate>
+      <description>Peer-reviewed · Research in Educational Administration &amp; Leadership · Published Dec 25, 2026 · Free to read. Topics: Leadership and change communication.</description>
+      <category>Peer-reviewed</category>
+      <category>Leadership and change communication</category>
+      <dc:creator>Ümit Dilekçi</dc:creator>
+    </item>
+    <item>
       <title>From Principals’ Digital Leadership to Innovative Work Behavior: Mediating Role of Digital Transformation and Moderating Role of Psychological Safety</title>
       <link>https://doi.org/10.30828/real.2042973</link>
       <guid isPermaLink="false">7da05086772e942d</guid>
@@ -400,16 +443,6 @@
       <category>Organizational change</category>
       <category>Psychological safety and culture</category>
       <dc:creator>Bünyamin AĞALDAY</dc:creator>
-    </item>
-    <item>
-      <title>How Transformational Leadership Predicts Teachers’ Contextual Performance and Job-Related Emotional Exhaustion: The Mediating Role of Resilience</title>
-      <link>https://doi.org/10.30828/real.1965785</link>
-      <guid isPermaLink="false">76dd83b2e3a2bb2c</guid>
-      <pubDate>Sat, 26 Dec 2026 08:39:42 GMT</pubDate>
-      <description>Peer-reviewed · Research in Educational Administration &amp; Leadership · Published Dec 25, 2026 · Free to read. Topics: Leadership and change communication.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <dc:creator>Ümit Dilekçi</dc:creator>
     </item>
     <item>
       <title>Nurses’ Attitudes Toward Artificial Intelligence: The Roles of Perceived Benefits, Perceived Risks, and AI-Related Anxiety</title>
@@ -620,38 +653,6 @@
       <category>Labor economics</category>
       <category>Philippines &amp; Southeast Asia</category>
       <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>Understanding quiet quitting among nurses in Türkiye through occupational stress, job-related emotional exhaustion, and change fatigue: the mediating role of resilience</title>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1947281/pdf</link>
-      <guid isPermaLink="false">5815115d97a7ceb4</guid>
-      <pubDate>Wed, 23 Dec 2026 16:53:12 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Psychology · Published Dec 22, 2026 · Free to read. Topics: Change management, Employee well-being.</description>
-      <category>Peer-reviewed</category>
-      <category>Change management</category>
-      <category>Employee well-being</category>
-      <dc:creator>Süreyya Yiğitalp Rençber, İlhan Çiçek</dc:creator>
-    </item>
-    <item>
-      <title>Latent profiles of artificial intelligence ethical awareness among clinical nurses: a cross-sectional study</title>
-      <link>https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2038909/pdf</link>
-      <guid isPermaLink="false">c2c3276a245a690d</guid>
-      <pubDate>Wed, 23 Dec 2026 16:53:12 GMT</pubDate>
-      <description>Peer-reviewed · Frontiers in Public Health · Published Dec 22, 2026 · Free to read. Topics: AI at work.</description>
-      <category>Peer-reviewed</category>
-      <category>AI at work</category>
-      <dc:creator>Yaowen Liu, Yuying Chen, Xinyue Zhang, Dandan Jin, Jiaxuan Kang, Changli Cui</dc:creator>
-    </item>
-    <item>
-      <title>Humanistic transformational leadership and school effectiveness in indonesian vocational education: a comparative case study</title>
-      <link>https://jurnal.iicet.org/index.php/j-edu/article/download/7357/3404</link>
-      <guid isPermaLink="false">5a7b83b32d4de2a9</guid>
-      <pubDate>Wed, 23 Dec 2026 16:53:12 GMT</pubDate>
-      <description>Peer-reviewed · Jurnal EDUCATIO: Jurnal Pendidikan Indonesia · Published Dec 22, 2026 · Free to read. Topics: Leadership and change communication, Philippines &amp; Southeast Asia.</description>
-      <category>Peer-reviewed</category>
-      <category>Leadership and change communication</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>Theresia Dewi Sulistyorini, Nunuk Hariyati, Syunu Trihantoyo, Amrozi Khamidi, Supriyanto Supriyanto, Andi Kristanto</dc:creator>
     </item>
   </channel>
 </rss>
