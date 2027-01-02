@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T03:42:09Z",
- "count": 795,
+ "generated": "2027-01-02T09:10:14Z",
+ "count": 796,
  "topics": [
   {
    "id": "change-readiness",
@@ -68,6 +68,38 @@
   "name": "Philippines & Southeast Asia"
  },
  "items": [
+  {
+   "id": "12575d07ad71a7e5",
+   "title": "Wage hike for workers, kasambahays in Cordillera takes effect Jan. 2",
+   "url": "https://newsinfo.inquirer.net/2366408/wage-hike-for-workers-kasambahays-in-cordillera-takes-effect-jan-2",
+   "source": "Inquirer News",
+   "source_id": "inquirer-news",
+   "layer": "news",
+   "type": "News",
+   "published": "2027-01-02T13:45:21Z",
+   "first_seen": "2027-01-02T09:10:14Z",
+   "window_days": 7,
+   "topics": [
+    "labor-economics"
+   ],
+   "why": {
+    "labor-economics": {
+     "phrase": "wage hike",
+     "kind": "strong",
+     "in_title": true
+    }
+   },
+   "region": true,
+   "labels": [],
+   "access": "Free to read",
+   "cite": {
+    "kind": "news",
+    "authors": [
+     "dsanchez"
+    ],
+    "container": "Inquirer News"
+   }
+  },
   {
    "id": "c17d723b2fcf45e6",
    "title": "Survey of PH firms sees AI disrupting 1 in 4 jobs by 2032",

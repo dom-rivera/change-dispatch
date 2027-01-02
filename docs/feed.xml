@@ -6,13 +6,24 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:42:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:10:14 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Wage hike for workers, kasambahays in Cordillera takes effect Jan. 2</title>
+      <link>https://newsinfo.inquirer.net/2366408/wage-hike-for-workers-kasambahays-in-cordillera-takes-effect-jan-2</link>
+      <guid isPermaLink="false">12575d07ad71a7e5</guid>
+      <pubDate>Sat, 02 Jan 2027 09:10:14 GMT</pubDate>
+      <description>News · Inquirer News · Published Jan 2, 2027 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>Labor economics</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>dsanchez</dc:creator>
+    </item>
     <item>
       <title>Survey of PH firms sees AI disrupting 1 in 4 jobs by 2032</title>
       <link>https://newsinfo.inquirer.net/2366339/survey-of-ph-firms-sees-ai-disrupting-1-in-4-jobs-by-2032</link>
@@ -642,17 +653,6 @@
       <category>News</category>
       <category>AI at work</category>
       <dc:creator>Kenzo Soares Seto</dc:creator>
-    </item>
-    <item>
-      <title>Supreme Court rules in favor of OFW in unpaid wages case</title>
-      <link>https://bworldonline.com/labor-and-management/2026/12/23/803225/supreme-court-rules-in-favor-of-ofw-in-unpaid-wages-case/</link>
-      <guid isPermaLink="false">e2948e4fd94f2418</guid>
-      <pubDate>Wed, 23 Dec 2026 16:53:12 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 23, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
     </item>
   </channel>
 </rss>
