@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T17:46:07Z",
+ "generated": "2027-01-02T02:43:09Z",
  "openalex_key_present": true,
  "sources": [
   {
@@ -8,12 +8,12 @@
    "layer": "research",
    "ok": true,
    "found": 1,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "openalex_source": "https://openalex.org/S38613568",
    "journal_matched": "Journal of Change Management",
    "newest_item": "2026-11-03T00:00:00Z",
-   "stale": false
+   "stale": true
   },
   {
    "id": "jocm",
@@ -104,7 +104,7 @@
    "name": "Frontiers in Organizational Psychology",
    "layer": "research",
    "ok": true,
-   "found": 16,
+   "found": 15,
    "kept": 5,
    "error": null,
    "openalex_source": "https://openalex.org/S4387291118",
@@ -156,7 +156,7 @@
    "name": "Research search (open-access journals)",
    "layer": "research",
    "ok": true,
-   "found": 251,
+   "found": 250,
    "kept": 84,
    "error": null,
    "results_per_phrase": {
@@ -180,7 +180,7 @@
     "attitudes toward AI": 25,
     "AI acceptance": 25,
     "technology acceptance employees": 1,
-    "change leadership": 8,
+    "change leadership": 7,
     "transformational leadership": 25,
     "leadership development": 25,
     "remote work": 25,
@@ -228,7 +228,7 @@
    "name": "PsyArXiv",
    "layer": "preprint",
    "ok": true,
-   "found": 82,
+   "found": 39,
    "kept": 0,
    "error": null,
    "newest_item": "2026-12-03T16:46:28Z",
@@ -249,7 +249,7 @@
    "name": "OECD (Employment & Social)",
    "layer": "institutional",
    "ok": true,
-   "found": 5,
+   "found": 4,
    "kept": 4,
    "error": null,
    "openalex_source": "https://openalex.org/S4210221173",
@@ -329,10 +329,13 @@
    "id": "inquirer-business",
    "name": "Inquirer Business",
    "layer": "news",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 40,
    "kept": 0,
-   "error": "https://business.inquirer.net/feed: 403 Client Error: Forbidden for url: https://business.inquirer.net/feed"
+   "error": null,
+   "feed_used": "https://business.inquirer.net/feed",
+   "newest_item": "2027-01-02T05:30:00Z",
+   "stale": false
   },
   {
    "id": "guardian-business",
@@ -406,7 +409,7 @@
    "kept": 0,
    "error": null,
    "feed_used": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "newest_item": "2027-01-01T16:38:27Z",
+   "newest_item": "2027-01-01T18:34:24Z",
    "stale": false
   },
   {
@@ -445,7 +448,7 @@
     "https://www.rappler.com/feed/",
     "https://www.rappler.com/business/feed/"
    ],
-   "newest_item": "2027-01-01T14:00:00Z",
+   "newest_item": "2027-01-02T01:22:14Z",
    "stale": false
   },
   {
@@ -460,26 +463,32 @@
     "https://data.gmanetwork.com/gno/rss/money/feed.xml",
     "https://data.gmanetwork.com/gno/rss/news/feed.xml"
    ],
-   "newest_item": "2027-01-01T17:18:40Z",
+   "newest_item": "2027-01-02T02:20:41Z",
    "stale": false
   },
   {
    "id": "inquirer-news",
    "name": "Inquirer News",
    "layer": "news",
-   "ok": false,
-   "found": 0,
-   "kept": 0,
-   "error": "https://newsinfo.inquirer.net/feed: 403 Client Error: Forbidden for url: https://newsinfo.inquirer.net/feed"
+   "ok": true,
+   "found": 40,
+   "kept": 1,
+   "error": null,
+   "feed_used": "https://newsinfo.inquirer.net/feed",
+   "newest_item": "2027-01-02T09:09:11Z",
+   "stale": false
   },
   {
    "id": "sunstar",
    "name": "SunStar",
    "layer": "news",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 4,
    "kept": 0,
-   "error": "no entries found (not a valid feed?)"
+   "error": null,
+   "feed_used": "https://www.sunstar.com.ph/feed",
+   "newest_item": "2026-12-31T08:08:19Z",
+   "stale": false
   },
   {
    "id": "malay-mail",

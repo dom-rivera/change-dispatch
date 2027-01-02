@@ -6,13 +6,24 @@
     <atom:link href="https://dom-rivera.github.io/change-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Open, verified news and research on organizational change, AI, psychology and economics, with a section on the Philippines and Southeast Asia. Every item is free to read.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:46:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:43:09 GMT</lastBuildDate>
     <ttl>360</ttl>
     <image>
       <url>https://dom-rivera.github.io/change-dispatch/og-image.png</url>
       <title>The Change Dispatch</title>
       <link>https://dom-rivera.github.io/change-dispatch/</link>
     </image>
+    <item>
+      <title>Survey of PH firms sees AI disrupting 1 in 4 jobs by 2032</title>
+      <link>https://newsinfo.inquirer.net/2366339/survey-of-ph-firms-sees-ai-disrupting-1-in-4-jobs-by-2032</link>
+      <guid isPermaLink="false">c17d723b2fcf45e6</guid>
+      <pubDate>Sat, 02 Jan 2027 02:43:09 GMT</pubDate>
+      <description>News · Inquirer News · Published Jan 2, 2027 · Free to read. Topics: AI at work, Philippines &amp; Southeast Asia.</description>
+      <category>News</category>
+      <category>AI at work</category>
+      <category>Philippines &amp; Southeast Asia</category>
+      <dc:creator>jvicente</dc:creator>
+    </item>
     <item>
       <title>How is AI adoption impacting jobs?</title>
       <link>https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs</link>
@@ -636,17 +647,6 @@
       <title>Supreme Court rules in favor of OFW in unpaid wages case</title>
       <link>https://bworldonline.com/labor-and-management/2026/12/23/803225/supreme-court-rules-in-favor-of-ofw-in-unpaid-wages-case/</link>
       <guid isPermaLink="false">e2948e4fd94f2418</guid>
-      <pubDate>Wed, 23 Dec 2026 16:53:12 GMT</pubDate>
-      <description>News · BusinessWorld · Published Dec 23, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
-      <category>News</category>
-      <category>Labor economics</category>
-      <category>Philippines &amp; Southeast Asia</category>
-      <dc:creator>CEDTyClea</dc:creator>
-    </item>
-    <item>
-      <title>DoLE reminds employers of Christmas Eve pay rules</title>
-      <link>https://bworldonline.com/the-nation/2026/12/23/803192/dole-reminds-employers-of-christmas-eve-pay-rules/</link>
-      <guid isPermaLink="false">e98eaaefa3792a63</guid>
       <pubDate>Wed, 23 Dec 2026 16:53:12 GMT</pubDate>
       <description>News · BusinessWorld · Published Dec 23, 2026 · Free to read. Topics: Labor economics, Philippines &amp; Southeast Asia.</description>
       <category>News</category>
